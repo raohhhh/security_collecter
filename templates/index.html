@@ -1,0 +1,361 @@
+{% extends "base.html" %}
+{% block extra_style %}
+<style>
+    /* 周分隔线 */
+    .week-divider {
+        grid-column: 1 / -1;
+        display: flex; align-items: center; gap: 15px;
+        margin: 18px 0 6px;
+    }
+    .week-divider::before, .week-divider::after {
+        content: ''; flex: 1; height: 2px;
+        background: linear-gradient(90deg, transparent, var(--border), transparent);
+    }
+    .week-divider .divider-label {
+        padding: 5px 18px; background: var(--primary); color: #fff;
+        border-radius: 20px; font-size: .82em; white-space: nowrap;
+        box-shadow: 0 2px 6px rgba(33,150,243,.3);
+    }
+    /* 分页控制栏 */
+    .pagination-bar {
+        max-width: 1200px; margin: 20px auto; padding: 14px 20px;
+        background: var(--card-bg); border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,.06);
+        display: flex; align-items: center; gap: 10px;
+        flex-wrap: wrap; justify-content: center;
+    }
+    .pagination-bar label { font-size: .85em; color: var(--text-light); }
+    .pagination-bar select {
+        padding: 6px 10px; border: 1px solid var(--border);
+        border-radius: 6px; background: #fff; cursor: pointer; font-size: .85em;
+    }
+    .pagination-bar .page-info { font-size: .85em; color: var(--text); margin: 0 8px; }
+    .page-btn {
+        min-width: 36px; padding: 6px 10px; border: 1px solid var(--border);
+        background: #fff; border-radius: 6px; cursor: pointer;
+        font-size: .88em; transition: .15s;
+    }
+    .page-btn:hover:not(:disabled) { background: var(--tag-bg); border-color: var(--primary); }
+    .page-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .page-btn:disabled { opacity: .35; cursor: not-allowed; }
+    #pageNumbers { display: flex; gap: 4px; flex-wrap: wrap; justify-content: center; }
+</style>
+{% endblock %}
+{% block content %}
+<div class="toolbar">
+    <div class="toolbar-inner">
+        <input type="text" id="searchBox" placeholder="搜索文章标题/摘要...">
+        <select id="siteFilter">
+            <option value="">全部来源</option>
+            {% for s in sites %}
+            <option value="{{ s }}">{{ s }} ({{ stats.by_site.get(s, 0) }})</option>
+            {% endfor %}
+        </select>
+        <select id="tagFilter">
+            <option value="">全部标签</option>
+            {% for tag, cnt in stats.by_tag.items() %}
+            <option value="{{ tag }}">{{ tag }} ({{ cnt }})</option>
+            {% endfor %}
+        </select>
+    </div>
+</div>
+
+{% if stats.by_tag %}
+<div class="tag-cloud">
+    {% for tag, cnt in stats.by_tag.items() %}
+    <a href="javascript:void(0)" onclick="setTagFilter('{{ tag }}')">{{ tag }} <span class="count">({{ cnt }})</span></a>
+    {% endfor %}
+</div>
+{% endif %}
+
+<div class="pagination-bar">
+    <label>分页：</label>
+    <select id="pageMode">
+        <option value="week">按周</option>
+        <option value="count">按数量</option>
+        <option value="month">按月</option>
+    </select>
+    <span id="sizeRow">
+        <select id="sizeSelect"></select>
+    </span>
+    <button class="page-btn" id="btnPrev">‹ 上一页</button>
+    <span class="page-info" id="pageInfo"></span>
+    <button class="page-btn" id="btnNext">下一页 ›</button>
+    <span id="pageNumbers"></span>
+</div>
+
+<div class="container">
+    {% if articles %}
+    <div class="article-grid" id="grid">
+        {% for a in articles %}
+        <div class="card" data-site="{{ a.site }}" data-matched="{{ a.is_matched }}"
+             data-date="{{ a.published_date }}"
+             data-tags="{{ a.tag_groups | join(',') }}"
+             data-search="{{ (a.title ~ ' ' ~ a.summary ~ ' ' ~ a.ai_analysis) | lower }}">
+            {% if a.image_url %}
+            <img class="card-banner" src="{{ a.image_url }}" alt="" loading="lazy"
+                 onerror="this.style.display='none'">
+            {% endif %}
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="site-badge">{{ a.site }}</span>
+                    {{ a.published_date or "未知日期" }}
+                    {% if a.author %} · {{ a.author }}{% endif %}
+                </div>
+                <div class="card-title">
+                    <a href="{{ a.report_path }}">{{ a.title_cn or a.title }}</a>
+                </div>
+                <div class="card-summary">
+                    {% if a.ai_analysis %}
+                        {{ a.ai_analysis[:150] | trim }}{% if a.ai_analysis|length > 150 %}...{% endif %}
+                    {% elif a.summary %}
+                        {{ a.summary[:150] | trim }}{% if a.summary|length > 150 %}...{% endif %}
+                    {% else %}
+                        {{ a.content[:150] | trim }}...
+                    {% endif %}
+                </div>
+                <div class="card-tags">
+                    {% if a.is_matched %}
+                        {% for t in a.tag_groups %}
+                        <span class="card-tag">{{ t }}</span>
+                        {% endfor %}
+                    {% elif a.article_type %}
+                        <span class="card-tag unmatched">{{ a.article_type }}</span>
+                    {% endif %}
+                </div>
+                <div class="card-footer">
+                    <a class="read" href="{{ a.report_path }}">阅读分析 →</a>
+                    {% if a.url %}<a class="read" href="{{ a.url }}" target="_blank" rel="noopener">原文 ↗</a>{% endif %}
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="empty">暂无文章数据。请先运行 <code>python run_collect.py</code> 采集文章。</div>
+    {% endif %}
+</div>
+
+<div class="pagination-bar" id="paginationBottom" style="margin-top:20px;"></div>
+
+<script>
+(function() {
+    var grid = document.getElementById('grid');
+    if (!grid) return;
+    var allCards = Array.from(grid.querySelectorAll('.card'));
+    var weekDividerMap = {};   // weekKey -> divider element
+    var cardWeekKey = [];      // card index -> weekKey
+
+    /* ---- 日期工具 ---- */
+    function getWeekStart(dateStr) {
+        var d = new Date(dateStr + 'T00:00:00');
+        var day = d.getDay();           // 0=Sunday
+        if (day === 0) day = 7;
+        d.setDate(d.getDate() - day + 1); // 周一
+        return d;
+    }
+    function fmt(d) {
+        return d.getFullYear() + '-' +
+            String(d.getMonth()+1).padStart(2,'0') + '-' +
+            String(d.getDate()).padStart(2,'0');
+    }
+    function weekEnd(start) { var e = new Date(start); e.setDate(start.getDate()+6); return e; }
+    function isoWeek(d) {
+        var t = new Date(d.valueOf());
+        var dn = (d.getDay()+6)%7;
+        t.setDate(t.getDate()-dn+3);
+        var ft = t.valueOf();
+        t.setMonth(0,1);
+        if (t.getDay()!==4) t.setMonth(0,1+((4-t.getDay())+7)%7);
+        return 1+Math.ceil((ft-t)/604800000);
+    }
+    function weekLabel(start) {
+        var end = weekEnd(start);
+        var s = (start.getMonth()+1)+'/'+start.getDate();
+        var e = (end.getMonth()+1)+'/'+end.getDate();
+        return '📅 '+start.getFullYear()+'年 '+s+' - '+e+'（第'+isoWeek(start)+'周）';
+    }
+
+    /* ---- 构建周分隔线并插入 DOM ---- */
+    var curWeek = null;
+    allCards.forEach(function(card, idx) {
+        var date = card.dataset.date;
+        if (!date) { cardWeekKey[idx] = null; return; }
+        var ws = getWeekStart(date);
+        var wk = fmt(ws);
+        cardWeekKey[idx] = wk;
+        if (wk !== curWeek) {
+            curWeek = wk;
+            var div = document.createElement('div');
+            div.className = 'week-divider';
+            div.dataset.weekKey = wk;
+            div.innerHTML = '<span class="divider-label">'+weekLabel(ws)+'</span>';
+            grid.insertBefore(div, card);
+            weekDividerMap[wk] = div;
+        }
+    });
+
+    /* ---- 状态 ---- */
+    var currentPage = 1;
+    var pageMode = 'week';       // count | week | month
+    var countPerPage = 20;
+    var weeksPerPage = 2;
+
+    /* ---- 筛选 ---- */
+    function getFiltered() {
+        var q = (document.getElementById('searchBox').value||'').toLowerCase();
+        var sf = document.getElementById('siteFilter').value;
+        var tf = document.getElementById('tagFilter').value;
+        return allCards.filter(function(c) {
+            if (sf && c.dataset.site !== sf) return false;
+            if (tf && !c.dataset.tags.split(',').includes(tf)) return false;
+            if (q && c.dataset.search.indexOf(q) === -1) return false;
+            return true;
+        });
+    }
+
+    /* ---- 分组 ---- */
+    function groupByWeek(cards) {
+        var groups = [], curKey = null, cur = null;
+        cards.forEach(function(c) {
+            var wk = cardWeekKey[allCards.indexOf(c)];
+            if (!wk) return;
+            if (wk !== curKey) { curKey = wk; cur = {key:wk, cards:[]}; groups.push(cur); }
+            cur.cards.push(c);
+        });
+        return groups;
+    }
+    function groupByMonth(cards) {
+        var groups = [], curKey = null, cur = null;
+        cards.forEach(function(c) {
+            var mk = (c.dataset.date||'').substring(0,7);
+            if (!mk) return;
+            if (mk !== curKey) { curKey = mk; cur = {key:mk, cards:[]}; groups.push(cur); }
+            cur.cards.push(c);
+        });
+        return groups;
+    }
+
+    function getTotalPages(filtered) {
+        if (pageMode === 'count') return Math.ceil(filtered.length / countPerPage) || 1;
+        if (pageMode === 'week')  return Math.ceil(groupByWeek(filtered).length / weeksPerPage) || 1;
+        return groupByMonth(filtered).length || 1;
+    }
+
+    /* ---- 渲染 ---- */
+    function render() {
+        var filtered = getFiltered();
+        var totalPages = getTotalPages(filtered);
+        if (currentPage > totalPages) currentPage = 1;
+
+        // 全部隐藏
+        allCards.forEach(function(c) { c.style.display = 'none'; });
+        Object.keys(weekDividerMap).forEach(function(k) { weekDividerMap[k].style.display = 'none'; });
+
+        // 确定当前页可见卡片
+        var visible = [];
+        if (pageMode === 'count') {
+            var start = (currentPage-1) * countPerPage;
+            visible = filtered.slice(start, start + countPerPage);
+        } else if (pageMode === 'week') {
+            var weeks = groupByWeek(filtered);
+            weeks.slice((currentPage-1)*weeksPerPage, (currentPage-1)*weeksPerPage + weeksPerPage)
+                .forEach(function(g) { visible = visible.concat(g.cards); });
+        } else {
+            groupByMonth(filtered).slice(currentPage-1, currentPage)
+                .forEach(function(g) { visible = visible.concat(g.cards); });
+        }
+
+        // 显示卡片 + 对应周分隔线
+        var shown = {};
+        visible.forEach(function(c) {
+            c.style.display = '';
+            var wk = cardWeekKey[allCards.indexOf(c)];
+            if (wk && !shown[wk]) { shown[wk] = true; if (weekDividerMap[wk]) weekDividerMap[wk].style.display = ''; }
+        });
+
+        updateUI(currentPage, totalPages, filtered.length);
+    }
+
+    function updateUI(page, totalPages, totalCards) {
+        document.getElementById('pageInfo').textContent =
+            '第 '+page+' / '+totalPages+' 页（共 '+totalCards+' 篇）';
+        document.getElementById('btnPrev').disabled = (page <= 1);
+        document.getElementById('btnNext').disabled = (page >= totalPages);
+
+        var pn = document.getElementById('pageNumbers');
+        pn.innerHTML = '';
+        var max = 7, sp = Math.max(1, page-3), ep = Math.min(totalPages, sp+max-1);
+        sp = Math.max(1, ep-max+1);
+        for (var i = sp; i <= ep; i++) {
+            var b = document.createElement('button');
+            b.className = 'page-btn' + (i===page ? ' active' : '');
+            b.textContent = i;
+            b.onclick = (function(p) { return function() { currentPage=p; render(); scrollTo(0,0); }; })(i);
+            pn.appendChild(b);
+        }
+
+        // 大小选择器
+        var ss = document.getElementById('sizeSelect');
+        var sr = document.getElementById('sizeRow');
+        ss.innerHTML = '';
+        if (pageMode === 'count') {
+            sr.style.display = '';
+            [10,20,30,50].forEach(function(n) {
+                var o = document.createElement('option'); o.value=n; o.textContent=n+' 篇/页';
+                if (n===countPerPage) o.selected=true; ss.appendChild(o);
+            });
+        } else if (pageMode === 'week') {
+            sr.style.display = '';
+            [1,2,4,8].forEach(function(n) {
+                var o = document.createElement('option'); o.value=n; o.textContent=n+' 周/页';
+                if (n===weeksPerPage) o.selected=true; ss.appendChild(o);
+            });
+        } else { sr.style.display = 'none'; }
+
+        // 底部翻页栏
+        var bottom = document.getElementById('paginationBottom');
+        bottom.innerHTML = '';
+        if (totalPages > 1) {
+            var bi = document.createElement('span');
+            bi.className = 'page-info';
+            bi.textContent = '第 '+page+' / '+totalPages+' 页（共 '+totalCards+' 篇）';
+            bottom.appendChild(bi);
+            var bp = document.createElement('button');
+            bp.className = 'page-btn'; bp.textContent = '‹ 上一页'; bp.disabled = (page<=1);
+            bp.onclick = function() { if(currentPage>1){currentPage--;render();scrollTo(0,0);} };
+            bottom.appendChild(bp);
+            var bn = document.createElement('button');
+            bn.className = 'page-btn'; bn.textContent = '下一页 ›'; bn.disabled = (page>=totalPages);
+            bn.onclick = function() { currentPage++;render();scrollTo(0,0); };
+            bottom.appendChild(bn);
+            var bt = document.createElement('button');
+            bt.className = 'page-btn'; bt.textContent = '返回顶部 ↑';
+            bt.onclick = function() { scrollTo(0,0); };
+            bottom.appendChild(bt);
+        }
+    }
+
+    /* ---- 事件绑定 ---- */
+    document.getElementById('pageMode').onchange = function() { pageMode=this.value; currentPage=1; render(); };
+    document.getElementById('sizeSelect').onchange = function() {
+        if (pageMode==='count') countPerPage=parseInt(this.value);
+        else weeksPerPage=parseInt(this.value);
+        currentPage=1; render();
+    };
+    document.getElementById('btnPrev').onclick = function() { if(currentPage>1){currentPage--;render();scrollTo(0,0);} };
+    document.getElementById('btnNext').onclick = function() { currentPage++;render();scrollTo(0,0); };
+    ['searchBox','siteFilter','tagFilter'].forEach(function(id) {
+        var el = document.getElementById(id);
+        el.oninput = el.onchange = function() { currentPage=1; render(); };
+    });
+    window.setTagFilter = function(tag) {
+        document.getElementById('tagFilter').value = tag;
+        currentPage = 1; render(); scrollTo(0,0);
+    };
+    function scrollTo(x,y){ window.scrollTo({top:y,behavior:'smooth'}); }
+
+    render();
+})();
+</script>
+{% endblock %}

@@ -1,0 +1,1018 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS D:\work\知识分享\new> python run_monitor.py --run-now
+2026-08-25 09:11:38,133 [INFO] monitor: 调度模式：每天 09:00 执行一次
+2026-08-25 09:11:38,133 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-25 09:11:38,133 [INFO] monitor: 立即执行一次采集...
+2026-08-25 09:11:38,134 [INFO] monitor: 🔄 定时采集任务开始 @ 2026-08-25 09:11:38
+2026-08-25 09:11:38,134 [INFO] monitor: 监控服务已启动，按 Ctrl+C 退出
+2026-08-25 09:11:38,134 [INFO] apscheduler.scheduler: Added job "monitor_job" to job store "default"
+2026-08-25 09:11:38,134 [INFO] apscheduler.scheduler: Scheduler started
+2026-08-25 09:11:38,148 [INFO] storage: 已加载 242 篇匹配文章
+2026-08-25 09:11:38,149 [INFO] storage: 已记录 545 个已分析 URL
+2026-08-25 09:11:38,149 [INFO] collect: ============================================================
+2026-08-25 09:11:38,149 [INFO] collect: 开始采集站点: enea (https://www.enea.com/insights/)
+2026-08-25 09:12:11,245 [INFO] collectors.enea: [enea] 获取到 68 篇文章 (2025+)
+2026-08-25 09:12:11,245 [INFO] collect: 站点 enea 列表获取完成，共 68 篇
+2026-08-25 09:12:11,245 [INFO] collect: 站点 enea 无新文章待分析
+2026-08-25 09:12:11,245 [INFO] collect: ============================================================
+2026-08-25 09:12:11,245 [INFO] collect: 开始采集站点: p1sec (https://www.p1sec.com/blog)
+2026-08-25 09:12:11,601 [INFO] collectors.p1sec: [p1sec] 第 1 页找到 82 篇
+2026-08-25 09:12:12,494 [INFO] collectors.p1sec: [p1sec] 第 2 页找到 13 篇
+2026-08-25 09:12:13,388 [INFO] collectors.p1sec: [p1sec] 第 3 页找到 16 篇
+2026-08-25 09:12:14,280 [INFO] collectors.p1sec: [p1sec] 第 4 页找到 4 篇
+2026-08-25 09:12:15,168 [INFO] collectors.p1sec: [p1sec] 第 5 页找到 1 篇
+2026-08-25 09:12:16,067 [INFO] collectors.p1sec: [p1sec] 第 6 页找到 15 篇
+2026-08-25 09:12:16,959 [INFO] collectors.p1sec: [p1sec] 第 7 页找到 15 篇
+2026-08-25 09:12:17,851 [INFO] collectors.p1sec: [p1sec] 第 8 页找到 16 篇
+2026-08-25 09:12:18,741 [INFO] collectors.p1sec: [p1sec] 第 9 页找到 13 篇
+2026-08-25 09:12:19,627 [INFO] collectors.p1sec: [p1sec] 第 10 页找到 7 篇
+2026-08-25 09:12:20,516 [INFO] collectors.p1sec: [p1sec] 第 11 页找到 6 篇
+2026-08-25 09:12:21,488 [INFO] collectors.p1sec: [p1sec] 第 12 页找到 6 篇
+2026-08-25 09:12:22,386 [INFO] collectors.p1sec: [p1sec] 第 13 页找到 14 篇
+2026-08-25 09:12:23,274 [INFO] collectors.p1sec: [p1sec] 第 14 页找到 2 篇
+2026-08-25 09:12:23,275 [INFO] collectors.p1sec: [p1sec] 获取到 43 篇文章 (2025+)
+2026-08-25 09:12:23,276 [INFO] collect: 站点 p1sec 列表获取完成，共 43 篇
+2026-08-25 09:12:23,276 [INFO] collect: 站点 p1sec 无新文章待分析
+2026-08-25 09:12:23,276 [INFO] collect: ============================================================
+2026-08-25 09:12:23,276 [INFO] collect: 开始采集站点: citizenlab (https://citizenlab.ca/reports/)
+2026-08-25 09:12:24,107 [INFO] collectors.citizenlab: [citizenlab] RSS 第 1 页: 10 条
+2026-08-25 09:12:25,720 [INFO] collectors.citizenlab: [citizenlab] RSS 第 2 页: 10 条
+2026-08-25 09:12:26,981 [INFO] collectors.citizenlab: [citizenlab] RSS 第 3 页: 10 条
+2026-08-25 09:12:28,606 [INFO] collectors.citizenlab: [citizenlab] RSS 第 4 页: 10 条
+2026-08-25 09:12:29,860 [INFO] collectors.citizenlab: [citizenlab] RSS 第 5 页: 10 条
+2026-08-25 09:12:31,087 [INFO] collectors.citizenlab: [citizenlab] RSS 第 6 页: 10 条
+2026-08-25 09:12:32,607 [INFO] collectors.citizenlab: [citizenlab] Sitemap: 370 个 research URL，逐篇提取日期
+2026-08-25 09:12:51,315 [INFO] collectors.citizenlab: [citizenlab] 已检查 50/370，跳过 50 篇(日期<2025-12-30)
+2026-08-25 09:13:09,672 [INFO] collectors.citizenlab: [citizenlab] 已检查 100/370，跳过 100 篇(日期<2025-12-30)
+2026-08-25 09:13:27,149 [INFO] collectors.citizenlab: [citizenlab] ✅ (148/370) 2026-02-02 | Avoiding the Kitchen Sink
+2026-08-25 09:13:27,400 [INFO] collectors.citizenlab: [citizenlab] ✅ (149/370) 2026-02-02 | An Analysis of Chinese Censorship Bias i
+2026-08-25 09:13:27,778 [INFO] collectors.citizenlab: [citizenlab] ✅ (150/370) 2026-02-04 | Gender-Based Digital Transnational Repre
+2026-08-25 09:13:28,151 [INFO] collectors.citizenlab: [citizenlab] ✅ (151/370) 2026-02-04 | Gender-based digital transnational repre
+2026-08-25 09:13:28,788 [INFO] collectors.citizenlab: [citizenlab] ✅ (153/370) 2026-02-17 | Not Safe for Politics
+2026-08-25 09:13:29,921 [INFO] collectors.citizenlab: [citizenlab] ✅ (156/370) 2026-03-12 | Hidden Links
+2026-08-25 09:13:30,180 [INFO] collectors.citizenlab: [citizenlab] ✅ (157/370) 2026-03-12 | What WeChat Knows
+2026-08-25 09:13:30,547 [INFO] collectors.citizenlab: [citizenlab] ✅ (158/370) 2026-03-12 | Targeted Across Borders
+2026-08-25 09:13:30,915 [INFO] collectors.citizenlab: [citizenlab] ✅ (159/370) 2026-03-12 | Towards a cyber security strategy for gl
+2026-08-25 09:13:32,270 [INFO] collectors.citizenlab: [citizenlab] ✅ (164/370) 2026-04-13 | Civil Society and Access to Justice
+2026-08-25 09:13:36,442 [INFO] collectors.citizenlab: [citizenlab] ✅ (176/370) 2026-04-27 | Tall Tales
+2026-08-25 09:13:36,761 [INFO] collectors.citizenlab: [citizenlab] ✅ (177/370) 2026-04-09 | Uncovering Webloc
+2026-08-25 09:13:37,057 [INFO] collectors.citizenlab: [citizenlab] ✅ (178/370) 2026-04-23 | Bad Connection
+2026-08-25 09:13:37,868 [INFO] collectors.citizenlab: [citizenlab] ✅ (181/370) 2026-01-22 | From Protest to Peril
+2026-08-25 09:13:38,133 [INFO] collectors.citizenlab: [citizenlab] ✅ (182/370) 2026-06-02 | (Un)forced Errors
+2026-08-25 09:13:38,806 [INFO] collectors.citizenlab: [citizenlab] ✅ (184/370) 2026-06-25 | Russia Breaks Into Human Rights Activist
+2026-08-25 09:13:39,167 [INFO] collectors.citizenlab: [citizenlab] ✅ (185/370) 2026-07-02 | How to Combat Transnational Repression
+2026-08-25 09:13:43,940 [INFO] collectors.citizenlab: [citizenlab] 已检查 200/370，跳过 183 篇(日期<2025-12-30)
+2026-08-25 09:14:01,900 [INFO] collectors.citizenlab: [citizenlab] 已检查 250/370，跳过 233 篇(日期<2025-12-30)
+2026-08-25 09:14:21,722 [INFO] collectors.citizenlab: [citizenlab] 已检查 300/370，跳过 283 篇(日期<2025-12-30)
+2026-08-25 09:14:40,591 [INFO] collectors.citizenlab: [citizenlab] 已检查 350/370，跳过 333 篇(日期<2025-12-30)
+2026-08-25 09:14:47,504 [INFO] collectors.citizenlab: [citizenlab] ✅ (369/370) 2026-07-03 | Espionage Against the European Parliamen
+2026-08-25 09:14:48,125 [INFO] collectors.citizenlab: [citizenlab] Sitemap: 检查 370 篇，通过 18 篇，跳过 352 篇
+2026-08-25 09:14:48,125 [INFO] collectors.citizenlab: [citizenlab] 获取到 77 篇文章 (>=2025-12-30)
+2026-08-25 09:14:48,126 [INFO] collect: 站点 citizenlab 列表获取完成，共 77 篇
+2026-08-25 09:14:48,126 [INFO] collect: 站点 citizenlab 无新文章待分析
+2026-08-25 09:14:48,126 [INFO] collect: ============================================================
+2026-08-25 09:14:48,126 [INFO] collect: 开始采集站点: crowdstrike (https://www.crowdstrike.com/en-us/blog/)
+2026-08-25 09:15:04,565 [INFO] collectors.crowdstrike: [crowdstrike] 获取到 45 篇文章 (2025+)
+2026-08-25 09:15:04,566 [INFO] collect: 站点 crowdstrike 列表获取完成，共 45 篇
+2026-08-25 09:15:04,567 [INFO] collect: 站点 crowdstrike 无新文章待分析
+2026-08-25 09:15:04,567 [INFO] collect: ============================================================
+2026-08-25 09:15:04,568 [INFO] collect: 生成可视化网页...
+2026-08-25 09:15:04,654 [INFO] generator: 已生成列表页 (242 篇匹配文章)
+2026-08-25 09:15:04,770 [INFO] generator: 已生成 242 个文章详情页
+2026-08-25 09:15:04,771 [INFO] collect: ✅ 完成！已保存 242 篇匹配文章（共分析 545 篇），网页已生成到: D:\work\知识分享\new\output
+2026-08-25 09:15:04,771 [INFO] collect:    用浏览器打开: D:\work\知识分享\new\output\index.html
+2026-08-25 09:15:04,773 [INFO] monitor: ✅ 定时采集任务完成，耗时 207 秒
+2026-08-26 09:00:01,389 [WARNING] apscheduler.executors.default: Run time of job "monitor_job (trigger: cron[hour='9', minute='0'], next run at: 2026-08-26 09:00:00 CST)" was missed by 0:00:01.389508
+2026-08-26 14:48:03,163 [INFO] monitor: 监控服务已停止
+PS D:\work\知识分享\new>
+PS D:\work\知识分享\new>
+PS D:\work\知识分享\new>
+PS D:\work\知识分享\new> python run_monitor.py --run-now
+2026-08-26 14:48:05,102 [INFO] monitor: 调度模式：每天 09:00 执行一次
+2026-08-26 14:48:05,102 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-26 14:48:05,103 [INFO] monitor: 立即执行一次采集...
+2026-08-26 14:48:05,104 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-26 14:48:05,104 [INFO] monitor: 监控服务已启动，按 Ctrl+C 退出
+2026-08-26 14:48:05,104 [INFO] apscheduler.scheduler: Added job "monitor_job" to job store "default"
+2026-08-26 14:48:05,104 [INFO] apscheduler.scheduler: Added job "monitor_job" to job store "default"
+2026-08-26 14:48:05,104 [INFO] apscheduler.scheduler: Scheduler started
+2026-08-26 14:48:05,105 [INFO] apscheduler.executors.default: Running job "monitor_job (trigger: date[2026-08-26 14:48:05 CST], next run at: 2026-08-26 14:48:05 CST)" (scheduled at 2026-08-26 14:48:05.104200+08:00)
+2026-08-26 14:48:05,105 [INFO] apscheduler.scheduler: Removed job run_now
+2026-08-26 14:48:05,105 [INFO] monitor: 🔄 定时采集任务开始 @ 2026-08-26 14:48:05
+2026-08-26 14:48:05,121 [INFO] storage: 已加载 244 篇匹配文章
+2026-08-26 14:48:05,122 [INFO] storage: 已记录 638 个已分析 URL
+2026-08-26 14:48:05,122 [INFO] collect: ============================================================
+2026-08-26 14:48:05,122 [INFO] collect: 开始采集站点: enea (https://www.enea.com/insights/)
+2026-08-26 14:48:07,184 [INFO] collectors.enea: [enea] 获取到 0 篇文章 (2025+)
+2026-08-26 14:48:07,185 [WARNING] collect: 站点 enea 未获取到文章
+2026-08-26 14:48:07,185 [INFO] collect: ============================================================
+2026-08-26 14:48:07,186 [INFO] collect: 开始采集站点: p1sec (https://www.p1sec.com/blog)
+2026-08-26 14:48:08,051 [INFO] collectors.p1sec: [p1sec] 第 1 页找到 82 篇
+2026-08-26 14:48:11,078 [INFO] collectors.p1sec: [p1sec] 第 2 页找到 13 篇
+2026-08-26 14:48:12,104 [INFO] collectors.p1sec: [p1sec] 第 3 页找到 16 篇
+2026-08-26 14:48:14,095 [INFO] collectors.p1sec: [p1sec] 第 4 页找到 4 篇
+2026-08-26 14:48:15,137 [INFO] collectors.p1sec: [p1sec] 第 5 页找到 1 篇
+2026-08-26 14:48:16,139 [INFO] collectors.p1sec: [p1sec] 第 6 页找到 15 篇
+2026-08-26 14:48:17,157 [INFO] collectors.p1sec: [p1sec] 第 7 页找到 15 篇
+2026-08-26 14:48:18,186 [INFO] collectors.p1sec: [p1sec] 第 8 页找到 16 篇
+2026-08-26 14:48:19,165 [INFO] collectors.p1sec: [p1sec] 第 9 页找到 13 篇
+2026-08-26 14:48:20,219 [INFO] collectors.p1sec: [p1sec] 第 10 页找到 7 篇
+2026-08-26 14:48:21,235 [INFO] collectors.p1sec: [p1sec] 第 11 页找到 6 篇
+2026-08-26 14:48:22,231 [INFO] collectors.p1sec: [p1sec] 第 12 页找到 6 篇
+2026-08-26 14:48:23,218 [INFO] collectors.p1sec: [p1sec] 第 13 页找到 14 篇
+2026-08-26 14:48:24,225 [INFO] collectors.p1sec: [p1sec] 第 14 页找到 2 篇
+2026-08-26 14:48:24,226 [INFO] collectors.p1sec: [p1sec] 获取到 126 篇文章 (2025+)
+2026-08-26 14:48:24,226 [INFO] collect: 站点 p1sec 列表获取完成，共 126 篇
+2026-08-26 14:48:24,226 [INFO] collect: [p1sec] (121/126) 提取正文: The Role of Telecom Managed Security Service Provi
+2026-08-26 14:48:25,385 [INFO] collect: [p1sec] (122/126) 提取正文: Global Titles and Mobile Network Security - Propos
+2026-08-26 14:48:26,499 [INFO] collect: [p1sec] (123/126) 提取正文: What Are Mobile Network Protocols?
+2026-08-26 14:48:27,509 [INFO] collect: [p1sec] (124/126) 提取正文: Key Mobile Network Equipment and Functions
+2026-08-26 14:48:28,819 [INFO] collect: [p1sec] (125/126) 提取正文: What is Mobile Network Security?
+2026-08-26 14:48:29,776 [INFO] collect: [p1sec] (126/126) 提取正文: STIR/SHAKEN and MAN: A New Era in Telecom Security
+2026-08-26 14:48:31,102 [INFO] collect: 站点 p1sec 待分析 6 篇（并发=3）
+2026-08-26 14:48:54,897 [INFO] collect: [p1sec] (1/6) ✅ 匹配保存: The Role of Telecom Managed Security Ser | 标签: 信令攻击, 5G安全
+2026-08-26 14:48:59,378 [INFO] collect: [p1sec] (2/6) ✅ 匹配保存: Global Titles and Mobile Network Securit | 标签: 信令攻击
+2026-08-26 14:49:00,162 [INFO] collect: [p1sec] (3/6) ✅ 匹配保存: What Are Mobile Network Protocols? | 标签: 信令攻击, 2G安全, 3G安全, 4G安全, 5G安全
+2026-08-26 14:49:34,356 [INFO] collect: [p1sec] (4/6) ✅ 匹配保存: What is Mobile Network Security? | 标签: 信令攻击, 5G安全, 4G安全, 2G安全
+2026-08-26 14:49:43,708 [INFO] collect: [p1sec] (5/6) ✅ 匹配保存: STIR/SHAKEN and MAN: A New Era in Teleco | 标签: 信令攻击
+2026-08-26 14:50:07,349 [INFO] collect: [p1sec] (6/6) ✅ 匹配保存: Key Mobile Network Equipment and Functio | 标签: 核心网网元
+2026-08-26 14:50:07,369 [INFO] storage: 已保存 250 篇匹配文章到 D:\work\知识分享\new\data\articles.json
+2026-08-26 14:50:07,371 [INFO] collect: 站点 p1sec 完成: 匹配/保存 6 篇, 不匹配 0 篇
+2026-08-26 14:50:07,371 [INFO] collect: ============================================================
+2026-08-26 14:50:07,371 [INFO] collect: 开始采集站点: citizenlab (https://citizenlab.ca/reports/)
+2026-08-26 14:50:10,150 [INFO] collectors.citizenlab: [citizenlab] RSS 第 1 页: 10 条
+2026-08-26 14:50:11,799 [INFO] collectors.citizenlab: [citizenlab] RSS 第 2 页: 10 条
+2026-08-26 14:50:13,463 [INFO] collectors.citizenlab: [citizenlab] RSS 第 3 页: 10 条
+2026-08-26 14:50:15,123 [INFO] collectors.citizenlab: [citizenlab] RSS 第 4 页: 10 条
+2026-08-26 14:50:16,387 [INFO] collectors.citizenlab: [citizenlab] RSS 第 5 页: 10 条
+2026-08-26 14:50:17,674 [INFO] collectors.citizenlab: [citizenlab] RSS 第 6 页: 10 条
+2026-08-26 14:50:19,321 [INFO] collectors.citizenlab: [citizenlab] RSS 第 7 页: 10 条
+2026-08-26 14:50:20,587 [INFO] collectors.citizenlab: [citizenlab] RSS 第 8 页: 10 条
+2026-08-26 14:50:21,941 [INFO] collectors.citizenlab: [citizenlab] RSS 第 9 页: 10 条
+2026-08-26 14:50:25,018 [INFO] collectors.citizenlab: [citizenlab] RSS 第 10 页: 10 条
+2026-08-26 14:50:27,634 [INFO] collectors.citizenlab: [citizenlab] RSS 第 11 页: 10 条
+2026-08-26 14:50:29,479 [INFO] collectors.citizenlab: [citizenlab] RSS 第 12 页: 10 条
+2026-08-26 14:50:31,179 [INFO] collectors.citizenlab: [citizenlab] Sitemap: 370 个 research URL，逐篇提取日期
+2026-08-26 14:51:04,772 [INFO] collectors.citizenlab: [citizenlab] 已检查 50/370，跳过 50 篇(日期<2023-9-30)
+2026-08-26 14:51:27,737 [INFO] collectors.citizenlab: [citizenlab] ✅ (88/370) 2024-10-15 | 【我們繼續聊天？】常見問題
+2026-08-26 14:51:28,926 [INFO] collectors.citizenlab: [citizenlab] ✅ (90/370) 2024-01-12 | Mobile security vulnerabilities threaten
+2026-08-26 14:51:35,791 [INFO] collectors.citizenlab: [citizenlab] 已检查 100/370，跳过 98 篇(日期<2023-9-30)
+2026-08-26 14:51:41,152 [INFO] collectors.citizenlab: [citizenlab] ✅ (108/370) 2025-09-25 | Keyword Censorship in Chinese Mobile Gam
+2026-08-26 14:51:50,816 [INFO] collectors.citizenlab: [citizenlab] ✅ (123/370) 2024-12-11 | Turkey
+2026-08-26 14:51:51,241 [INFO] collectors.citizenlab: [citizenlab] ✅ (124/370) 2025-04-28 | Weaponized Words
+2026-08-26 14:51:51,765 [INFO] collectors.citizenlab: [citizenlab] ✅ (125/370) 2025-03-19 | Virtue or Vice? A First Look at Paragon’
+2026-08-26 14:51:52,261 [INFO] collectors.citizenlab: [citizenlab] ✅ (126/370) 2025-02-24 | Canada-U.S. Cross-Border Surveillance Ne
+2026-08-26 14:51:52,726 [INFO] collectors.citizenlab: [citizenlab] ✅ (127/370) 2025-02-12 | Network Security Issues in RedNote
+2026-08-26 14:51:53,226 [INFO] collectors.citizenlab: [citizenlab] ✅ (128/370) 2024-12-05 | Something to Remember Us By
+2026-08-26 14:51:53,640 [INFO] collectors.citizenlab: [citizenlab] ✅ (129/370) 2024-12-02 | No Escape
+2026-08-26 14:51:54,194 [INFO] collectors.citizenlab: [citizenlab] ✅ (130/370) 2024-11-25 | Banned Books
+2026-08-26 14:51:56,253 [INFO] collectors.citizenlab: [citizenlab] ✅ (135/370) 2025-12-10 | Tracking GhostNet
+2026-08-26 14:52:05,393 [INFO] collectors.citizenlab: [citizenlab] ✅ (148/370) 2026-02-02 | Avoiding the Kitchen Sink
+2026-08-26 14:52:06,028 [INFO] collectors.citizenlab: [citizenlab] ✅ (149/370) 2026-02-02 | An Analysis of Chinese Censorship Bias i
+2026-08-26 14:52:06,696 [INFO] collectors.citizenlab: [citizenlab] ✅ (150/370) 2026-02-04 | Gender-Based Digital Transnational Repre
+2026-08-26 14:52:07,303 [INFO] collectors.citizenlab: [citizenlab] ✅ (151/370) 2026-02-04 | Gender-based digital transnational repre
+2026-08-26 14:52:08,525 [INFO] collectors.citizenlab: [citizenlab] ✅ (153/370) 2026-02-17 | Not Safe for Politics
+2026-08-26 14:52:09,980 [INFO] collectors.citizenlab: [citizenlab] ✅ (156/370) 2026-03-12 | Hidden Links
+2026-08-26 14:52:10,372 [INFO] collectors.citizenlab: [citizenlab] ✅ (157/370) 2026-03-12 | What WeChat Knows
+2026-08-26 14:52:11,211 [INFO] collectors.citizenlab: [citizenlab] ✅ (158/370) 2026-03-12 | Targeted Across Borders
+2026-08-26 14:52:12,331 [INFO] collectors.citizenlab: [citizenlab] ✅ (159/370) 2026-03-12 | Towards a cyber security strategy for gl
+2026-08-26 14:52:14,124 [INFO] collectors.citizenlab: [citizenlab] ✅ (162/370) 2025-06-16 | Unspoken Implications
+2026-08-26 14:52:14,509 [INFO] collectors.citizenlab: [citizenlab] ✅ (163/370) 2025-06-18 | Same Sea, New Phish
+2026-08-26 14:52:14,965 [INFO] collectors.citizenlab: [citizenlab] ✅ (164/370) 2026-04-13 | Civil Society and Access to Justice
+2026-08-26 14:52:15,390 [INFO] collectors.citizenlab: [citizenlab] ✅ (165/370) 2024-12-11 | Russia
+2026-08-26 14:52:15,843 [INFO] collectors.citizenlab: [citizenlab] ✅ (166/370) 2024-12-12 | Meron Estefanos
+2026-08-26 14:52:16,248 [INFO] collectors.citizenlab: [citizenlab] ✅ (167/370) 2024-12-11 | Iran
+2026-08-26 14:52:16,899 [INFO] collectors.citizenlab: [citizenlab] ✅ (168/370) 2024-12-11 | Azerbaijan
+2026-08-26 14:52:17,263 [INFO] collectors.citizenlab: [citizenlab] ✅ (169/370) 2024-12-11 | Eritrea
+2026-08-26 14:52:17,757 [INFO] collectors.citizenlab: [citizenlab] ✅ (170/370) 2024-12-11 | Xinjiang, China
+2026-08-26 14:52:18,287 [INFO] collectors.citizenlab: [citizenlab] ✅ (171/370) 2024-12-12 | Mariam AlKhawaja
+2026-08-26 14:52:18,699 [INFO] collectors.citizenlab: [citizenlab] ✅ (172/370) 2024-12-12 | Arwa
+2026-08-26 14:52:19,185 [INFO] collectors.citizenlab: [citizenlab] ✅ (173/370) 2024-12-12 | Fatima
+2026-08-26 14:52:19,613 [INFO] collectors.citizenlab: [citizenlab] ✅ (174/370) 2024-12-12 | Dounia Filali
+2026-08-26 14:52:19,982 [INFO] collectors.citizenlab: [citizenlab] ✅ (175/370) 2024-12-11 | Meryem
+2026-08-26 14:52:20,571 [INFO] collectors.citizenlab: [citizenlab] ✅ (176/370) 2026-04-27 | Tall Tales
+2026-08-26 14:52:21,226 [INFO] collectors.citizenlab: [citizenlab] ✅ (177/370) 2026-04-09 | Uncovering Webloc
+2026-08-26 14:52:21,691 [INFO] collectors.citizenlab: [citizenlab] ✅ (178/370) 2026-04-23 | Bad Connection
+2026-08-26 14:52:22,539 [INFO] collectors.citizenlab: [citizenlab] ✅ (179/370) 2025-04-16 | JUICYJAM
+2026-08-26 14:52:24,003 [INFO] collectors.citizenlab: [citizenlab] ✅ (181/370) 2026-01-22 | From Protest to Peril
+2026-08-26 14:52:24,490 [INFO] collectors.citizenlab: [citizenlab] ✅ (182/370) 2026-06-02 | (Un)forced Errors
+2026-08-26 14:52:24,877 [INFO] collectors.citizenlab: [citizenlab] ✅ (183/370) 2025-06-12 | Graphite Caught
+2026-08-26 14:52:25,341 [INFO] collectors.citizenlab: [citizenlab] ✅ (184/370) 2026-06-25 | Russia Breaks Into Human Rights Activist
+2026-08-26 14:52:25,667 [INFO] collectors.citizenlab: [citizenlab] ✅ (185/370) 2026-07-02 | How to Combat Transnational Repression
+2026-08-26 14:52:26,191 [INFO] collectors.citizenlab: [citizenlab] ✅ (186/370) 2024-10-15 | Should We Chat, Too? Security Analysis o
+2026-08-26 14:52:26,562 [INFO] collectors.citizenlab: [citizenlab] ✅ (187/370) 2024-08-14 | Rivers of Phish
+2026-08-26 14:52:26,906 [INFO] collectors.citizenlab: [citizenlab] ✅ (188/370) 2024-05-30 | By Whose Authority? Pegasus Targeting of
+2026-08-26 14:52:27,380 [INFO] collectors.citizenlab: [citizenlab] ✅ (189/370) 2024-04-23 | The Not-So-Silent Type
+2026-08-26 14:52:27,844 [INFO] collectors.citizenlab: [citizenlab] ✅ (190/370) 2024-02-07 | PAPERWALL
+2026-08-26 14:52:34,022 [INFO] collectors.citizenlab: [citizenlab] 已检查 200/370，跳过 151 篇(日期<2023-9-30)
+2026-08-26 14:53:05,063 [INFO] collectors.citizenlab: [citizenlab] 已检查 250/370，跳过 201 篇(日期<2023-9-30)
+2026-08-26 14:53:36,672 [INFO] collectors.citizenlab: [citizenlab] 已检查 300/370，跳过 251 篇(日期<2023-9-30)
+2026-08-26 14:54:03,864 [INFO] collectors.citizenlab: [citizenlab] 已检查 350/370，跳过 301 篇(日期<2023-9-30)
+2026-08-26 14:54:14,716 [INFO] collectors.citizenlab: [citizenlab] ✅ (369/370) 2026-07-03 | Espionage Against the European Parliamen
+2026-08-26 14:54:15,532 [INFO] collectors.citizenlab: [citizenlab] ✅ (370/370) 2025-10-14 | We Say You Want a Revolution
+2026-08-26 14:54:15,532 [INFO] collectors.citizenlab: [citizenlab] Sitemap: 检查 370 篇，通过 51 篇，跳过 319 篇
+2026-08-26 14:54:15,532 [INFO] collectors.citizenlab: [citizenlab] 获取到 170 篇文章 (>=2023-9-30)
+2026-08-26 14:54:15,533 [INFO] collect: 站点 citizenlab 列表获取完成，共 170 篇
+2026-08-26 14:54:15,533 [INFO] collect: 站点 citizenlab 无新文章待分析
+2026-08-26 14:54:15,533 [INFO] collect: ============================================================
+2026-08-26 14:54:15,533 [INFO] collect: 开始采集站点: crowdstrike (https://www.crowdstrike.com/en-us/blog/)
+2026-08-26 14:54:44,780 [INFO] collectors.crowdstrike: [crowdstrike] 获取到 52 篇文章 (2025+)
+2026-08-26 14:54:44,783 [INFO] collect: 站点 crowdstrike 列表获取完成，共 52 篇
+2026-08-26 14:54:44,784 [INFO] collect: 站点 crowdstrike 无新文章待分析
+2026-08-26 14:54:44,784 [INFO] collect: ============================================================
+2026-08-26 14:54:44,785 [INFO] collect: 生成可视化网页...
+2026-08-26 14:54:44,863 [INFO] generator: 已生成列表页 (250 篇匹配文章)
+2026-08-26 14:54:44,983 [INFO] generator: 已生成 250 个文章详情页
+2026-08-26 14:54:44,984 [INFO] collect: ✅ 完成！已保存 250 篇匹配文章（共分析 644 篇），网页已生成到: D:\work\知识分享\new\output
+2026-08-26 14:54:44,984 [INFO] collect:    用浏览器打开: D:\work\知识分享\new\output\index.html
+2026-08-26 14:54:44,986 [INFO] monitor: ✅ 定时采集任务完成，耗时 400 秒
+2026-08-26 14:54:44,986 [INFO] apscheduler.executors.default: Job "monitor_job (trigger: date[2026-08-26 14:48:05 CST], next run at: 2026-08-26 14:48:05 CST)" executed successfully
+2026-08-26 16:19:25,608 [INFO] monitor: 监控服务已停止
+PS D:\work\知识分享\new> python run_monitor.py
+2026-08-26 19:07:27,251 [INFO] monitor: 调度模式：每天 09:00 执行一次
+2026-08-26 19:07:27,251 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-26 19:07:27,251 [INFO] monitor: 监控服务已启动，按 Ctrl+C 退出
+2026-08-26 19:07:27,251 [INFO] apscheduler.scheduler: Added job "monitor_job" to job store "default"
+2026-08-26 19:07:27,251 [INFO] apscheduler.scheduler: Scheduler started
+2026-08-26 19:24:54,642 [INFO] monitor: 监控服务已停止
+PS D:\work\知识分享\new> python run_monitor.py
+2026-08-26 19:28:33,166 [INFO] monitor: 调度模式：每天 09:00 执行一次
+2026-08-26 19:28:33,166 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-08-26 19:28:33,166 [INFO] monitor: 监控服务已启动，按 Ctrl+C 退出
+2026-08-26 19:28:33,166 [INFO] apscheduler.scheduler: Added job "monitor_job" to job store "default"
+2026-08-26 19:28:33,166 [INFO] apscheduler.scheduler: Scheduler started
+2026-08-27 09:00:00,011 [INFO] apscheduler.executors.default: Running job "monitor_job (trigger: cron[hour='9', minute='0'], next run at: 2026-08-27 09:00:00 CST)" (scheduled at 2026-08-27 09:00:00+08:00)
+2026-08-27 09:00:00,013 [INFO] monitor: 🔄 定时采集任务开始 @ 2026-08-27 09:00:00
+2026-08-27 09:00:00,032 [INFO] storage: 已加载 250 篇匹配文章
+2026-08-27 09:00:00,032 [INFO] storage: 已记录 644 个已分析 URL
+2026-08-27 09:00:00,032 [INFO] collect: ============================================================
+2026-08-27 09:00:00,033 [INFO] collect: 开始采集站点: enea (https://www.enea.com/insights/)
+2026-08-27 09:02:11,801 [INFO] collectors.enea: [enea] 获取到 308 篇文章 (2025+)
+2026-08-27 09:02:11,802 [INFO] collect: 站点 enea 列表获取完成，共 308 篇
+2026-08-27 09:02:11,802 [INFO] collect: [enea] (170/308) 提取正文: Enea CTO Cathal Mc Daid Recognized by Commsrisk fo
+2026-08-27 09:02:12,603 [INFO] collect: [enea] (171/308) 提取正文: GenAI in Telecom 2025 – Machine Learned Friend or
+2026-08-27 09:02:13,404 [INFO] collect: [enea] (174/308) 提取正文: Enea publishes the definitive technical guide to W
+2026-08-27 09:02:14,205 [INFO] collect: [enea] (184/308) 提取正文: WBA proposes a ‘zero-touch’ onboarding for IoT via
+2026-08-27 09:02:15,006 [INFO] collect: [enea] (187/308) 提取正文: 4 Ways to Fight AI-Based Fraud
+2026-08-27 09:02:15,807 [INFO] collect: [enea] (199/308) 提取正文: Vodafone and Meta’s collaboration is a glimpse int
+2026-08-27 09:02:16,608 [INFO] collect: [enea] (201/308) 提取正文: Custocy Teams Up with Enea to Boost AI-Based Netwo
+2026-08-27 09:02:17,409 [INFO] collect: [enea] (209/308) 提取正文: Enea’s Research on The Mobile Network Battlefield
+2026-08-27 09:02:18,211 [INFO] collect: [enea] (211/308) 提取正文: Mobile phones being used by both sides to identify
+2026-08-27 09:02:19,011 [INFO] collect: [enea] (212/308) 提取正文: National telecom regulator reveals new telemarketi
+2026-08-27 09:02:19,813 [INFO] collect: [enea] (222/308) 提取正文: Telecom Egypt Deploys Enea’s Voice Firewall to Pro
+2026-08-27 09:02:20,614 [INFO] collect: [enea] (226/308) 提取正文: OpenRoaming: Wi-Fi as Secure andSeamless as Cellul
+2026-08-27 09:02:21,415 [INFO] collect: [enea] (234/308) 提取正文: RSAC 2024: 5 Actionable Takeaways for Cybersecurit
+2026-08-27 09:02:22,216 [INFO] collect: [enea] (235/308) 提取正文: Storm-0539 Cybercrime Gang: Microsoft Alerts Compa
+2026-08-27 09:02:23,017 [INFO] collect: [enea] (236/308) 提取正文: Cyber-criminals Exploit Cloud Storage for SMS Phis
+2026-08-27 09:02:23,818 [INFO] collect: [enea] (237/308) 提取正文: Cyber-criminals using AWS, Google and IBM services
+2026-08-27 09:02:24,619 [INFO] collect: [enea] (238/308) 提取正文: Top Cloud Services Used for Malicious Website Redi
+2026-08-27 09:02:25,420 [INFO] collect: [enea] (241/308) 提取正文: How to Combat Caller ID Spoofing and Voice Fraud
+2026-08-27 09:02:26,221 [INFO] collect: [enea] (242/308) 提取正文: Why Wi-Fi offloading needs a reboot in 2024
+2026-08-27 09:02:27,022 [INFO] collect: [enea] (245/308) 提取正文: Establishing MoTIF: The Mobile Threat Intelligence
+2026-08-27 09:02:27,823 [INFO] collect: [enea] (246/308) 提取正文: Artificial Inflation of Traffic: An Existential Th
+2026-08-27 09:02:28,624 [INFO] collect: [enea] (247/308) 提取正文: Enea, Zain KSA to Pilot World’s First Mobile Netwo
+2026-08-27 09:02:29,425 [INFO] collect: [enea] (250/308) 提取正文: Countering Voice Fraud in the Age of AI
+2026-08-27 09:02:30,226 [INFO] collect: [enea] (251/308) 提取正文: Model, Implement, Act & Repeat – Let AI & Optimiza
+2026-08-27 09:02:31,027 [INFO] collect: [enea] (252/308) 提取正文: Enterprises Face Significant Losses From Mobile Fr
+2026-08-27 09:02:31,828 [INFO] collect: [enea] (259/308) 提取正文: Mobile Survey Identifies Global Security Gaps as N
+2026-08-27 09:02:32,629 [INFO] collect: [enea] (266/308) 提取正文: Enea’s Blog Detailing Methods of Tracking Mobile D
+2026-08-27 09:02:33,430 [INFO] collect: [enea] (267/308) 提取正文: Enea IoT CCS wins Mobile Ecosystem Forum’s Mobile
+2026-08-27 09:02:34,231 [INFO] collect: [enea] (268/308) 提取正文: Vishing, Smishing and Phishing Attacks skyrocket 1
+2026-08-27 09:02:35,032 [INFO] collect: [enea] (269/308) 提取正文: The Threat of SMS is Surging: Report by Enea Highl
+2026-08-27 09:02:35,833 [INFO] collect: [enea] (271/308) 提取正文: Winners of the MEFFYS 2024 announced – the ‘Oscars
+2026-08-27 09:02:36,633 [INFO] collect: [enea] (272/308) 提取正文: How Russia and Ukraine Track Mobile Phones on the
+2026-08-27 09:02:37,434 [INFO] collect: [enea] (282/308) 提取正文: Product Review: Enea Qosmos Threat Detection SDK
+2026-08-27 09:02:38,236 [INFO] collect: [enea] (299/308) 提取正文: Road to 5G: Navigating the complexities of 5G hype
+2026-08-27 09:02:39,037 [INFO] collect: 站点 enea 待分析 139 篇（并发=3）
+2026-08-27 09:02:39,038 [WARNING] ai_analyzer: 文章无正文内容，跳过: Enea CTO Cathal Mc Daid Recognized by Commsrisk for Threat Intelligence Research
+2026-08-27 09:02:39,038 [WARNING] ai_analyzer: 文章无正文内容，跳过: GenAI in Telecom 2025 – Machine Learned Friend or AI Generated Enemy
+2026-08-27 09:02:39,042 [INFO] collect: [enea] (1/139) ⏭️ 不匹配跳过: Enea CTO Cathal Mc Daid Recognized by Co | 类型: 未分类 | 链接: https://www.enea.com/insights/enea-cto-cathal-mc-daid-recognized-by-commsrisk-for-threat-intelligence-research/
+2026-08-27 09:02:39,043 [WARNING] ai_analyzer: 文章无正文内容，跳过: Enea publishes the definitive technical guide to Wi-Fi Offloading
+2026-08-27 09:02:39,043 [INFO] collect: [enea] (2/139) ⏭️ 不匹配跳过: GenAI in Telecom 2025 – Machine Learned  | 类型: 未分类 | 链接: https://www.enea.com/insights/genai-in-telecom-2025-machine-learned-friend-or-ai-generated-enemy/
+2026-08-27 09:02:39,044 [INFO] collect: [enea] (3/139) ⏭️ 不匹配跳过: Enea publishes the definitive technical  | 类型: 未分类 | 链接: https://www.enea.com/insights/enea-publishes-the-definitive-technical-guide-to-wi-fi-offloading/
+2026-08-27 09:02:48,039 [INFO] collect: [enea] (4/139) ⏭️ 不匹配跳过: Wi-Fi卸载与设备 | 类型: Wi-Fi卸载技术、网络选择机制与Passpoint配置指南 | 链接: https://www.enea.com/insights/wi-fi-offloading-and-the-device/
+2026-08-27 09:02:49,055 [INFO] collect: [enea] (5/139) ⏭️ 不匹配跳过: 点播网络研讨会：2024年网络威胁检测现状：赋能安全以跟上业务与网络转型的步伐 | 类型: 网络安全/网络威胁检测与入侵检测 | 链接: https://www.enea.com/insights/on-demand-webinar-2024-state-of-network-threat-detection-enabling-security-to-keep-up-with-business-network-transformations/
+2026-08-27 09:02:53,863 [INFO] collect: [enea] (6/139) ⏭️ 不匹配跳过: 来电显示欺骗防护买家指南 | 类型: 通信语音安全与电信反欺诈（主要涉及来电显示欺骗防护与语音防火墙选型） | 链接: https://www.enea.com/insights/the-buyers-guide-to-caller-id-spoofing-protection/
+2026-08-27 09:02:55,919 [INFO] collect: [enea] (7/139) ⏭️ 不匹配跳过: 新白皮书：Wi-Fi卸载——如何实施？ | 类型: Wi-Fi卸载技术指南/网络通信技术白皮书 | 链接: https://www.enea.com/insights/new-white-paper-wifi-offloading-how/
+2026-08-27 09:03:07,453 [INFO] collect: [enea] (8/139) ⏭️ 不匹配跳过: 为什么 Custocy 选择 Enea 的 DPI 与威胁检测技术用于其 AI  | 类型: 网络安全产品与技术集成 / AI赋能的网络检测与响应(NDR) | 链接: https://www.enea.com/insights/why-custocy-chose-eneas-dpi-threat-detection-technology-for-its-ai-ndr-solution/
+2026-08-27 09:03:18,351 [INFO] collect: [enea] (9/139) ✅ 匹配保存: EAP与基于SIM认证的无缝接入 | 标签: 5G安全, 4G安全, 3G安全, 核心网网元
+2026-08-27 09:03:31,868 [INFO] collect: [enea] (10/139) ⏭️ 不匹配跳过: Telenor在边缘为AI应用提供5G网络切片 | 类型: 5G网络切片与边缘AI应用解决方案及商业案例介绍 | 链接: https://www.enea.com/insights/telenor-offers-a-slice-of-5g-at-the-edge-for-ai-apps/
+2026-08-27 09:03:31,900 [INFO] storage: 已保存 251 篇匹配文章到 D:\work\知识分享\new\data\articles.json
+2026-08-27 09:03:33,707 [INFO] collect: [enea] (11/139) ✅ 匹配保存: Enea 因其全面的信令安全被 Kaleido 评为冠军供应商 | 标签: 信令攻击
+2026-08-27 09:03:42,114 [WARNING] ai_analyzer: 文章无正文内容，跳过: WBA proposes a ‘zero-touch’ onboarding for IoT via Wi-Fi
+2026-08-27 09:03:42,114 [INFO] collect: [enea] (12/139) ⏭️ 不匹配跳过: 引领下一波零接触Wi-Fi物联网创新浪潮 | 类型: Wi-Fi物联网安全接入创新、OpenRoaming与FDO技术、零接触物联网设备接入框架 | 链接: https://www.enea.com/insights/leading-the-next-wave-of-zero-touch-wi-fi-iot-innovation/
+2026-08-27 09:03:42,116 [INFO] collect: [enea] (13/139) ⏭️ 不匹配跳过: WBA proposes a ‘zero-touch’ onboarding f | 类型: 未分类 | 链接: https://www.enea.com/insights/wba-proposes-a-zero-touch-onboarding-for-iot-via-wi-fi/
+2026-08-27 09:03:50,997 [INFO] collect: [enea] (14/139) ✅ 匹配保存: Omdia：管理与货币化数据访问：一流智能用户面解决方案 | 标签: 核心网网元
+2026-08-27 09:03:52,705 [WARNING] ai_analyzer: 文章无正文内容，跳过: 4 Ways to Fight AI-Based Fraud
+2026-08-27 09:03:52,706 [INFO] collect: [enea] (15/139) ⏭️ 不匹配跳过: 2024年网络威胁检测现状报告 | 类型: 网络安全威胁检测与防御报告 | 链接: https://www.enea.com/insights/state-of-network-threat-detection/
+2026-08-27 09:03:52,707 [INFO] collect: [enea] (16/139) ⏭️ 不匹配跳过: 4 Ways to Fight AI-Based Fraud | 类型: 未分类 | 链接: https://www.enea.com/insights/4-ways-to-fight-ai-based-fraud/
+2026-08-27 09:04:01,848 [INFO] collect: [enea] (17/139) ⏭️ 不匹配跳过: 虚拟专用网络（VPN）与移动网络接入 | 类型: VPN与移动网络接入安全及流量管理分析 | 链接: https://www.enea.com/insights/virtual-private-network-vpn-mobile-network-access/
+2026-08-27 09:04:03,124 [INFO] collect: [enea] (18/139) ⏭️ 不匹配跳过: Wi-Fi卸载 – 在2024年Wi-Fi世界大会上的演讲 | 类型: Wi-Fi卸载与移动/Wi-Fi融合技术（Carrier Wi-Fi、移动数据卸载） | 链接: https://www.enea.com/insights/wi-fi-offloading-presentation-at-wi-fi-world-congress-2024/
+2026-08-27 09:04:17,708 [INFO] collect: [enea] (19/139) ⏭️ 不匹配跳过: 网络安全月：父母与儿童的网络保护 | 类型: 移动通信网络内容过滤与家长控制（涉及流量管理、DPI与基于AI的流量分类技术） | 链接: https://www.enea.com/insights/cybersecurity-month-parents-network-safeguards-for-their-kids/
+2026-08-27 09:04:19,722 [INFO] collect: [enea] (20/139) ⏭️ 不匹配跳过: Network X 2024 | 类型: 通信行业会议总结与公司产品宣传 | 链接: https://www.enea.com/insights/network-x-2024/
+2026-08-27 09:04:19,755 [INFO] storage: 已保存 253 篇匹配文章到 D:\work\知识分享\new\data\articles.json
+2026-08-27 09:04:30,939 [INFO] collect: [enea] (21/139) ⏭️ 不匹配跳过: Custocy展示其开创性的AI NDR及Enea下一代DPI如何提升其解决方案 | 类型: 网络安全/网络检测与响应(NDR)/深度包检测(DPI) | 链接: https://www.enea.com/insights/custocy-presents-their-pioneering-ai-ndr-how-enea-next-gen-dpi-boosts-their-solution-performance/
+2026-08-27 09:04:31,453 [INFO] collect: [enea] (22/139) ⏭️ 不匹配跳过: Meta 与电信运营商 CSP —— 新的现状？ | 类型: 电信网络互联与商业合作/网络中立性与流量管理讨论 | 链接: https://www.enea.com/insights/meta-telco-csp-a-new-status-quo/
+2026-08-27 09:04:38,314 [INFO] collect: [enea] (23/139) ✅ 匹配保存: 使用 802.1x 和 WPA2/WPA3 保障 Wi-Fi 安全 | 标签: 2G安全, 3G安全, 5G安全
+2026-08-27 09:04:43,057 [INFO] collect: [enea] (24/139) ⏭️ 不匹配跳过: 观看网络研讨会：提升 A2P SMS 收入——利用 AI 发掘隐藏的宝藏 | 类型: A2P短信业务与收入提升/AI商业应用 | 链接: https://www.enea.com/insights/watch-webinar-boosting-a2p-sms-revenues-using-ai-to-uncover-hidden-gems/
+2026-08-27 09:04:46,304 [INFO] collect: [enea] (25/139) ⏭️ 不匹配跳过: 解决方案供应商如何提升网络检测与响应（NDR）性能以保障市场份额？ | 类型: 网络安全/网络检测与响应(NDR)/深度包检测(DPI)/AI赋能威胁防御 | 链接: https://www.enea.com/insights/how-can-solution-vendors-raise-network-detection-and-response-ndr-performance-to-secure-market-share/
+2026-08-27 09:04:54,712 [INFO] collect: [enea] (26/139) ⏭️ 不匹配跳过: 苹果宣布支持RCS。接下来会发生什么？ | 类型: 移动消息通信与行业动态 | 链接: https://www.enea.com/insights/apple-announces-support-for-rcs-what-happens-next/
+2026-08-27 09:05:01,671 [WARNING] ai_analyzer: 文章无正文内容，跳过: Vodafone and Meta’s collaboration is a glimpse into the future of mobile streaming
+2026-08-27 09:05:01,671 [INFO] collect: [enea] (27/139) ⏭️ 不匹配跳过: Custocy如何利用下一代DPI和IDS驱动基于AI的网络威胁检测与响应 | 类型: 网络安全产品与技术合作介绍，主要涉及基于AI的网络威胁检测与响应（NDR）、深度包检测（DPI）和入侵检测系统（IDS） | 链接: https://www.enea.com/insights/how-custocy-uses-next-gen-dpi-and-ids-to-power-ai-based-network-threat-detection-and-response/
+2026-08-27 09:05:01,673 [INFO] collect: [enea] (28/139) ⏭️ 不匹配跳过: Vodafone and Meta’s collaboration is a g | 类型: 未分类 | 链接: https://www.enea.com/insights/vodafone-and-meta-provide-glimpse-into-the-future-of-mobile-streaming/
+2026-08-27 09:05:12,987 [WARNING] ai_analyzer: 文章无正文内容，跳过: Custocy Teams Up with Enea to Boost AI-Based Network Threat Detection
+2026-08-27 09:05:12,988 [INFO] collect: [enea] (29/139) ✅ 匹配保存: Omdia 在电信核心网市场格局报告中将 Enea 评为“新兴供应商” | 标签: 核心网网元
+2026-08-27 09:05:12,990 [INFO] collect: [enea] (30/139) ⏭️ 不匹配跳过: Custocy Teams Up with Enea to Boost AI-B | 类型: 未分类 | 链接: https://www.enea.com/insights/custocy-teams-up-with-enea-to-boost-ai-based-network-threat-detection/
+2026-08-27 09:05:13,024 [INFO] storage: 已保存 255 篇匹配文章到 D:\work\知识分享\new\data\articles.json
+2026-08-27 09:05:19,379 [INFO] collect: [enea] (31/139) ✅ 匹配保存: Omdia 将 Enea 纳入 2024 年 5G 用户数据管理 (SDM) 分 | 标签: 核心网网元
+2026-08-27 09:05:24,827 [INFO] collect: [enea] (32/139) ⏭️ 不匹配跳过: 打造顶级的电信体验 | 类型: 网络优化与流量管理（主要涉及TCP加速、4G/5G网络切换时的数据传输优化） | 链接: https://www.enea.com/insights/driving-for-1-telecom-experience/
+2026-08-27 09:05:32,275 [INFO] collect: [enea] (33/139) ⏭️ 不匹配跳过: 两个截然不同的 Wi-Fi 卸载案例 – 英国 Three 公司 | 类型: Wi-Fi 卸载业务用例与部署模式分析（涉及 SIM 认证与 SaaS 服务管理平台） | 链接: https://www.enea.com/insights/two-very-different-use-cases-three-uk/
+2026-08-27 09:05:39,852 [INFO] collect: [enea] (34/139) ⏭️ 不匹配跳过: 两个截然不同的 Wi-Fi 卸载案例 – Swisscom | 类型: 通信网络部署与商业案例（Wi-Fi 卸载与运营商 B2B Wi-Fi 服务） | 链接: https://www.enea.com/insights/two-very-different-use-cases-swisscom/
+2026-08-27 09:05:47,232 [INFO] collect: [enea] (35/139) ⏭️ 不匹配跳过: 但我们无论如何都必须在室内部署5G吗？ | 类型: 移动通信网络部署与商业策略分析（5G室内覆盖与Wi-Fi卸载） | 链接: https://www.enea.com/insights/but-we-must-deploy-5g-indoors-anyway/
+2026-08-27 09:05:48,189 [INFO] collect: [enea] (36/139) ⏭️ 不匹配跳过: IoT设备定位的陷阱——在eSIM时代失去控制 | 类型: 物联网安全与连接管理（IoT eSIM本地化风险与解决方案） | 链接: https://www.enea.com/insights/the-pitfalls-of-iot-device-localization-losing-control-in-the-age-of-esim/
+2026-08-27 09:05:56,211 [WARNING] ai_analyzer: 文章无正文内容，跳过: Enea’s Research on The Mobile Network Battlefield Featured in Forbes Magazine
+2026-08-27 09:05:56,211 [INFO] collect: [enea] (37/139) ⏭️ 不匹配跳过: Wi-Fi卸载的投资回报率（ROI） | 类型: Wi-Fi卸载的商业价值与投资回报分析 | 链接: https://www.enea.com/insights/wi-fi-offloading-return-on-investment-roi/
+2026-08-27 09:05:56,214 [INFO] collect: [enea] (38/139) ⏭️ 不匹配跳过: Enea’s Research on The Mobile Network Ba | 类型: 未分类 | 链接: https://www.enea.com/insights/eneas-research-on-the-mobile-network-battlefield-featured-in-forbes-magazine/
+2026-08-27 09:05:58,821 [WARNING] ai_analyzer: 文章无正文内容，跳过: Mobile phones being used by both sides to identify targets in Ukraine war
+2026-08-27 09:05:58,822 [INFO] collect: [enea] (39/139) ⏭️ 不匹配跳过: 网络入侵检测作为SDK？是的！有时梦想确实会成真 | 类型: 网络安全/入侵检测系统(IDS)与深度包检测(DPI)技术产品介绍 | 链接: https://www.enea.com/insights/network-intrusion-detection-as-an-sdk-yes-sometimes-dreams-do-come-true/
+2026-08-27 09:05:58,822 [WARNING] ai_analyzer: 文章无正文内容，跳过: National telecom regulator reveals new telemarketing registry and alert service
+2026-08-27 09:05:58,823 [INFO] collect: [enea] (40/139) ⏭️ 不匹配跳过: Mobile phones being used by both sides t | 类型: 未分类 | 链接: https://www.enea.com/insights/mobile-phones-being-used-by-both-sides-to-identify-targets-in-ukraine-war/
+2026-08-27 09:05:58,855 [INFO] storage: 已保存 256 篇匹配文章到 D:\work\知识分享\new\data\articles.json
+2026-08-27 09:05:58,856 [INFO] collect: [enea] (41/139) ⏭️ 不匹配跳过: National telecom regulator reveals new t | 类型: 未分类 | 链接: https://www.enea.com/insights/national-telecom-regulator-reveals-new-telemarketing-registry-and-alert-service/
+2026-08-27 09:06:05,933 [INFO] collect: [enea] (42/139) ⏭️ 不匹配跳过: 更快、更高、更强：与其提升1%——不如获得10%的提升！ | 类型: 移动网络流量管理与性能优化（涉及TCP加速、加密视频流优化、5G网络数据传输效率提升） | 链接: https://www.enea.com/insights/faster-higher-stronger-instead-of-1-better-you-can-get-10-more/
+2026-08-27 09:06:07,787 [INFO] collect: [enea] (43/139) ⏭️ 不匹配跳过: Meta与电信运营商——合作的萌芽？部分如此..... | 类型: 网络流量管理与视频流优化 | 链接: https://www.enea.com/insights/meta-telcos-greenshoots-of-cooperation-partially/
+2026-08-27 09:06:18,375 [INFO] collect: [enea] (44/139) ⏭️ 不匹配跳过: TCP与UDP——共享网络上的空间争夺战 | 类型: 移动网络流量管理与传输层协议优化（TCP加速与UDP流量控制） | 链接: https://www.enea.com/insights/tcp-vs-udp-the-fight-for-space-on-a-shared-network/
+2026-08-27 09:06:31,530 [INFO] collect: [enea] (45/139) ✅ 匹配保存: 在喧嚣中崛起——应对语音欺诈狂潮中的风险 | 标签: 信令攻击
+2026-08-27 09:06:34,909 [INFO] collect: [enea] (46/139) ⏭️ 不匹配跳过: SASE的未来：除了死亡与税收，还有SASE是确定的 | 类型: 企业网络安全与网络融合（主要涉及SASE、SD-WAN、SSE、DPI与流量智能分析） | 链接: https://www.enea.com/insights/the-future-of-sase-nothing-is-certain-except-death-taxes-sase-single-vendor-sase-transition/
+2026-08-27 09:06:43,454 [INFO] collect: [enea] (47/139) ⏭️ 不匹配跳过: 我们容量过剩——不需要Wi-Fi卸载 | 类型: 通信网络运营与架构（主要涉及Wi-Fi卸载、网络容量管理、室内覆盖及移动与Wi-Fi融合解决方案） | 链接: https://www.enea.com/insights/we-have-overcapacity-no-need-for-wi-fi-offloading/
+2026-08-27 09:06:48,340 [INFO] collect: [enea] (48/139) ⏭️ 不匹配跳过: 网络安全供应商路线图的5个可行建议 | 类型: 网络安全趋势与产品路线图分析（涵盖SASE、零信任、DPI、XDR及AI安全意识） | 链接: https://www.enea.com/insights/5-actionable-takeaways-for-cybersecurity-vendor-roadmaps/
+2026-08-27 09:07:01,431 [INFO] collect: [enea] (49/139) ⏭️ 不匹配跳过: 强制门户已死——强制门户长存 | 类型: Wi-Fi卸载与运营商Wi-Fi融合技术/强制门户演进 | 链接: https://www.enea.com/insights/the-captive-portal-is-here-to-stay/
+2026-08-27 09:07:01,757 [WARNING] ai_analyzer: API 调用异常 (第1次): HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=120)
+2026-08-27 09:07:05,771 [WARNING] ai_analyzer: 文章无正文内容，跳过: Telecom Egypt Deploys Enea’s Voice Firewall to Protect Subscribers from Caller ID Spoofing Fraud
+2026-08-27 09:07:05,772 [INFO] collect: [enea] (50/139) ✅ 匹配保存: 告别 Cisco CPAR (AAA)：保障您网络的未来！ | 标签: 核心网网元
+2026-08-27 09:07:05,806 [INFO] storage: 已保存 258 篇匹配文章到 D:\work\知识分享\new\data\articles.json
+2026-08-27 09:07:05,807 [INFO] collect: [enea] (51/139) ⏭️ 不匹配跳过: Telecom Egypt Deploys Enea’s Voice Firew | 类型: 未分类 | 链接: https://www.enea.com/insights/telecom-egypt-deploys-eneas-voice-firewall-to-protects-subscribers-from-caller-id-spoofing-fraud/
+2026-08-27 09:07:20,665 [INFO] collect: [enea] (52/139) ⏭️ 不匹配跳过: VMware Ready 电信云 | 类型: 产品发布与认证宣传文章。主要介绍了 Enea 的 5G Service Engine (5G-SE) 流量管理组件获得 VMware Ready for Telco Cloud Platform 认证，强调其在 4G/5G 双模环境下的流量管理、云原生架构（CNF）扩展性及电信级性能表现。 | 链接: https://www.enea.com/insights/vmware-ready-telco-cloud/
+2026-08-27 09:07:26,310 [INFO] collect: [enea] (53/139) ✅ 匹配保存: 移动网络中的控制面威胁 | 标签: 信令攻击
+2026-08-27 09:07:35,366 [WARNING] ai_analyzer: 文章无正文内容，跳过: OpenRoaming: Wi-Fi as Secure andSeamless as Cellular
+2026-08-27 09:07:35,366 [INFO] collect: [enea] (54/139) ⏭️ 不匹配跳过: 如何为Wi-Fi卸载获取Wi-Fi网络覆盖 | 类型: 通信网络部署与业务策略（Wi-Fi卸载与网络覆盖） | 链接: https://www.enea.com/insights/how-to-get-a-wi-fi-network-footprint-for-wi-fi-offloading/
+2026-08-27 09:07:35,368 [INFO] collect: [enea] (55/139) ⏭️ 不匹配跳过: OpenRoaming: Wi-Fi as Secure andSeamless | 类型: 未分类 | 链接: https://www.enea.com/insights/openroaming-wi-fi-as-secure-andseamless-as-cellular/
+2026-08-27 09:07:37,651 [INFO] collect: [enea] (56/139) ⏭️ 不匹配跳过: Wi-Fi卸载的驱动因素 | 类型: 通信网络技术与商业分析（主要涉及Wi-Fi与蜂窝网络融合、Wi-Fi卸载技术及商业驱动因素） | 链接: https://www.enea.com/insights/the-drivers-for-wifi-offloading/
+2026-08-27 09:07:41,854 [INFO] collect: [enea] (57/139) ⏭️ 不匹配跳过: 关于Wi-Fi的五大误区 | 类型: Wi-Fi技术、Wi-Fi分流及移动与Wi-Fi融合 | 链接: https://www.enea.com/insights/top-five-myths-about-wi-fi/
+2026-08-27 09:07:46,679 [INFO] collect: [enea] (58/139) ✅ 匹配保存: 保护移动生态系统：GSMA的移动威胁情报框架如何重新定义移动安全 | 标签: 5G安全, 4G安全, 信令攻击
+2026-08-27 09:07:59,624 [INFO] collect: [enea] (59/139) ⏭️ 不匹配跳过: RSAC 2024趋势：Enea对网络安全供应商的洞察 | 类型: 企业网络安全趋势与产品分析（涉及SASE、深度包检测DPI、XDR与威胁检测技术） | 链接: https://www.enea.com/insights/rsac-2024-trends-enea-key-insights-for-cybersecurity-vendors/
+2026-08-27 09:08:04,539 [INFO] collect: [enea] (60/139) ⏭️ 不匹配跳过: 为什么企业VPN对物联网通信服务提供商如此重要但又充满挑战 | 类型: 物联网连接安全、企业VPN与私有APN部署挑战及解决方案 | 链接: https://www.enea.com/insights/why-enterprise-vpns-are-so-important-but-challenging-for-iot-csps/
+2026-08-27 09:08:04,570 [INFO] storage: 已保存 260 篇匹配文章到 D:\work\知识分享\new\data\articles.json
+2026-08-27 09:08:05,194 [INFO] collect: [enea] (61/139) ✅ 匹配保存: Oracle与Enea宣布在OCI上完成5G用户数据管理认证 | 标签: 5G安全, 核心网网元
+2026-08-27 09:08:14,891 [WARNING] ai_analyzer: 文章无正文内容，跳过: RSAC 2024: 5 Actionable Takeaways for Cybersecurity Vendor Roadmaps
+2026-08-27 09:08:14,891 [INFO] collect: [enea] (62/139) ⏭️ 不匹配跳过: Enea Qosmos 威胁检测 SDK 因在 NDR 领域的创新卓越性荣获两项 | 类型: 网络安全产品发布与获奖新闻（NDR/IDS/DPI） | 链接: https://www.enea.com/insights/enea-qosmos-threat-detection-sdk-recognized-by-two-awards-for-innovative-excellence-in-ndr/
+2026-08-27 09:08:14,892 [WARNING] ai_analyzer: 文章无正文内容，跳过: Storm-0539 Cybercrime Gang: Microsoft Alerts Companies of Gift Card Fraud From Moroccan Hackers
+2026-08-27 09:08:14,892 [INFO] collect: [enea] (63/139) ⏭️ 不匹配跳过: RSAC 2024: 5 Actionable Takeaways for Cy | 类型: 未分类 | 链接: https://www.enea.com/insights/rsac-2024-5-actionable-takeaways-for-cybersecurity-vendor-roadmaps/
+2026-08-27 09:08:14,893 [WARNING] ai_analyzer: 文章无正文内容，跳过: Cyber-criminals Exploit Cloud Storage for SMS Phishing Scams
+2026-08-27 09:08:14,893 [INFO] collect: [enea] (64/139) ⏭️ 不匹配跳过: Storm-0539 Cybercrime Gang: Microsoft Al | 类型: 未分类 | 链接: https://www.enea.com/insights/storm-0539-cybercrime-gang-microsoft-alerts-companies-of-gift-card-fraud-from-moroccan-hackers/
+2026-08-27 09:08:14,893 [WARNING] ai_analyzer: 文章无正文内容，跳过: Cyber-criminals using AWS, Google and IBM services to steal data by SMS
+2026-08-27 09:08:14,893 [INFO] collect: [enea] (65/139) ⏭️ 不匹配跳过: Cyber-criminals Exploit Cloud Storage fo | 类型: 未分类 | 链接: https://www.enea.com/insights/cyber-criminals-exploit-cloud-storage-for-sms-phishing-scams/
+2026-08-27 09:08:14,894 [WARNING] ai_analyzer: 文章无正文内容，跳过: Top Cloud Services Used for Malicious Website Redirects in SMS Scams
+2026-08-27 09:08:14,894 [INFO] collect: [enea] (66/139) ⏭️ 不匹配跳过: Cyber-criminals using AWS, Google and IB | 类型: 未分类 | 链接: https://www.enea.com/insights/cyber-criminals-using-aws-google-and-ibm-services-to-steal-data-by-sms/
+2026-08-27 09:08:14,894 [INFO] collect: [enea] (67/139) ⏭️ 不匹配跳过: Top Cloud Services Used for Malicious We | 类型: 未分类 | 链接: https://www.enea.com/insights/top-cloud-services-used-for-malicious-website-redirects-in-sms-scams/
+2026-08-27 09:08:15,349 [INFO] collect: [enea] (68/139) ⏭️ 不匹配跳过: 观看网络研讨会录像：CISO日记——构建有韧性的电信组织 | 类型: 电信安全管理与CISO战略（网络研讨会预告/回顾） | 链接: https://www.enea.com/insights/watch-webinar-recording-diary-of-a-ciso-building-a-resilient-telecom-organization/
+2026-08-27 09:08:26,102 [WARNING] ai_analyzer: 文章无正文内容，跳过: How to Combat Caller ID Spoofing and Voice Fraud
+2026-08-27 09:08:26,103 [INFO] collect: [enea] (69/139) ⏭️ 不匹配跳过: 新白皮书：Wi-Fi卸载——为什么？ | 类型: 移动通信网络架构与业务策略（Wi-Fi卸载/分流技术及商业价值分析） | 链接: https://www.enea.com/insights/new-white-paper-wi-fi-offloading-why/
+2026-08-27 09:08:26,104 [WARNING] ai_analyzer: 文章无正文内容，跳过: Why Wi-Fi offloading needs a reboot in 2024
+2026-08-27 09:08:26,104 [INFO] collect: [enea] (70/139) ⏭️ 不匹配跳过: How to Combat Caller ID Spoofing and Voi | 类型: 未分类 | 链接: https://www.enea.com/insights/how-to-combat-caller-id-spoofing-and-voice-fraud/
+2026-08-27 09:08:26,136 [INFO] storage: 已保存 261 篇匹配文章到 D:\work\知识分享\new\data\articles.json
+2026-08-27 09:08:26,137 [INFO] collect: [enea] (71/139) ⏭️ 不匹配跳过: Why Wi-Fi offloading needs a reboot in 2 | 类型: 未分类 | 链接: https://www.enea.com/insights/why-wi-fi-offloading-needs-a-reboot-in-2024/
+2026-08-27 09:08:27,193 [INFO] collect: [enea] (72/139) ⏭️ 不匹配跳过: 利用云服务：短信诈骗者如何利用亚马逊、谷歌和IBM云服务窃取客户数据 | 类型: 短信安全/云服务滥用/网络钓鱼诈骗 | 链接: https://www.enea.com/insights/exploiting-the-cloud-how-sms-scammers-are-using-amazon-google-and-ibm-cloud-services-to-steal-customer-data/
+2026-08-27 09:08:35,771 [WARNING] ai_analyzer: 文章无正文内容，跳过: Establishing MoTIF: The Mobile Threat Intelligence Framework
+2026-08-27 09:08:35,772 [INFO] collect: [enea] (73/139) ✅ 匹配保存: 什么是 Wi-Fi 卸载？ | 标签: 核心网网元
+2026-08-27 09:08:35,772 [WARNING] ai_analyzer: 文章无正文内容，跳过: Artificial Inflation of Traffic: An Existential Threat to Application-to-Person Messaging?
+2026-08-27 09:08:35,773 [INFO] collect: [enea] (74/139) ⏭️ 不匹配跳过: Establishing MoTIF: The Mobile Threat In | 类型: 未分类 | 链接: https://www.enea.com/insights/establishing-motif-the-mobile-threat-intelligence-framework/
+2026-08-27 09:08:35,773 [WARNING] ai_analyzer: 文章无正文内容，跳过: Enea, Zain KSA to Pilot World’s First Mobile Network Signaling Overlay Technology
+2026-08-27 09:08:35,773 [INFO] collect: [enea] (75/139) ⏭️ 不匹配跳过: Artificial Inflation of Traffic: An Exis | 类型: 未分类 | 链接: https://www.enea.com/insights/artificial-inflation-of-traffic-an-existential-threat-to-application-to-person-messaging/
+2026-08-27 09:08:35,774 [INFO] collect: [enea] (76/139) ⏭️ 不匹配跳过: Enea, Zain KSA to Pilot World’s First Mo | 类型: 未分类 | 链接: https://www.enea.com/insights/enea-zain-ksa-to-pilot-worlds-first-mobile-network-signaling-overlay-technology/
+2026-08-27 09:08:38,479 [INFO] collect: [enea] (77/139) ⏭️ 不匹配跳过: 电信云原生转型——DevOps与经验教训 | 类型: 电信云原生转型与DevOps实践 | 链接: https://www.enea.com/insights/telco-cloud-native-transformation-dev-ops-lessons-learned/
+2026-08-27 09:08:45,297 [WARNING] ai_analyzer: 文章无正文内容，跳过: Countering Voice Fraud in the Age of AI
+2026-08-27 09:08:45,297 [INFO] collect: [enea] (78/139) ⏭️ 不匹配跳过: 智能数据套餐 – 新连接 – 预付费与后付费 | 类型: 移动通信流量管理与数据套餐设计（涉及DPI、策略控制与市场运营） | 链接: https://www.enea.com/insights/smart-data-plans-new-connections-pre-post-pay/
+2026-08-27 09:08:45,297 [WARNING] ai_analyzer: 文章无正文内容，跳过: Model, Implement, Act & Repeat – Let AI & Optimization Alleviate Congestion
+2026-08-27 09:08:45,298 [INFO] collect: [enea] (79/139) ⏭️ 不匹配跳过: Countering Voice Fraud in the Age of AI | 类型: 未分类 | 链接: https://www.enea.com/insights/countering-voice-fraud-in-the-age-of-ai/
+2026-08-27 09:08:45,298 [WARNING] ai_analyzer: 文章无正文内容，跳过: Enterprises Face Significant Losses From Mobile Fraud, Explains Enea SVP of Network Security, John Hughes
+2026-08-27 09:08:45,299 [INFO] collect: [enea] (80/139) ⏭️ 不匹配跳过: Model, Implement, Act & Repeat – Let AI  | 类型: 未分类 | 链接: https://www.enea.com/insights/model-implement-act-repeat-let-ai-optimization-alleviate-congestion/
+2026-08-27 09:08:45,328 [INFO] storage: 已保存 262 篇匹配文章到 D:\work\知识分享\new\data\articles.json
+2026-08-27 09:08:45,329 [INFO] collect: [enea] (81/139) ⏭️ 不匹配跳过: Enterprises Face Significant Losses From | 类型: 未分类 | 链接: https://www.enea.com/insights/enterprises-face-significant-losses-from-mobile-fraud-explains-enea-svp-of-network-security-john-hughes/
+2026-08-27 09:08:57,768 [INFO] collect: [enea] (82/139) ✅ 匹配保存: 来电显示伪造、语音欺诈及如何制止它 | 标签: 信令攻击
+2026-08-27 09:09:01,400 [INFO] collect: [enea] (83/139) ⏭️ 不匹配跳过: AI与优化在拥塞时也能提升网络容量 | 类型: 移动通信网络流量管理与优化（基于AI的网络拥塞控制与容量提升） | 链接: https://www.enea.com/insights/ai-effectivemobilenetworkboost/
+2026-08-27 09:09:06,027 [INFO] collect: [enea] (84/139) ⏭️ 不匹配跳过: 无线全球大会访谈：Enea如何帮助MNO进行Wi-Fi卸载 | 类型: 通信技术与网络优化（主要涉及运营商Wi-Fi、Wi-Fi卸载及OpenRoaming等商业与解决方案介绍） | 链接: https://www.enea.com/insights/wireless-global-congress-interview-how-can-enea-help-mnos-with-wi-fi-offloading/
+2026-08-27 09:09:06,703 [INFO] collect: [enea] (85/139) ✅ 匹配保存: 恶意量子：4G与5G网络中的SCTP插入攻击 | 标签: 信令攻击, 5G安全, 4G安全, 核心网网元
+2026-08-27 09:09:07,477 [INFO] collect: [enea] (86/139) ⏭️ 不匹配跳过: 无线全球大会访谈：Wi-Fi卸载的最新趋势 | 类型: 无线通信技术/Wi-Fi网络发展 | 链接: https://www.enea.com/insights/wgc-paris-interview-recent-trends-in-wi-fi-offloading/
+2026-08-27 09:09:25,680 [WARNING] ai_analyzer: 文章无正文内容，跳过: Mobile Survey Identifies Global Security Gaps as Networks Converge
+2026-08-27 09:09:25,681 [INFO] collect: [enea] (87/139) ⏭️ 不匹配跳过: 可观测性：2023年回顾 | 类型: 网络可观测性、安全与AI融合趋势回顾 | 链接: https://www.enea.com/insights/observability-2023-retrospect/
+2026-08-27 09:09:25,683 [INFO] collect: [enea] (88/139) ⏭️ 不匹配跳过: Mobile Survey Identifies Global Security | 类型: 未分类 | 链接: https://www.enea.com/insights/mobile-survey-identifies-global-security-gaps-as-networks-converge/
+2026-08-27 09:09:28,124 [INFO] collect: [enea] (89/139) ✅ 匹配保存: Enea回顾：我们在2023年趋势报告中预测对了什么？ | 标签: 信令攻击, 5G安全, AI攻击
+2026-08-27 09:09:28,517 [INFO] collect: [enea] (90/139) ⏭️ 不匹配跳过: Google 前请三思：揭开恶意 URL 的伪装 | 类型: 移动消息安全/SMS钓鱼/威胁情报 | 链接: https://www.enea.com/insights/think-before-you-google-unmasking-malicious-urls/
+2026-08-27 09:09:28,551 [INFO] storage: 已保存 265 篇匹配文章到 D:\work\知识分享\new\data\articles.json
+2026-08-27 09:09:38,379 [INFO] collect: [enea] (91/139) ⏭️ 不匹配跳过: 流量分类与网络DPI——不仅仅是IP | 类型: 网络流量分类与深度包检测（DPI）技术、电信网络流量管理与变现 | 链接: https://www.enea.com/insights/traffic-classification-network-dpi-its-more-than-ip/
+2026-08-27 09:09:41,795 [INFO] collect: [enea] (92/139) ⏭️ 不匹配跳过: 流量的人为膨胀：一个24亿美元的问题 | 类型: A2P短信安全与电信欺诈（流量人为膨胀，AIT） | 链接: https://www.enea.com/insights/the-artificial-inflation-of-traffic-a-2-4-billion-dollar-problem/
+2026-08-27 09:09:51,732 [INFO] collect: [enea] (93/139) ⏭️ 不匹配跳过: 下一步：面向物联网入网的 OpenRoaming | 类型: Wi-Fi与物联网安全及设备自动入网 | 链接: https://www.enea.com/insights/whats-next-openroaming-for-iot-onboarding/
+2026-08-27 09:10:01,347 [WARNING] ai_analyzer: 文章无正文内容，跳过: Enea’s Blog Detailing Methods of Tracking Mobile Devices in Modern Warfare Featured in COTS Journal
+2026-08-27 09:10:01,348 [INFO] collect: [enea] (94/139) ✅ 匹配保存: 随心所欲地漫游——漫游全世界！ | 标签: 核心网网元
+2026-08-27 09:10:01,348 [WARNING] ai_analyzer: 文章无正文内容，跳过: Enea IoT CCS wins Mobile Ecosystem Forum’s Mobile IoT award 2024
+2026-08-27 09:10:01,349 [INFO] collect: [enea] (95/139) ⏭️ 不匹配跳过: Enea’s Blog Detailing Methods of Trackin | 类型: 未分类 | 链接: https://www.enea.com/insights/eneas-blog-detailing-methods-of-tracking-mobile-devices-in-modern-warfare-featured-in-cots-journal/
+2026-08-27 09:10:01,349 [WARNING] ai_analyzer: 文章无正文内容，跳过: Vishing, Smishing and Phishing Attacks skyrocket 1,265% post Chat-GPT
+2026-08-27 09:10:01,349 [INFO] collect: [enea] (96/139) ⏭️ 不匹配跳过: Enea IoT CCS wins Mobile Ecosystem Forum | 类型: 未分类 | 链接: https://www.enea.com/insights/enea-iot-ccs-wins-mobile-ecosystem-forums-mobile-iot-award-2024/
+2026-08-27 09:10:01,350 [WARNING] ai_analyzer: 文章无正文内容，跳过: The Threat of SMS is Surging: Report by Enea Highlights 4.8% of Global Messaging Traffic is Fraudulent
+2026-08-27 09:10:01,350 [INFO] collect: [enea] (97/139) ⏭️ 不匹配跳过: Vishing, Smishing and Phishing Attacks s | 类型: 未分类 | 链接: https://www.enea.com/insights/vishing-smishing-and-phishing-attacks-skyrocket-1265-post-chat-gpt/
+2026-08-27 09:10:01,350 [INFO] collect: [enea] (98/139) ⏭️ 不匹配跳过: The Threat of SMS is Surging: Report by  | 类型: 未分类 | 链接: https://www.enea.com/insights/the-threat-of-sms-is-surging-report-by-enea-highlights-4-8-of-global-messaging-traffic-is-fraudulent/
+2026-08-27 09:10:07,162 [WARNING] ai_analyzer: 文章无正文内容，跳过: Winners of the MEFFYS 2024 announced – the ‘Oscars’ of the mobile ecosystem.
+2026-08-27 09:10:07,162 [INFO] collect: [enea] (99/139) ⏭️ 不匹配跳过: Enea MWC专家会议 | 类型: 电信行业会议回顾（语音欺诈与Wi-Fi卸载） | 链接: https://www.enea.com/insights/enea-mwc-expert-sessions/
+2026-08-27 09:10:07,163 [WARNING] ai_analyzer: 文章无正文内容，跳过: How Russia and Ukraine Track Mobile Phones on the Battlefield, Featuring Insights from Enea’s Report
+2026-08-27 09:10:07,163 [INFO] collect: [enea] (100/139) ⏭️ 不匹配跳过: Winners of the MEFFYS 2024 announced – t | 类型: 未分类 | 链接: https://www.enea.com/insights/winners-of-the-meffys-2024-announced-the-oscars-of-the-mobile-ecosystem/
+2026-08-27 09:10:07,196 [INFO] storage: 已保存 266 篇匹配文章到 D:\work\知识分享\new\data\articles.json
+2026-08-27 09:10:07,197 [INFO] collect: [enea] (101/139) ⏭️ 不匹配跳过: How Russia and Ukraine Track Mobile Phon | 类型: 未分类 | 链接: https://www.enea.com/insights/how-russia-and-ukraine-track-mobile-phones-on-the-battlefield-featuring-insights-from-eneas-report/
+2026-08-27 09:10:13,134 [INFO] collect: [enea] (102/139) ⏭️ 不匹配跳过: Enea荣获移动生态系统论坛2024年移动物联网创新奖 | 类型: 物联网产品获奖新闻与功能介绍（公关稿） | 链接: https://www.enea.com/insights/enea-wins-mobile-ecosystem-forums-mobile-iot-innovation-award-2024/
+2026-08-27 09:10:19,612 [INFO] collect: [enea] (103/139) ✅ 匹配保存: 2024年三分之二的企业因移动欺诈遭受重大损失 | 标签: 信令攻击, 5G安全, AI攻击
+2026-08-27 09:10:31,829 [INFO] collect: [enea] (104/139) ⏭️ 不匹配跳过: 面向 ZTNA 的 Enea Qosmos ixEngine | 类型: 网络安全解决方案简介 / 零信任网络访问 (ZTNA) 与深度包检测 (DPI) 技术产品介绍 | 链接: https://www.enea.com/insights/enea-qosmos-ixengine-for-ztna/
+2026-08-27 09:10:35,203 [INFO] collect: [enea] (105/139) ✅ 匹配保存: 移动网络安全：弥合企业需求与CSP能力之间的差距 | 标签: 信令攻击, AI攻击
+2026-08-27 09:10:42,160 [INFO] collect: [enea] (106/139) ⏭️ 不匹配跳过: 用于机器学习与人工智能的丰富网络流量数据 | 类型: 网络安全数据与AI/ML应用解决方案介绍 | 链接: https://www.enea.com/insights/rich-network-traffic-data-for-machine-learning-ml-artificial-intelligence-ai/
+2026-08-27 09:10:42,524 [INFO] collect: [enea] (107/139) ✅ 匹配保存: 2024年值得期待的5大移动趋势 | 标签: AI攻击, 5G安全
+2026-08-27 09:10:45,848 [INFO] collect: [enea] (108/139) ⏭️ 不匹配跳过: 强制门户已死，强制门户万岁 | 类型: Wi-Fi网络安全与用户接入管理（主要涉及Passpoint、OpenRoaming、强制门户及用户隐私数据管理） | 链接: https://www.enea.com/insights/the-captive-portal-is-dead-long-live-the-captive-portal/
+2026-08-27 09:10:51,837 [INFO] collect: [enea] (109/139) ⏭️ 不匹配跳过: Enea Qosmos 技术：实现加密与逃避流量的可见性 | 类型: 网络流量分析与深度包检测(DPI)技术方案介绍 | 链接: https://www.enea.com/insights/enea-qosmos-technology-for-visibility-into-encrypted-evasive-traffic/
+2026-08-27 09:11:03,430 [WARNING] ai_analyzer: 文章无正文内容，跳过: Product Review: Enea Qosmos Threat Detection SDK
+2026-08-27 09:11:03,430 [INFO] collect: [enea] (110/139) ⏭️ 不匹配跳过: 白皮书：人工膨胀流量 | 类型: 移动通信业务安全/短信欺诈（A2P SMS 人工膨胀流量 AIT） | 链接: https://www.enea.com/insights/white-paper-artificially-inflated-traffic/
+2026-08-27 09:11:03,466 [INFO] storage: 已保存 269 篇匹配文章到 D:\work\知识分享\new\data\articles.json
+2026-08-27 09:11:03,467 [INFO] collect: [enea] (111/139) ⏭️ 不匹配跳过: Product Review: Enea Qosmos Threat Detec | 类型: 未分类 | 链接: https://www.enea.com/insights/product-review-enea-qosmos-threat-detection-sdk/
+2026-08-27 09:11:18,239 [INFO] collect: [enea] (112/139) ✅ 匹配保存: AAA与接入管理 – Wi-Fi通话 | 标签: 核心网网元, 5G安全
+2026-08-27 09:11:18,860 [INFO] collect: [enea] (113/139) ✅ 匹配保存: 拂去旧指纹：NSO Group 未知的 MMS 黑客攻击 | 标签: 信令攻击, 核心网网元
+2026-08-27 09:11:27,124 [INFO] collect: [enea] (114/139) ⏭️ 不匹配跳过: 如何通过下一代深度包检测提升ZTNA | 类型: 网络安全/零信任网络访问(ZTNA)与深度包检测(DPI) | 链接: https://www.enea.com/insights/how-to-improve-ztna-with-next-generation-deep-packet-inspection/
+2026-08-27 09:11:31,427 [INFO] collect: [enea] (115/139) ⏭️ 不匹配跳过: 在 OpenRoaming 时代保持控制力 | 类型: Wi-Fi 漫游安全与策略控制（OpenRoaming 技术白皮书节选） | 链接: https://www.enea.com/insights/staying-in-control-in-the-openroaming-era/
+2026-08-27 09:11:34,200 [INFO] collect: [enea] (116/139) ✅ 匹配保存: 战场上的位置追踪 | 标签: 信令攻击
+2026-08-27 09:11:39,229 [INFO] collect: [enea] (117/139) ⏭️ 不匹配跳过: Enea Qosmos ixEngine 通过详细的流量可见性提升 ZTNA 性 | 类型: 网络安全：零信任网络访问 (ZTNA) 与深度包检测 (DPI) / 流量智能 | 链接: https://www.enea.com/insights/how-to-boost-ztna-performance-with-detailed-traffic-visibility/
+2026-08-27 09:11:56,141 [INFO] collect: [enea] (118/139) ✅ 匹配保存: 网络安全中的AI：调查亮点与网络流量情报的关键作用 | 标签: AI攻击
+2026-08-27 09:12:00,241 [INFO] collect: [enea] (119/139) ✅ 匹配保存: AI、虚假信息与网络安全的未来 | 标签: AI攻击, 提示词注入
+2026-08-27 09:12:03,475 [INFO] collect: [enea] (120/139) ✅ 匹配保存: AAA与访问管理——新年扩容 | 标签: 核心网网元
+2026-08-27 09:12:03,507 [INFO] storage: 已保存 275 篇匹配文章到 D:\work\知识分享\new\data\articles.json
+2026-08-27 09:12:10,746 [INFO] collect: [enea] (121/139) ⏭️ 不匹配跳过: OpenRoaming 概述 | 类型: Wi-Fi 漫游技术概述与白皮书摘要，主要介绍 OpenRoaming 联盟架构、Passpoint 技术及 RadSec、DPD、WRIX 等开放标准，涉及 AAA 服务器与 EAP 认证机制。 | 链接: https://www.enea.com/insights/openroaming-overview/
+2026-08-27 09:12:14,100 [INFO] collect: [enea] (122/139) ⏭️ 不匹配跳过: OpenRoaming 的为什么？和是什么？ | 类型: Wi-Fi 漫游安全与运营商 Wi-Fi 技术 | 链接: https://www.enea.com/insights/the-why-and-what-of-openroaming/
+2026-08-27 09:12:25,354 [INFO] collect: [enea] (123/139) ⏭️ 不匹配跳过: IoT CCS 入围 Fierce Innovation 奖项决赛 | 类型: 物联网连接服务/产品获奖公告（涉及移动核心网与APN管理） | 链接: https://www.enea.com/insights/iot-ccs-finalist-in-the-fierce-innovation-awards/
+2026-08-27 09:12:29,539 [INFO] collect: [enea] (124/139) ✅ 匹配保存: 点播网络研讨会：迎接AI革命！网络安全中AI的恐惧、希望与计划 | 标签: AI攻击
+2026-08-27 09:12:38,740 [INFO] collect: [enea] (125/139) ⏭️ 不匹配跳过: 英国监管机构 Ofcom 与网络中立性 | 类型: 电信监管政策与流量管理 | 链接: https://www.enea.com/insights/uk-regulator-ofcom-net-neutrality/
+2026-08-27 09:12:40,795 [INFO] collect: [enea] (126/139) ✅ 匹配保存: 不要自带设备（D-BYOD）：香港企业如何应对网络安全现实 | 标签: 信令攻击, 核心网网元
+2026-08-27 09:12:47,810 [WARNING] ai_analyzer: 文章无正文内容，跳过: Road to 5G: Navigating the complexities of 5G hyperscaling
+2026-08-27 09:12:47,810 [INFO] collect: [enea] (127/139) ⏭️ 不匹配跳过: AI改善零信任网络访问的四种实用方式 | 类型: AI在零信任网络访问(ZTNA)中的应用与网络安全防御 | 链接: https://www.enea.com/insights/four-pragmatic-ways-ai-is-already-improving-zero-trust-network-access/
+2026-08-27 09:12:47,810 [INFO] collect: [enea] (128/139) ⏭️ 不匹配跳过: Road to 5G: Navigating the complexities  | 类型: 未分类 | 链接: https://www.enea.com/insights/road-to-5g-navigating-the-complexities-of-5g-hyperscaling/
+2026-08-27 09:12:47,980 [INFO] collect: [enea] (129/139) ⏭️ 不匹配跳过: 关于 OpenRoaming 你需要知道的一切 | 类型: Wi-Fi 漫游与网络安全技术白皮书介绍 | 链接: https://www.enea.com/insights/all-you-need-to-know-about-openroaming/
+2026-08-27 09:13:06,835 [INFO] collect: [enea] (130/139) ✅ 匹配保存: CPaaS在A2P消息传递中的演变格局：应对挑战与把握机遇 | 标签: AI攻击
+2026-08-27 09:13:06,867 [INFO] storage: 已保存 278 篇匹配文章到 D:\work\知识分享\new\data\articles.json
+2026-08-27 09:13:08,497 [INFO] collect: [enea] (131/139) ✅ 匹配保存: 保卫国家：政府与监管机构在移动网络安全中的关键作用 | 标签: 信令攻击
+2026-08-27 09:13:33,010 [INFO] collect: [enea] (132/139) ✅ 匹配保存: OpenRoaming——中立主机 Wi-Fi 卸载的银弹 | 标签: 5G安全, 4G安全, 3G安全
+2026-08-27 09:13:37,804 [INFO] collect: [enea] (133/139) ✅ 匹配保存: 驾驭未来：移动网络运营商自适应安全的必要性 | 标签: 信令攻击, 5G安全, 4G安全, 3G安全, 2G安全
+2026-08-27 09:13:39,590 [INFO] collect: [enea] (134/139) ✅ 匹配保存: 移动网络：信令安全成为最薄弱环节的新战场 | 标签: 信令攻击
+2026-08-27 09:13:49,041 [INFO] collect: [enea] (135/139) ⏭️ 不匹配跳过: 父母希望为孩子们提供在线网络保护 | 类型: 移动网络流量管理与家长控制（涉及基于AI的流量分类技术） | 链接: https://www.enea.com/insights/parents-want-network-safeguards-for-their-kids-online/
+2026-08-27 09:13:52,621 [INFO] collect: [enea] (136/139) ⏭️ 不匹配跳过: 与AT&T、微软和Enea一起实现5G超大规模扩展 | 类型: 5G网络基础设施与云原生架构（主要讨论5G超大规模扩展、数据层管理、开放API及多供应商互操作性） | 链接: https://www.enea.com/insights/5g-hyperscaling-with-att-microsoft-enea/
+2026-08-27 09:13:58,977 [INFO] collect: [enea] (137/139) ⏭️ 不匹配跳过: 创造历史与纪念周年 | 类型: 企业宣传与历史纪念 | 链接: https://www.enea.com/insights/making-history-and-marking-anniversary/
+2026-08-27 09:14:09,421 [INFO] collect: [enea] (138/139) ✅ 匹配保存: 手册：为什么信令安全将决定移动网络的弹性 | 标签: 信令攻击, 2G安全, 3G安全, 4G安全, 5G安全
+2026-08-27 09:14:10,513 [INFO] collect: [enea] (139/139) ✅ 匹配保存: 网络安全中的人工智能（AI） | 标签: AI攻击
+2026-08-27 09:14:10,533 [INFO] storage: 已保存 284 篇匹配文章到 D:\work\知识分享\new\data\articles.json
+2026-08-27 09:14:10,534 [INFO] collect: 站点 enea 完成: 匹配/保存 34 篇, 不匹配 105 篇
+2026-08-27 09:14:10,534 [INFO] collect: ============================================================
+2026-08-27 09:14:10,535 [INFO] collect: 开始采集站点: p1sec (https://www.p1sec.com/blog)
+2026-08-27 09:14:10,919 [INFO] collectors.p1sec: [p1sec] 第 1 页找到 82 篇
+2026-08-27 09:14:11,822 [INFO] collectors.p1sec: [p1sec] 第 2 页找到 13 篇
+2026-08-27 09:14:12,766 [INFO] collectors.p1sec: [p1sec] 第 3 页找到 16 篇
+2026-08-27 09:14:13,660 [INFO] collectors.p1sec: [p1sec] 第 4 页找到 4 篇
+2026-08-27 09:14:14,555 [INFO] collectors.p1sec: [p1sec] 第 5 页找到 1 篇
+2026-08-27 09:14:15,681 [INFO] collectors.p1sec: [p1sec] 第 6 页找到 15 篇
+2026-08-27 09:14:16,622 [INFO] collectors.p1sec: [p1sec] 第 7 页找到 15 篇
+2026-08-27 09:14:17,605 [INFO] collectors.p1sec: [p1sec] 第 8 页找到 16 篇
+2026-08-27 09:14:18,498 [INFO] collectors.p1sec: [p1sec] 第 9 页找到 13 篇
+2026-08-27 09:14:19,388 [INFO] collectors.p1sec: [p1sec] 第 10 页找到 7 篇
+2026-08-27 09:14:20,282 [INFO] collectors.p1sec: [p1sec] 第 11 页找到 6 篇
+2026-08-27 09:14:21,224 [INFO] collectors.p1sec: [p1sec] 第 12 页找到 6 篇
+2026-08-27 09:14:22,212 [INFO] collectors.p1sec: [p1sec] 第 13 页找到 14 篇
+2026-08-27 09:14:23,099 [INFO] collectors.p1sec: [p1sec] 第 14 页找到 2 篇
+2026-08-27 09:14:23,102 [INFO] collectors.p1sec: [p1sec] 获取到 126 篇文章 (2025+)
+2026-08-27 09:14:23,102 [INFO] collect: 站点 p1sec 列表获取完成，共 126 篇
+2026-08-27 09:14:23,102 [INFO] collect: 站点 p1sec 无新文章待分析
+2026-08-27 09:14:23,103 [INFO] collect: ============================================================
+2026-08-27 09:14:23,103 [INFO] collect: 开始采集站点: citizenlab (https://citizenlab.ca/reports/)
+2026-08-27 09:14:23,960 [INFO] collectors.citizenlab: [citizenlab] RSS 第 1 页: 10 条
+2026-08-27 09:14:25,214 [INFO] collectors.citizenlab: [citizenlab] RSS 第 2 页: 10 条
+2026-08-27 09:14:26,474 [INFO] collectors.citizenlab: [citizenlab] RSS 第 3 页: 10 条
+2026-08-27 09:14:28,161 [INFO] collectors.citizenlab: [citizenlab] RSS 第 4 页: 10 条
+2026-08-27 09:14:29,802 [INFO] collectors.citizenlab: [citizenlab] RSS 第 5 页: 10 条
+2026-08-27 09:14:31,041 [INFO] collectors.citizenlab: [citizenlab] RSS 第 6 页: 10 条
+2026-08-27 09:14:32,289 [INFO] collectors.citizenlab: [citizenlab] RSS 第 7 页: 10 条
+2026-08-27 09:14:33,528 [INFO] collectors.citizenlab: [citizenlab] RSS 第 8 页: 10 条
+2026-08-27 09:14:35,154 [INFO] collectors.citizenlab: [citizenlab] RSS 第 9 页: 10 条
+2026-08-27 09:14:36,398 [INFO] collectors.citizenlab: [citizenlab] RSS 第 10 页: 10 条
+2026-08-27 09:14:37,656 [INFO] collectors.citizenlab: [citizenlab] RSS 第 11 页: 10 条
+2026-08-27 09:14:39,338 [INFO] collectors.citizenlab: [citizenlab] RSS 第 12 页: 10 条
+2026-08-27 09:14:40,895 [INFO] collectors.citizenlab: [citizenlab] RSS 第 13 页: 10 条
+2026-08-27 09:14:42,419 [INFO] collectors.citizenlab: [citizenlab] Sitemap: 370 个 research URL，逐篇提取日期
+2026-08-27 09:15:14,389 [INFO] collectors.citizenlab: [citizenlab] ✅ (88/370) 2024-10-15 | 【我們繼續聊天？】常見問題
+2026-08-27 09:15:14,649 [INFO] collectors.citizenlab: [citizenlab] ✅ (89/370) 2023-11-28 | Spyware Targeting Against Serbian Civil
+2026-08-27 09:15:14,912 [INFO] collectors.citizenlab: [citizenlab] ✅ (90/370) 2024-01-12 | Mobile security vulnerabilities threaten
+2026-08-27 09:15:21,803 [INFO] collectors.citizenlab: [citizenlab] ✅ (108/370) 2025-09-25 | Keyword Censorship in Chinese Mobile Gam
+2026-08-27 09:15:27,300 [INFO] collectors.citizenlab: [citizenlab] ✅ (123/370) 2024-12-11 | Turkey
+2026-08-27 09:15:27,577 [INFO] collectors.citizenlab: [citizenlab] ✅ (124/370) 2025-04-28 | Weaponized Words
+2026-08-27 09:15:27,861 [INFO] collectors.citizenlab: [citizenlab] ✅ (125/370) 2025-03-19 | Virtue or Vice? A First Look at Paragon’
+2026-08-27 09:15:28,121 [INFO] collectors.citizenlab: [citizenlab] ✅ (126/370) 2025-02-24 | Canada-U.S. Cross-Border Surveillance Ne
+2026-08-27 09:15:28,393 [INFO] collectors.citizenlab: [citizenlab] ✅ (127/370) 2025-02-12 | Network Security Issues in RedNote
+2026-08-27 09:15:28,837 [INFO] collectors.citizenlab: [citizenlab] ✅ (128/370) 2024-12-05 | Something to Remember Us By
+2026-08-27 09:15:29,096 [INFO] collectors.citizenlab: [citizenlab] ✅ (129/370) 2024-12-02 | No Escape
+2026-08-27 09:15:29,381 [INFO] collectors.citizenlab: [citizenlab] ✅ (130/370) 2024-11-25 | Banned Books
+2026-08-27 09:15:31,067 [INFO] collectors.citizenlab: [citizenlab] ✅ (135/370) 2025-12-10 | Tracking GhostNet
+2026-08-27 09:15:35,263 [INFO] collectors.citizenlab: [citizenlab] ✅ (146/370) 2023-10-09 | Independently Confirming Amnesty Securit
+2026-08-27 09:15:35,900 [INFO] collectors.citizenlab: [citizenlab] ✅ (148/370) 2026-02-02 | Avoiding the Kitchen Sink
+2026-08-27 09:15:36,155 [INFO] collectors.citizenlab: [citizenlab] ✅ (149/370) 2026-02-02 | An Analysis of Chinese Censorship Bias i
+2026-08-27 09:15:36,528 [INFO] collectors.citizenlab: [citizenlab] ✅ (150/370) 2026-02-04 | Gender-Based Digital Transnational Repre
+2026-08-27 09:15:36,911 [INFO] collectors.citizenlab: [citizenlab] ✅ (151/370) 2026-02-04 | Gender-based digital transnational repre
+2026-08-27 09:15:37,429 [INFO] collectors.citizenlab: [citizenlab] ✅ (153/370) 2026-02-17 | Not Safe for Politics
+2026-08-27 09:15:38,320 [INFO] collectors.citizenlab: [citizenlab] ✅ (156/370) 2026-03-12 | Hidden Links
+2026-08-27 09:15:38,583 [INFO] collectors.citizenlab: [citizenlab] ✅ (157/370) 2026-03-12 | What WeChat Knows
+2026-08-27 09:15:38,964 [INFO] collectors.citizenlab: [citizenlab] ✅ (158/370) 2026-03-12 | Targeted Across Borders
+2026-08-27 09:15:39,337 [INFO] collectors.citizenlab: [citizenlab] ✅ (159/370) 2026-03-12 | Towards a cyber security strategy for gl
+2026-08-27 09:15:40,223 [INFO] collectors.citizenlab: [citizenlab] ✅ (162/370) 2025-06-16 | Unspoken Implications
+2026-08-27 09:15:40,484 [INFO] collectors.citizenlab: [citizenlab] ✅ (163/370) 2025-06-18 | Same Sea, New Phish
+2026-08-27 09:15:40,737 [INFO] collectors.citizenlab: [citizenlab] ✅ (164/370) 2026-04-13 | Civil Society and Access to Justice
+2026-08-27 09:15:40,997 [INFO] collectors.citizenlab: [citizenlab] ✅ (165/370) 2024-12-11 | Russia
+2026-08-27 09:15:41,371 [INFO] collectors.citizenlab: [citizenlab] ✅ (166/370) 2024-12-12 | Meron Estefanos
+2026-08-27 09:15:41,632 [INFO] collectors.citizenlab: [citizenlab] ✅ (167/370) 2024-12-11 | Iran
+2026-08-27 09:15:41,887 [INFO] collectors.citizenlab: [citizenlab] ✅ (168/370) 2024-12-11 | Azerbaijan
+2026-08-27 09:15:42,151 [INFO] collectors.citizenlab: [citizenlab] ✅ (169/370) 2024-12-11 | Eritrea
+2026-08-27 09:15:42,421 [INFO] collectors.citizenlab: [citizenlab] ✅ (170/370) 2024-12-11 | Xinjiang, China
+2026-08-27 09:15:42,802 [INFO] collectors.citizenlab: [citizenlab] ✅ (171/370) 2024-12-12 | Mariam AlKhawaja
+2026-08-27 09:15:43,182 [INFO] collectors.citizenlab: [citizenlab] ✅ (172/370) 2024-12-12 | Arwa
+2026-08-27 09:15:43,557 [INFO] collectors.citizenlab: [citizenlab] ✅ (173/370) 2024-12-12 | Fatima
+2026-08-27 09:15:43,818 [INFO] collectors.citizenlab: [citizenlab] ✅ (174/370) 2024-12-12 | Dounia Filali
+2026-08-27 09:15:44,192 [INFO] collectors.citizenlab: [citizenlab] ✅ (175/370) 2024-12-11 | Meryem
+2026-08-27 09:15:44,503 [INFO] collectors.citizenlab: [citizenlab] ✅ (176/370) 2026-04-27 | Tall Tales
+2026-08-27 09:15:44,851 [INFO] collectors.citizenlab: [citizenlab] ✅ (177/370) 2026-04-09 | Uncovering Webloc
+2026-08-27 09:15:45,146 [INFO] collectors.citizenlab: [citizenlab] ✅ (178/370) 2026-04-23 | Bad Connection
+2026-08-27 09:15:45,431 [INFO] collectors.citizenlab: [citizenlab] ✅ (179/370) 2025-04-16 | JUICYJAM
+2026-08-27 09:15:46,116 [INFO] collectors.citizenlab: [citizenlab] ✅ (181/370) 2026-01-22 | From Protest to Peril
+2026-08-27 09:15:46,390 [INFO] collectors.citizenlab: [citizenlab] ✅ (182/370) 2026-06-02 | (Un)forced Errors
+2026-08-27 09:15:46,653 [INFO] collectors.citizenlab: [citizenlab] ✅ (183/370) 2025-06-12 | Graphite Caught
+2026-08-27 09:15:46,976 [INFO] collectors.citizenlab: [citizenlab] ✅ (184/370) 2026-06-25 | Russia Breaks Into Human Rights Activist
+2026-08-27 09:15:47,232 [INFO] collectors.citizenlab: [citizenlab] ✅ (185/370) 2026-07-02 | How to Combat Transnational Repression
+2026-08-27 09:15:47,846 [INFO] collectors.citizenlab: [citizenlab] ✅ (186/370) 2024-10-15 | Should We Chat, Too? Security Analysis o
+2026-08-27 09:15:48,124 [INFO] collectors.citizenlab: [citizenlab] ✅ (187/370) 2024-08-14 | Rivers of Phish
+2026-08-27 09:15:48,388 [INFO] collectors.citizenlab: [citizenlab] ✅ (188/370) 2024-05-30 | By Whose Authority? Pegasus Targeting of
+2026-08-27 09:15:48,712 [INFO] collectors.citizenlab: [citizenlab] ✅ (189/370) 2024-04-23 | The Not-So-Silent Type
+2026-08-27 09:15:49,000 [INFO] collectors.citizenlab: [citizenlab] ✅ (190/370) 2024-02-07 | PAPERWALL
+2026-08-27 09:15:49,263 [INFO] collectors.citizenlab: [citizenlab] ✅ (191/370) 2023-11-21 | Chinese Censorship Following the Death o
+2026-08-27 09:15:49,545 [INFO] collectors.citizenlab: [citizenlab] ✅ (192/370) 2023-10-26 | Finding You
+2026-08-27 09:16:56,185 [INFO] collectors.citizenlab: [citizenlab] ✅ (369/370) 2026-07-03 | Espionage Against the European Parliamen
+2026-08-27 09:16:56,466 [INFO] collectors.citizenlab: [citizenlab] ✅ (370/370) 2025-10-14 | We Say You Want a Revolution
+2026-08-27 09:16:56,466 [INFO] collectors.citizenlab: [citizenlab] Sitemap: 检查 370 篇，通过 55 篇，跳过 315 篇
+2026-08-27 09:16:56,467 [INFO] collectors.citizenlab: [citizenlab] 获取到 175 篇文章 (>=2023-09-30)
+2026-08-27 09:16:56,467 [INFO] collect: 站点 citizenlab 列表获取完成，共 175 篇
+2026-08-27 09:16:56,467 [INFO] collect: [citizenlab] (120/175) 提取正文: Submission to the Standing Committee on Public Saf
+2026-08-27 09:16:57,544 [INFO] collect: 站点 citizenlab 待分析 5 篇（并发=3）
+2026-08-27 09:17:09,134 [INFO] collect: [citizenlab] (1/5) ⏭️ 不匹配跳过: 独立确认Amnesty安全实验室关于Predator间谍软件在Twitter/X | 类型: 移动端间谍软件分析/终端安全/威胁情报 | 链接: https://citizenlab.ca/research/predator-spyware-targets-us-eu-lawmakers-journalists/
+2026-08-27 09:17:10,803 [INFO] collect: [citizenlab] (2/5) ⏭️ 不匹配跳过: 针对塞尔维亚民间社会的间谍软件攻击 | 类型: 移动终端安全/针对性监控/间谍软件分析 | 链接: https://citizenlab.ca/research/serbia-civil-society-spyware/
+2026-08-27 09:17:18,229 [INFO] collect: [citizenlab] (3/5) ✅ 匹配保存: 向公共安全与国家安全常务委员会提交的意见书：关于C-26法案中网络安全与电信改革 | 标签: 信令攻击, 5G安全, 4G安全, 3G安全
+2026-08-27 09:17:20,108 [WARNING] ai_analyzer: API 返回 400 (第1次): {"error":{"message":"Input data may contain inappropriate content. For details, see: https://help.aliyun.com/zh/model-studio/error-code#inappropriate-content","type":"data_inspection_failed","param":null,"code":"data_inspection_failed"},"id":"chatcmpl-fd19af1b-430b-92b9-bb06-4a6d470826fc","request_i
+2026-08-27 09:17:32,857 [WARNING] ai_analyzer: API 返回 400 (第2次): {"error":{"message":"Input data may contain inappropriate content. For details, see: https://help.aliyun.com/zh/model-studio/error-code#inappropriate-content","type":"data_inspection_failed","param":null,"code":"data_inspection_failed"},"id":"chatcmpl-17472e04-98bb-9f7c-bdaa-a142ca778891","request_i
+2026-08-27 09:17:35,646 [INFO] collect: [citizenlab] (4/5) ✅ 匹配保存: 寻找你 | 标签: 信令攻击, 5G安全, 4G安全, 3G安全, 核心网网元
+2026-08-27 09:17:49,207 [WARNING] ai_analyzer: API 返回 400 (第3次): {"error":{"message":"Input data may contain inappropriate content. For details, see: https://help.aliyun.com/zh/model-studio/error-code#inappropriate-content","type":"data_inspection_failed","param":null,"code":"data_inspection_failed"},"id":"chatcmpl-6755b3ab-fc78-9cc5-a28e-f7753e384556","request_i
+2026-08-27 09:17:58,208 [ERROR] ai_analyzer: API 调用最终失败
+2026-08-27 09:17:58,210 [INFO] collect: [citizenlab] (5/5) ⏭️ 不匹配跳过: Chinese Censorship Following the Death o | 类型: 未分类 | 链接: https://citizenlab.ca/research/chinese-censorship-following-the-death-of-li-keqiang/
+2026-08-27 09:17:58,233 [INFO] storage: 已保存 286 篇匹配文章到 D:\work\知识分享\new\data\articles.json
+2026-08-27 09:17:58,235 [INFO] collect: 站点 citizenlab 完成: 匹配/保存 2 篇, 不匹配 3 篇
+2026-08-27 09:17:58,235 [INFO] collect: ============================================================
+2026-08-27 09:17:58,235 [INFO] collect: 开始采集站点: crowdstrike (https://www.crowdstrike.com/en-us/blog/)
+2026-08-27 09:18:56,875 [INFO] collectors.crowdstrike: [crowdstrike] 获取到 52 篇文章 (日期限制:2023-9-30)
+2026-08-27 09:18:56,876 [INFO] collect: 站点 crowdstrike 列表获取完成，共 52 篇
+2026-08-27 09:18:56,877 [INFO] collect: 站点 crowdstrike 无新文章待分析
+2026-08-27 09:18:56,877 [INFO] collect: ============================================================
+2026-08-27 09:18:56,877 [INFO] collect: 生成可视化网页...
+2026-08-27 09:18:56,956 [INFO] generator: 已生成列表页 (286 篇匹配文章)
+2026-08-27 09:18:57,094 [INFO] generator: 已生成 286 个文章详情页
+2026-08-27 09:18:57,094 [INFO] collect:
+2026-08-27 09:18:57,094 [INFO] collect: ======================================================================
+2026-08-27 09:18:57,094 [INFO] collect: 📊 本次采集汇总报告
+2026-08-27 09:18:57,094 [INFO] collect: ======================================================================
+2026-08-27 09:18:57,095 [INFO] collect:
+2026-08-27 09:18:57,095 [INFO] collect: 各站点更新统计:
+2026-08-27 09:18:57,095 [INFO] collect:   enea         新增 139 篇（匹配 34，不匹配 105）
+2026-08-27 09:18:57,095 [INFO] collect:   p1sec        无更新
+2026-08-27 09:18:57,095 [INFO] collect:   citizenlab   新增 5 篇（匹配 2，不匹配 3）
+2026-08-27 09:18:57,095 [INFO] collect:   crowdstrike  无更新
+2026-08-27 09:18:57,095 [INFO] collect:   ----------------------------------------
+2026-08-27 09:18:57,095 [INFO] collect:   合计           新增 144 篇（匹配 36，不匹配 108）
+2026-08-27 09:18:57,095 [INFO] collect:
+2026-08-27 09:18:57,095 [INFO] collect: 新收集文章列表（共 144 篇）:
+2026-08-27 09:18:57,095 [INFO] collect: ----------------------------------------------------------------------
+2026-08-27 09:18:57,095 [INFO] collect:   1. [enea][⏭️不匹配] 2024-12-20 | Enea CTO Cathal Mc Daid Recognized by Commsri | 未分类 | https://www.enea.com/insights/enea-cto-cathal-mc-daid-recognized-by-commsrisk-for-threat-intelligence-research/
+2026-08-27 09:18:57,095 [INFO] collect:   2. [enea][⏭️不匹配] 2024-12-19 | GenAI in Telecom 2025 – Machine Learned Frien | 未分类 | https://www.enea.com/insights/genai-in-telecom-2025-machine-learned-friend-or-ai-generated-enemy/
+2026-08-27 09:18:57,095 [INFO] collect:   3. [enea][⏭️不匹配] 2024-12-09 | Enea publishes the definitive technical guide | 未分类 | https://www.enea.com/insights/enea-publishes-the-definitive-technical-guide-to-wi-fi-offloading/
+2026-08-27 09:18:57,095 [INFO] collect:   4. [enea][⏭️不匹配] 2024-12-09 | Wi-Fi卸载与设备 | Wi-Fi卸载技术、网络选择机制与Passpoint配置指南 | https://www.enea.com/insights/wi-fi-offloading-and-the-device/
+2026-08-27 09:18:57,095 [INFO] collect:   5. [enea][⏭️不匹配] 2024-12-04 | 点播网络研讨会：2024年网络威胁检测现状：赋能安全以跟上业务与网络转型的步伐 | 网络安全/网络威胁检测与入侵检测 | https://www.enea.com/insights/on-demand-webinar-2024-state-of-network-threat-detection-enabling-security-to-keep-up-with-business-network-transformations/
+2026-08-27 09:18:57,095 [INFO] collect:   6. [enea][⏭️不匹配] 2024-12-10 | 来电显示欺骗防护买家指南 | 通信语音安全与电信反欺诈（主要涉及来电显示欺骗防护与语音防火墙选型） | https://www.enea.com/insights/the-buyers-guide-to-caller-id-spoofing-protection/
+2026-08-27 09:18:57,096 [INFO] collect:   7. [enea][⏭️不匹配] 2024-11-28 | 新白皮书：Wi-Fi卸载——如何实施？ | Wi-Fi卸载技术指南/网络通信技术白皮书 | https://www.enea.com/insights/new-white-paper-wifi-offloading-how/
+2026-08-27 09:18:57,096 [INFO] collect:   8. [enea][⏭️不匹配] 2024-11-26 | 为什么 Custocy 选择 Enea 的 DPI 与威胁检测技术用于其 AI NDR 解 | 网络安全产品与技术集成 / AI赋能的网络检测与响应(NDR) | https://www.enea.com/insights/why-custocy-chose-eneas-dpi-threat-detection-technology-for-its-ai-ndr-solution/
+2026-08-27 09:18:57,096 [INFO] collect:   9. [enea][✅匹配] 2024-12-03 | EAP与基于SIM认证的无缝接入 | 5G安全, 4G安全, 3G安全, 核心网网元 | https://www.enea.com/insights/eap-and-seamless-access-with-sim-authentication/
+2026-08-27 09:18:57,096 [INFO] collect:   10. [enea][⏭️不匹配] 2024-11-22 | Telenor在边缘为AI应用提供5G网络切片 | 5G网络切片与边缘AI应用解决方案及商业案例介绍 | https://www.enea.com/insights/telenor-offers-a-slice-of-5g-at-the-edge-for-ai-apps/
+2026-08-27 09:18:57,096 [INFO] collect:   11. [enea][✅匹配] 2024-11-27 | Enea 因其全面的信令安全被 Kaleido 评为冠军供应商 | 信令攻击 | https://www.enea.com/insights/enea-recognized-as-a-champion-vendor-by-kaleido-for-our-comprehensive-signaling-security/
+2026-08-27 09:18:57,096 [INFO] collect:   12. [enea][⏭️不匹配] 2024-11-08 | 引领下一波零接触Wi-Fi物联网创新浪潮 | Wi-Fi物联网安全接入创新、OpenRoaming与FDO技术、零接触物联网设备接入框架 | https://www.enea.com/insights/leading-the-next-wave-of-zero-touch-wi-fi-iot-innovation/
+2026-08-27 09:18:57,096 [INFO] collect:   13. [enea][⏭️不匹配] 2024-11-05 | WBA proposes a ‘zero-touch’ onboarding for Io | 未分类 | https://www.enea.com/insights/wba-proposes-a-zero-touch-onboarding-for-iot-via-wi-fi/
+2026-08-27 09:18:57,096 [INFO] collect:   14. [enea][✅匹配] 2024-11-15 | Omdia：管理与货币化数据访问：一流智能用户面解决方案 | 核心网网元 | https://www.enea.com/insights/omdia-manage-monetize-data-access-best-in-class-intelligent-user-plane-solutions/
+2026-08-27 09:18:57,096 [INFO] collect:   15. [enea][⏭️不匹配] 2024-11-04 | 2024年网络威胁检测现状报告 | 网络安全威胁检测与防御报告 | https://www.enea.com/insights/state-of-network-threat-detection/
+2026-08-27 09:18:57,096 [INFO] collect:   16. [enea][⏭️不匹配] 2024-10-21 | 4 Ways to Fight AI-Based Fraud | 未分类 | https://www.enea.com/insights/4-ways-to-fight-ai-based-fraud/
+2026-08-27 09:18:57,096 [INFO] collect:   17. [enea][⏭️不匹配] 2024-10-18 | 虚拟专用网络（VPN）与移动网络接入 | VPN与移动网络接入安全及流量管理分析 | https://www.enea.com/insights/virtual-private-network-vpn-mobile-network-access/
+2026-08-27 09:18:57,096 [INFO] collect:   18. [enea][⏭️不匹配] 2024-10-24 | Wi-Fi卸载 – 在2024年Wi-Fi世界大会上的演讲 | Wi-Fi卸载与移动/Wi-Fi融合技术（Carrier Wi-Fi、移动数据卸载） | https://www.enea.com/insights/wi-fi-offloading-presentation-at-wi-fi-world-congress-2024/
+2026-08-27 09:18:57,096 [INFO] collect:   19. [enea][⏭️不匹配] 2024-10-11 | 网络安全月：父母与儿童的网络保护 | 移动通信网络内容过滤与家长控制（涉及流量管理、DPI与基于AI的流量分类技术） | https://www.enea.com/insights/cybersecurity-month-parents-network-safeguards-for-their-kids/
+2026-08-27 09:18:57,096 [INFO] collect:   20. [enea][⏭️不匹配] 2024-10-14 | Network X 2024 | 通信行业会议总结与公司产品宣传 | https://www.enea.com/insights/network-x-2024/
+2026-08-27 09:18:57,096 [INFO] collect:   21. [enea][⏭️不匹配] 2024-09-26 | Custocy展示其开创性的AI NDR及Enea下一代DPI如何提升其解决方案性能 | 网络安全/网络检测与响应(NDR)/深度包检测(DPI) | https://www.enea.com/insights/custocy-presents-their-pioneering-ai-ndr-how-enea-next-gen-dpi-boosts-their-solution-performance/
+2026-08-27 09:18:57,096 [INFO] collect:   22. [enea][⏭️不匹配] 2024-10-02 | Meta 与电信运营商 CSP —— 新的现状？ | 电信网络互联与商业合作/网络中立性与流量管理讨论 | https://www.enea.com/insights/meta-telco-csp-a-new-status-quo/
+2026-08-27 09:18:57,096 [INFO] collect:   23. [enea][✅匹配] 2024-11-14 | 使用 802.1x 和 WPA2/WPA3 保障 Wi-Fi 安全 | 2G安全, 3G安全, 5G安全 | https://www.enea.com/insights/wifi-offloading-how-chapter-2-1/
+2026-08-27 09:18:57,097 [INFO] collect:   24. [enea][⏭️不匹配] 2024-09-25 | 观看网络研讨会：提升 A2P SMS 收入——利用 AI 发掘隐藏的宝藏 | A2P短信业务与收入提升/AI商业应用 | https://www.enea.com/insights/watch-webinar-boosting-a2p-sms-revenues-using-ai-to-uncover-hidden-gems/
+2026-08-27 09:18:57,097 [INFO] collect:   25. [enea][⏭️不匹配] 2024-09-24 | 解决方案供应商如何提升网络检测与响应（NDR）性能以保障市场份额？ | 网络安全/网络检测与响应(NDR)/深度包检测(DPI)/AI赋能威胁防御 | https://www.enea.com/insights/how-can-solution-vendors-raise-network-detection-and-response-ndr-performance-to-secure-market-share/
+2026-08-27 09:18:57,097 [INFO] collect:   26. [enea][⏭️不匹配] 2024-09-17 | 苹果宣布支持RCS。接下来会发生什么？ | 移动消息通信与行业动态 | https://www.enea.com/insights/apple-announces-support-for-rcs-what-happens-next/
+2026-08-27 09:18:57,097 [INFO] collect:   27. [enea][⏭️不匹配] 2024-09-12 | Custocy如何利用下一代DPI和IDS驱动基于AI的网络威胁检测与响应 | 网络安全产品与技术合作介绍，主要涉及基于AI的网络威胁检测与响应（NDR）、深度包检测（DPI）和入侵检测系统（IDS） | https://www.enea.com/insights/how-custocy-uses-next-gen-dpi-and-ids-to-power-ai-based-network-threat-detection-and-response/
+2026-08-27 09:18:57,097 [INFO] collect:   28. [enea][⏭️不匹配] 2024-09-11 | Vodafone and Meta’s collaboration is a glimps | 未分类 | https://www.enea.com/insights/vodafone-and-meta-provide-glimpse-into-the-future-of-mobile-streaming/
+2026-08-27 09:18:57,097 [INFO] collect:   29. [enea][✅匹配] 2024-09-17 | Omdia 在电信核心网市场格局报告中将 Enea 评为“新兴供应商” | 核心网网元 | https://www.enea.com/insights/omdia-name-enea-as-upcoming-vendor-in-telecom-core-landscape-report/
+2026-08-27 09:18:57,097 [INFO] collect:   30. [enea][⏭️不匹配] 2024-09-04 | Custocy Teams Up with Enea to Boost AI-Based  | 未分类 | https://www.enea.com/insights/custocy-teams-up-with-enea-to-boost-ai-based-network-threat-detection/
+2026-08-27 09:18:57,097 [INFO] collect:   31. [enea][✅匹配] 2024-09-20 | Omdia 将 Enea 纳入 2024 年 5G 用户数据管理 (SDM) 分析报告 | 核心网网元 | https://www.enea.com/insights/omdia-include-enea-in-2024-5g-subscriber-data-management-analysis-sdm/
+2026-08-27 09:18:57,097 [INFO] collect:   32. [enea][⏭️不匹配] 2024-09-04 | 打造顶级的电信体验 | 网络优化与流量管理（主要涉及TCP加速、4G/5G网络切换时的数据传输优化） | https://www.enea.com/insights/driving-for-1-telecom-experience/
+2026-08-27 09:18:57,097 [INFO] collect:   33. [enea][⏭️不匹配] 2024-08-26 | 两个截然不同的 Wi-Fi 卸载案例 – 英国 Three 公司 | Wi-Fi 卸载业务用例与部署模式分析（涉及 SIM 认证与 SaaS 服务管理平台） | https://www.enea.com/insights/two-very-different-use-cases-three-uk/
+2026-08-27 09:18:57,097 [INFO] collect:   34. [enea][⏭️不匹配] 2024-08-21 | 两个截然不同的 Wi-Fi 卸载案例 – Swisscom | 通信网络部署与商业案例（Wi-Fi 卸载与运营商 B2B Wi-Fi 服务） | https://www.enea.com/insights/two-very-different-use-cases-swisscom/
+2026-08-27 09:18:57,097 [INFO] collect:   35. [enea][⏭️不匹配] 2024-08-13 | 但我们无论如何都必须在室内部署5G吗？ | 移动通信网络部署与商业策略分析（5G室内覆盖与Wi-Fi卸载） | https://www.enea.com/insights/but-we-must-deploy-5g-indoors-anyway/
+2026-08-27 09:18:57,097 [INFO] collect:   36. [enea][⏭️不匹配] 2024-08-15 | IoT设备定位的陷阱——在eSIM时代失去控制 | 物联网安全与连接管理（IoT eSIM本地化风险与解决方案） | https://www.enea.com/insights/the-pitfalls-of-iot-device-localization-losing-control-in-the-age-of-esim/
+2026-08-27 09:18:57,097 [INFO] collect:   37. [enea][⏭️不匹配] 2024-08-08 | Wi-Fi卸载的投资回报率（ROI） | Wi-Fi卸载的商业价值与投资回报分析 | https://www.enea.com/insights/wi-fi-offloading-return-on-investment-roi/
+2026-08-27 09:18:57,098 [INFO] collect:   38. [enea][⏭️不匹配] 2024-07-24 | Enea’s Research on The Mobile Network Battlef | 未分类 | https://www.enea.com/insights/eneas-research-on-the-mobile-network-battlefield-featured-in-forbes-magazine/
+2026-08-27 09:18:57,098 [INFO] collect:   39. [enea][⏭️不匹配] 2024-07-30 | 网络入侵检测作为SDK？是的！有时梦想确实会成真 | 网络安全/入侵检测系统(IDS)与深度包检测(DPI)技术产品介绍 | https://www.enea.com/insights/network-intrusion-detection-as-an-sdk-yes-sometimes-dreams-do-come-true/
+2026-08-27 09:18:57,098 [INFO] collect:   40. [enea][⏭️不匹配] 2024-07-23 | Mobile phones being used by both sides to ide | 未分类 | https://www.enea.com/insights/mobile-phones-being-used-by-both-sides-to-identify-targets-in-ukraine-war/
+2026-08-27 09:18:57,098 [INFO] collect:   41. [enea][⏭️不匹配] 2024-07-22 | National telecom regulator reveals new telema | 未分类 | https://www.enea.com/insights/national-telecom-regulator-reveals-new-telemarketing-registry-and-alert-service/
+2026-08-27 09:18:57,098 [INFO] collect:   42. [enea][⏭️不匹配] 2024-07-24 | 更快、更高、更强：与其提升1%——不如获得10%的提升！ | 移动网络流量管理与性能优化（涉及TCP加速、加密视频流优化、5G网络数据传输效率提升） | https://www.enea.com/insights/faster-higher-stronger-instead-of-1-better-you-can-get-10-more/
+2026-08-27 09:18:57,098 [INFO] collect:   43. [enea][⏭️不匹配] 2024-07-18 | Meta与电信运营商——合作的萌芽？部分如此..... | 网络流量管理与视频流优化 | https://www.enea.com/insights/meta-telcos-greenshoots-of-cooperation-partially/
+2026-08-27 09:18:57,098 [INFO] collect:   44. [enea][⏭️不匹配] 2024-07-10 | TCP与UDP——共享网络上的空间争夺战 | 移动网络流量管理与传输层协议优化（TCP加速与UDP流量控制） | https://www.enea.com/insights/tcp-vs-udp-the-fight-for-space-on-a-shared-network/
+2026-08-27 09:18:57,098 [INFO] collect:   45. [enea][✅匹配] 2024-07-15 | 在喧嚣中崛起——应对语音欺诈狂潮中的风险 | 信令攻击 | https://www.enea.com/insights/rising-above-the-noise-managing-risk-in-a-barrage-of-voice-fraud/
+2026-08-27 09:18:57,098 [INFO] collect:   46. [enea][⏭️不匹配] 2024-07-04 | SASE的未来：除了死亡与税收，还有SASE是确定的 | 企业网络安全与网络融合（主要涉及SASE、SD-WAN、SSE、DPI与流量智能分析） | https://www.enea.com/insights/the-future-of-sase-nothing-is-certain-except-death-taxes-sase-single-vendor-sase-transition/
+2026-08-27 09:18:57,098 [INFO] collect:   47. [enea][⏭️不匹配] 2024-07-02 | 我们容量过剩——不需要Wi-Fi卸载 | 通信网络运营与架构（主要涉及Wi-Fi卸载、网络容量管理、室内覆盖及移动与Wi-Fi融合解决方案） | https://www.enea.com/insights/we-have-overcapacity-no-need-for-wi-fi-offloading/
+2026-08-27 09:18:57,098 [INFO] collect:   48. [enea][⏭️不匹配] 2024-07-01 | 网络安全供应商路线图的5个可行建议 | 网络安全趋势与产品路线图分析（涵盖SASE、零信任、DPI、XDR及AI安全意识） | https://www.enea.com/insights/5-actionable-takeaways-for-cybersecurity-vendor-roadmaps/
+2026-08-27 09:18:57,098 [INFO] collect:   49. [enea][⏭️不匹配] 2024-06-25 | 强制门户已死——强制门户长存 | Wi-Fi卸载与运营商Wi-Fi融合技术/强制门户演进 | https://www.enea.com/insights/the-captive-portal-is-here-to-stay/
+2026-08-27 09:18:57,098 [INFO] collect:   50. [enea][✅匹配] 2024-06-27 | 告别 Cisco CPAR (AAA)：保障您网络的未来！ | 核心网网元 | https://www.enea.com/insights/farewell-to-cisco-cpar-secure-your-networks-future-now/
+2026-08-27 09:18:57,098 [INFO] collect:   51. [enea][⏭️不匹配] 2024-06-24 | Telecom Egypt Deploys Enea’s Voice Firewall t | 未分类 | https://www.enea.com/insights/telecom-egypt-deploys-eneas-voice-firewall-to-protects-subscribers-from-caller-id-spoofing-fraud/
+2026-08-27 09:18:57,098 [INFO] collect:   52. [enea][⏭️不匹配] 2024-09-11 | VMware Ready 电信云 | 产品发布与认证宣传文章。主要介绍了 Enea 的 5G Service Engine (5G-SE) 流量管理组件获得 VMware Ready for Telco Cloud Platform 认证，强调其在 4G/5G 双模环境下的流量管理、云原生架构（CNF）扩展性及电信级性能表现。 | https://www.enea.com/insights/vmware-ready-telco-cloud/
+2026-08-27 09:18:57,098 [INFO] collect:   53. [enea][✅匹配] 2024-06-24 | 移动网络中的控制面威胁 | 信令攻击 | https://www.enea.com/insights/control-plane-threats-in-mobile-networks/
+2026-08-27 09:18:57,098 [INFO] collect:   54. [enea][⏭️不匹配] 2024-06-18 | 如何为Wi-Fi卸载获取Wi-Fi网络覆盖 | 通信网络部署与业务策略（Wi-Fi卸载与网络覆盖） | https://www.enea.com/insights/how-to-get-a-wi-fi-network-footprint-for-wi-fi-offloading/
+2026-08-27 09:18:57,098 [INFO] collect:   55. [enea][⏭️不匹配] 2024-06-06 | OpenRoaming: Wi-Fi as Secure andSeamless as C | 未分类 | https://www.enea.com/insights/openroaming-wi-fi-as-secure-andseamless-as-cellular/
+2026-08-27 09:18:57,098 [INFO] collect:   56. [enea][⏭️不匹配] 2024-06-11 | Wi-Fi卸载的驱动因素 | 通信网络技术与商业分析（主要涉及Wi-Fi与蜂窝网络融合、Wi-Fi卸载技术及商业驱动因素） | https://www.enea.com/insights/the-drivers-for-wifi-offloading/
+2026-08-27 09:18:57,099 [INFO] collect:   57. [enea][⏭️不匹配] 2024-06-06 | 关于Wi-Fi的五大误区 | Wi-Fi技术、Wi-Fi分流及移动与Wi-Fi融合 | https://www.enea.com/insights/top-five-myths-about-wi-fi/
+2026-08-27 09:18:57,099 [INFO] collect:   58. [enea][✅匹配] 2024-06-20 | 保护移动生态系统：GSMA的移动威胁情报框架如何重新定义移动安全 | 5G安全, 4G安全, 信令攻击 | https://www.enea.com/insights/securing-the-mobile-ecosystem-how-the-gsmas-mobile-threat-intelligence-framework-motif-is-redefining-mobile-security/
+2026-08-27 09:18:57,099 [INFO] collect:   59. [enea][⏭️不匹配] 2024-05-30 | RSAC 2024趋势：Enea对网络安全供应商的洞察 | 企业网络安全趋势与产品分析（涉及SASE、深度包检测DPI、XDR与威胁检测技术） | https://www.enea.com/insights/rsac-2024-trends-enea-key-insights-for-cybersecurity-vendors/
+2026-08-27 09:18:57,099 [INFO] collect:   60. [enea][⏭️不匹配] 2024-05-31 | 为什么企业VPN对物联网通信服务提供商如此重要但又充满挑战 | 物联网连接安全、企业VPN与私有APN部署挑战及解决方案 | https://www.enea.com/insights/why-enterprise-vpns-are-so-important-but-challenging-for-iot-csps/
+2026-08-27 09:18:57,099 [INFO] collect:   61. [enea][✅匹配] 2024-05-31 | Oracle与Enea宣布在OCI上完成5G用户数据管理认证 | 5G安全, 核心网网元 | https://www.enea.com/insights/oracle-and-enea-announce-certification-of-5g-subscriber-data-management-on-oci/
+2026-08-27 09:18:57,099 [INFO] collect:   62. [enea][⏭️不匹配] 2024-05-28 | Enea Qosmos 威胁检测 SDK 因在 NDR 领域的创新卓越性荣获两项大奖 | 网络安全产品发布与获奖新闻（NDR/IDS/DPI） | https://www.enea.com/insights/enea-qosmos-threat-detection-sdk-recognized-by-two-awards-for-innovative-excellence-in-ndr/
+2026-08-27 09:18:57,099 [INFO] collect:   63. [enea][⏭️不匹配] 2024-05-27 | RSAC 2024: 5 Actionable Takeaways for Cyberse | 未分类 | https://www.enea.com/insights/rsac-2024-5-actionable-takeaways-for-cybersecurity-vendor-roadmaps/
+2026-08-27 09:18:57,099 [INFO] collect:   64. [enea][⏭️不匹配] 2024-05-27 | Storm-0539 Cybercrime Gang: Microsoft Alerts  | 未分类 | https://www.enea.com/insights/storm-0539-cybercrime-gang-microsoft-alerts-companies-of-gift-card-fraud-from-moroccan-hackers/
+2026-08-27 09:18:57,099 [INFO] collect:   65. [enea][⏭️不匹配] 2024-05-24 | Cyber-criminals Exploit Cloud Storage for SMS | 未分类 | https://www.enea.com/insights/cyber-criminals-exploit-cloud-storage-for-sms-phishing-scams/
+2026-08-27 09:18:57,099 [INFO] collect:   66. [enea][⏭️不匹配] 2024-05-24 | Cyber-criminals using AWS, Google and IBM ser | 未分类 | https://www.enea.com/insights/cyber-criminals-using-aws-google-and-ibm-services-to-steal-data-by-sms/
+2026-08-27 09:18:57,099 [INFO] collect:   67. [enea][⏭️不匹配] 2024-05-24 | Top Cloud Services Used for Malicious Website | 未分类 | https://www.enea.com/insights/top-cloud-services-used-for-malicious-website-redirects-in-sms-scams/
+2026-08-27 09:18:57,099 [INFO] collect:   68. [enea][⏭️不匹配] 2024-05-28 | 观看网络研讨会录像：CISO日记——构建有韧性的电信组织 | 电信安全管理与CISO战略（网络研讨会预告/回顾） | https://www.enea.com/insights/watch-webinar-recording-diary-of-a-ciso-building-a-resilient-telecom-organization/
+2026-08-27 09:18:57,099 [INFO] collect:   69. [enea][⏭️不匹配] 2024-05-23 | 新白皮书：Wi-Fi卸载——为什么？ | 移动通信网络架构与业务策略（Wi-Fi卸载/分流技术及商业价值分析） | https://www.enea.com/insights/new-white-paper-wi-fi-offloading-why/
+2026-08-27 09:18:57,099 [INFO] collect:   70. [enea][⏭️不匹配] 2024-05-22 | How to Combat Caller ID Spoofing and Voice Fr | 未分类 | https://www.enea.com/insights/how-to-combat-caller-id-spoofing-and-voice-fraud/
+2026-08-27 09:18:57,099 [INFO] collect:   71. [enea][⏭️不匹配] 2024-05-14 | Why Wi-Fi offloading needs a reboot in 2024 | 未分类 | https://www.enea.com/insights/why-wi-fi-offloading-needs-a-reboot-in-2024/
+2026-08-27 09:18:57,099 [INFO] collect:   72. [enea][⏭️不匹配] 2024-05-23 | 利用云服务：短信诈骗者如何利用亚马逊、谷歌和IBM云服务窃取客户数据 | 短信安全/云服务滥用/网络钓鱼诈骗 | https://www.enea.com/insights/exploiting-the-cloud-how-sms-scammers-are-using-amazon-google-and-ibm-cloud-services-to-steal-customer-data/
+2026-08-27 09:18:57,099 [INFO] collect:   73. [enea][✅匹配] 2024-05-29 | 什么是 Wi-Fi 卸载？ | 核心网网元 | https://www.enea.com/insights/what-is-wi-fi-offloading/
+2026-08-27 09:18:57,099 [INFO] collect:   74. [enea][⏭️不匹配] 2024-05-01 | Establishing MoTIF: The Mobile Threat Intelli | 未分类 | https://www.enea.com/insights/establishing-motif-the-mobile-threat-intelligence-framework/
+2026-08-27 09:18:57,099 [INFO] collect:   75. [enea][⏭️不匹配] 2024-04-29 | Artificial Inflation of Traffic: An Existenti | 未分类 | https://www.enea.com/insights/artificial-inflation-of-traffic-an-existential-threat-to-application-to-person-messaging/
+2026-08-27 09:18:57,100 [INFO] collect:   76. [enea][⏭️不匹配] 2024-04-26 | Enea, Zain KSA to Pilot World’s First Mobile  | 未分类 | https://www.enea.com/insights/enea-zain-ksa-to-pilot-worlds-first-mobile-network-signaling-overlay-technology/
+2026-08-27 09:18:57,100 [INFO] collect:   77. [enea][⏭️不匹配] 2024-05-14 | 电信云原生转型——DevOps与经验教训 | 电信云原生转型与DevOps实践 | https://www.enea.com/insights/telco-cloud-native-transformation-dev-ops-lessons-learned/
+2026-08-27 09:18:57,100 [INFO] collect:   78. [enea][⏭️不匹配] 2024-04-24 | 智能数据套餐 – 新连接 – 预付费与后付费 | 移动通信流量管理与数据套餐设计（涉及DPI、策略控制与市场运营） | https://www.enea.com/insights/smart-data-plans-new-connections-pre-post-pay/
+2026-08-27 09:18:57,100 [INFO] collect:   79. [enea][⏭️不匹配] 2024-04-18 | Countering Voice Fraud in the Age of AI | 未分类 | https://www.enea.com/insights/countering-voice-fraud-in-the-age-of-ai/
+2026-08-27 09:18:57,100 [INFO] collect:   80. [enea][⏭️不匹配] 2024-04-18 | Model, Implement, Act & Repeat – Let AI & Opt | 未分类 | https://www.enea.com/insights/model-implement-act-repeat-let-ai-optimization-alleviate-congestion/
+2026-08-27 09:18:57,100 [INFO] collect:   81. [enea][⏭️不匹配] 2024-04-18 | Enterprises Face Significant Losses From Mobi | 未分类 | https://www.enea.com/insights/enterprises-face-significant-losses-from-mobile-fraud-explains-enea-svp-of-network-security-john-hughes/
+2026-08-27 09:18:57,100 [INFO] collect:   82. [enea][✅匹配] 2024-05-03 | 来电显示伪造、语音欺诈及如何制止它 | 信令攻击 | https://www.enea.com/insights/caller-id-spoofing-voice-fraud-and-how-to-put-a-stop-to-it/
+2026-08-27 09:18:57,100 [INFO] collect:   83. [enea][⏭️不匹配] 2024-04-18 | AI与优化在拥塞时也能提升网络容量 | 移动通信网络流量管理与优化（基于AI的网络拥塞控制与容量提升） | https://www.enea.com/insights/ai-effectivemobilenetworkboost/
+2026-08-27 09:18:57,100 [INFO] collect:   84. [enea][⏭️不匹配] 2024-04-17 | 无线全球大会访谈：Enea如何帮助MNO进行Wi-Fi卸载 | 通信技术与网络优化（主要涉及运营商Wi-Fi、Wi-Fi卸载及OpenRoaming等商业与解决方案介绍） | https://www.enea.com/insights/wireless-global-congress-interview-how-can-enea-help-mnos-with-wi-fi-offloading/
+2026-08-27 09:18:57,100 [INFO] collect:   85. [enea][✅匹配] 2024-04-25 | 恶意量子：4G与5G网络中的SCTP插入攻击 | 信令攻击, 5G安全, 4G安全, 核心网网元 | https://www.enea.com/insights/quantum-of-malice/
+2026-08-27 09:18:57,100 [INFO] collect:   86. [enea][⏭️不匹配] 2024-04-10 | 无线全球大会访谈：Wi-Fi卸载的最新趋势 | 无线通信技术/Wi-Fi网络发展 | https://www.enea.com/insights/wgc-paris-interview-recent-trends-in-wi-fi-offloading/
+2026-08-27 09:18:57,100 [INFO] collect:   87. [enea][⏭️不匹配] 2024-04-03 | 可观测性：2023年回顾 | 网络可观测性、安全与AI融合趋势回顾 | https://www.enea.com/insights/observability-2023-retrospect/
+2026-08-27 09:18:57,100 [INFO] collect:   88. [enea][⏭️不匹配] 2024-03-28 | Mobile Survey Identifies Global Security Gaps | 未分类 | https://www.enea.com/insights/mobile-survey-identifies-global-security-gaps-as-networks-converge/
+2026-08-27 09:18:57,100 [INFO] collect:   89. [enea][✅匹配] 2024-04-10 | Enea回顾：我们在2023年趋势报告中预测对了什么？ | 信令攻击, 5G安全, AI攻击 | https://www.enea.com/insights/enea-retrospective-what-did-we-get-right-in-our-2023-trends-report/
+2026-08-27 09:18:57,100 [INFO] collect:   90. [enea][⏭️不匹配] 2024-04-02 | Google 前请三思：揭开恶意 URL 的伪装 | 移动消息安全/SMS钓鱼/威胁情报 | https://www.enea.com/insights/think-before-you-google-unmasking-malicious-urls/
+2026-08-27 09:18:57,100 [INFO] collect:   91. [enea][⏭️不匹配] 2024-03-14 | 流量分类与网络DPI——不仅仅是IP | 网络流量分类与深度包检测（DPI）技术、电信网络流量管理与变现 | https://www.enea.com/insights/traffic-classification-network-dpi-its-more-than-ip/
+2026-08-27 09:18:57,100 [INFO] collect:   92. [enea][⏭️不匹配] 2024-03-11 | 流量的人为膨胀：一个24亿美元的问题 | A2P短信安全与电信欺诈（流量人为膨胀，AIT） | https://www.enea.com/insights/the-artificial-inflation-of-traffic-a-2-4-billion-dollar-problem/
+2026-08-27 09:18:57,100 [INFO] collect:   93. [enea][⏭️不匹配] 2024-03-06 | 下一步：面向物联网入网的 OpenRoaming | Wi-Fi与物联网安全及设备自动入网 | https://www.enea.com/insights/whats-next-openroaming-for-iot-onboarding/
+2026-08-27 09:18:57,100 [INFO] collect:   94. [enea][✅匹配] 2024-03-11 | 随心所欲地漫游——漫游全世界！ | 核心网网元 | https://www.enea.com/insights/roam-where-you-want-to-roam-around-the-world/
+2026-08-27 09:18:57,101 [INFO] collect:   95. [enea][⏭️不匹配] 2024-03-05 | Enea’s Blog Detailing Methods of Tracking Mob | 未分类 | https://www.enea.com/insights/eneas-blog-detailing-methods-of-tracking-mobile-devices-in-modern-warfare-featured-in-cots-journal/
+2026-08-27 09:18:57,101 [INFO] collect:   96. [enea][⏭️不匹配] 2024-03-01 | Enea IoT CCS wins Mobile Ecosystem Forum’s Mo | 未分类 | https://www.enea.com/insights/enea-iot-ccs-wins-mobile-ecosystem-forums-mobile-iot-award-2024/
+2026-08-27 09:18:57,101 [INFO] collect:   97. [enea][⏭️不匹配] 2024-02-29 | Vishing, Smishing and Phishing Attacks skyroc | 未分类 | https://www.enea.com/insights/vishing-smishing-and-phishing-attacks-skyrocket-1265-post-chat-gpt/
+2026-08-27 09:18:57,101 [INFO] collect:   98. [enea][⏭️不匹配] 2024-02-28 | The Threat of SMS is Surging: Report by Enea  | 未分类 | https://www.enea.com/insights/the-threat-of-sms-is-surging-report-by-enea-highlights-4-8-of-global-messaging-traffic-is-fraudulent/
+2026-08-27 09:18:57,101 [INFO] collect:   99. [enea][⏭️不匹配] 2024-03-15 | Enea MWC专家会议 | 电信行业会议回顾（语音欺诈与Wi-Fi卸载） | https://www.enea.com/insights/enea-mwc-expert-sessions/
+2026-08-27 09:18:57,101 [INFO] collect:   100. [enea][⏭️不匹配] 2024-02-27 | Winners of the MEFFYS 2024 announced – the ‘O | 未分类 | https://www.enea.com/insights/winners-of-the-meffys-2024-announced-the-oscars-of-the-mobile-ecosystem/
+2026-08-27 09:18:57,101 [INFO] collect:   101. [enea][⏭️不匹配] 2024-02-26 | How Russia and Ukraine Track Mobile Phones on | 未分类 | https://www.enea.com/insights/how-russia-and-ukraine-track-mobile-phones-on-the-battlefield-featuring-insights-from-eneas-report/
+2026-08-27 09:18:57,101 [INFO] collect:   102. [enea][⏭️不匹配] 2024-02-28 | Enea荣获移动生态系统论坛2024年移动物联网创新奖 | 物联网产品获奖新闻与功能介绍（公关稿） | https://www.enea.com/insights/enea-wins-mobile-ecosystem-forums-mobile-iot-innovation-award-2024/
+2026-08-27 09:18:57,101 [INFO] collect:   103. [enea][✅匹配] 2024-03-06 | 2024年三分之二的企业因移动欺诈遭受重大损失 | 信令攻击, 5G安全, AI攻击 | https://www.enea.com/insights/two-thirds-of-enterprises-endure-significant-losses-to-mobile-fraud-in-2024/
+2026-08-27 09:18:57,101 [INFO] collect:   104. [enea][⏭️不匹配] 2024-02-21 | 面向 ZTNA 的 Enea Qosmos ixEngine | 网络安全解决方案简介 / 零信任网络访问 (ZTNA) 与深度包检测 (DPI) 技术产品介绍 | https://www.enea.com/insights/enea-qosmos-ixengine-for-ztna/
+2026-08-27 09:18:57,101 [INFO] collect:   105. [enea][✅匹配] 2024-02-25 | 移动网络安全：弥合企业需求与CSP能力之间的差距 | 信令攻击, AI攻击 | https://www.enea.com/insights/mobile-network-security-bridging-the-gap-between-enterprise-needs-and-csp-capabilities-2/
+2026-08-27 09:18:57,101 [INFO] collect:   106. [enea][⏭️不匹配] 2024-02-16 | 用于机器学习与人工智能的丰富网络流量数据 | 网络安全数据与AI/ML应用解决方案介绍 | https://www.enea.com/insights/rich-network-traffic-data-for-machine-learning-ml-artificial-intelligence-ai/
+2026-08-27 09:18:57,101 [INFO] collect:   107. [enea][✅匹配] 2024-02-22 | 2024年值得期待的5大移动趋势 | AI攻击, 5G安全 | https://www.enea.com/insights/5-mobile-trends-to-expect-in-2024/
+2026-08-27 09:18:57,101 [INFO] collect:   108. [enea][⏭️不匹配] 2024-02-16 | 强制门户已死，强制门户万岁 | Wi-Fi网络安全与用户接入管理（主要涉及Passpoint、OpenRoaming、强制门户及用户隐私数据管理） | https://www.enea.com/insights/the-captive-portal-is-dead-long-live-the-captive-portal/
+2026-08-27 09:18:57,101 [INFO] collect:   109. [enea][⏭️不匹配] 2024-02-15 | Enea Qosmos 技术：实现加密与逃避流量的可见性 | 网络流量分析与深度包检测(DPI)技术方案介绍 | https://www.enea.com/insights/enea-qosmos-technology-for-visibility-into-encrypted-evasive-traffic/
+2026-08-27 09:18:57,101 [INFO] collect:   110. [enea][⏭️不匹配] 2024-02-14 | 白皮书：人工膨胀流量 | 移动通信业务安全/短信欺诈（A2P SMS 人工膨胀流量 AIT） | https://www.enea.com/insights/white-paper-artificially-inflated-traffic/
+2026-08-27 09:18:57,101 [INFO] collect:   111. [enea][⏭️不匹配] 2024-01-23 | Product Review: Enea Qosmos Threat Detection  | 未分类 | https://www.enea.com/insights/product-review-enea-qosmos-threat-detection-sdk/
+2026-08-27 09:18:57,101 [INFO] collect:   112. [enea][✅匹配] 2024-02-02 | AAA与接入管理 – Wi-Fi通话 | 核心网网元, 5G安全 | https://www.enea.com/insights/aaa-access-management-voice-over-wifi/
+2026-08-27 09:18:57,101 [INFO] collect:   113. [enea][✅匹配] 2024-02-15 | 拂去旧指纹：NSO Group 未知的 MMS 黑客攻击 | 信令攻击, 核心网网元 | https://www.enea.com/insights/dusting-off-old-fingerprints-nso-groups-unknown-mms-hack/
+2026-08-27 09:18:57,102 [INFO] collect:   114. [enea][⏭️不匹配] 2024-01-20 | 如何通过下一代深度包检测提升ZTNA | 网络安全/零信任网络访问(ZTNA)与深度包检测(DPI) | https://www.enea.com/insights/how-to-improve-ztna-with-next-generation-deep-packet-inspection/
+2026-08-27 09:18:57,102 [INFO] collect:   115. [enea][⏭️不匹配] 2024-01-16 | 在 OpenRoaming 时代保持控制力 | Wi-Fi 漫游安全与策略控制（OpenRoaming 技术白皮书节选） | https://www.enea.com/insights/staying-in-control-in-the-openroaming-era/
+2026-08-27 09:18:57,102 [INFO] collect:   116. [enea][✅匹配] 2024-01-23 | 战场上的位置追踪 | 信令攻击 | https://www.enea.com/insights/location-tracking-on-battlefield/
+2026-08-27 09:18:57,102 [INFO] collect:   117. [enea][⏭️不匹配] 2024-01-09 | Enea Qosmos ixEngine 通过详细的流量可见性提升 ZTNA 性能 | 网络安全：零信任网络访问 (ZTNA) 与深度包检测 (DPI) / 流量智能 | https://www.enea.com/insights/how-to-boost-ztna-performance-with-detailed-traffic-visibility/
+2026-08-27 09:18:57,102 [INFO] collect:   118. [enea][✅匹配] 2023-12-20 | 网络安全中的AI：调查亮点与网络流量情报的关键作用 | AI攻击 | https://www.enea.com/insights/ai-in-cybersecurity-survey-highlights-and-the-key-role-of-network-traffic-intelligence/
+2026-08-27 09:18:57,102 [INFO] collect:   119. [enea][✅匹配] 2023-12-15 | AI、虚假信息与网络安全的未来 | AI攻击, 提示词注入 | https://www.enea.com/insights/ai-misinformation-the-future-of-cybersecurity/
+2026-08-27 09:18:57,102 [INFO] collect:   120. [enea][✅匹配] 2023-12-14 | AAA与访问管理——新年扩容 | 核心网网元 | https://www.enea.com/insights/aaa-access-management-scale-up-for-the-new-year/
+2026-08-27 09:18:57,102 [INFO] collect:   121. [enea][⏭️不匹配] 2023-12-12 | OpenRoaming 概述 | Wi-Fi 漫游技术概述与白皮书摘要，主要介绍 OpenRoaming 联盟架构、Passpoint 技术及 RadSec、DPD、WRIX 等开放标准，涉及 AAA 服务器与 EAP 认证机制。 | https://www.enea.com/insights/openroaming-overview/
+2026-08-27 09:18:57,102 [INFO] collect:   122. [enea][⏭️不匹配] 2023-12-07 | OpenRoaming 的为什么？和是什么？ | Wi-Fi 漫游安全与运营商 Wi-Fi 技术 | https://www.enea.com/insights/the-why-and-what-of-openroaming/
+2026-08-27 09:18:57,102 [INFO] collect:   123. [enea][⏭️不匹配] 2023-12-11 | IoT CCS 入围 Fierce Innovation 奖项决赛 | 物联网连接服务/产品获奖公告（涉及移动核心网与APN管理） | https://www.enea.com/insights/iot-ccs-finalist-in-the-fierce-innovation-awards/
+2026-08-27 09:18:57,102 [INFO] collect:   124. [enea][✅匹配] 2023-12-06 | 点播网络研讨会：迎接AI革命！网络安全中AI的恐惧、希望与计划 | AI攻击 | https://www.enea.com/insights/on-demand-webinar-get-ready-for-the-ai-revolution-fears-hopes-and-plans-for-ai-in-cybersecurity/
+2026-08-27 09:18:57,102 [INFO] collect:   125. [enea][⏭️不匹配] 2023-11-27 | 英国监管机构 Ofcom 与网络中立性 | 电信监管政策与流量管理 | https://www.enea.com/insights/uk-regulator-ofcom-net-neutrality/
+2026-08-27 09:18:57,102 [INFO] collect:   126. [enea][✅匹配] 2023-12-04 | 不要自带设备（D-BYOD）：香港企业如何应对网络安全现实 | 信令攻击, 核心网网元 | https://www.enea.com/insights/dont-bring-your-own-device-d-byob-how-businesses-are-adapting-to-cybersecurity-realities-in-hong-kong/
+2026-08-27 09:18:57,102 [INFO] collect:   127. [enea][⏭️不匹配] 2023-11-22 | AI改善零信任网络访问的四种实用方式 | AI在零信任网络访问(ZTNA)中的应用与网络安全防御 | https://www.enea.com/insights/four-pragmatic-ways-ai-is-already-improving-zero-trust-network-access/
+2026-08-27 09:18:57,102 [INFO] collect:   128. [enea][⏭️不匹配] 2023-11-21 | Road to 5G: Navigating the complexities of 5G | 未分类 | https://www.enea.com/insights/road-to-5g-navigating-the-complexities-of-5g-hyperscaling/
+2026-08-27 09:18:57,102 [INFO] collect:   129. [enea][⏭️不匹配] 2023-11-23 | 关于 OpenRoaming 你需要知道的一切 | Wi-Fi 漫游与网络安全技术白皮书介绍 | https://www.enea.com/insights/all-you-need-to-know-about-openroaming/
+2026-08-27 09:18:57,102 [INFO] collect:   130. [enea][✅匹配] 2023-11-13 | CPaaS在A2P消息传递中的演变格局：应对挑战与把握机遇 | AI攻击 | https://www.enea.com/insights/the-evolving-landscape-of-cpaas-in-a2p-messaging-navigating-challenges-and-seizing-opportunities/
+2026-08-27 09:18:57,102 [INFO] collect:   131. [enea][✅匹配] 2023-11-13 | 保卫国家：政府与监管机构在移动网络安全中的关键作用 | 信令攻击 | https://www.enea.com/insights/securing-the-nation-the-crucial-role-of-governments-and-regulators-in-mobile-network-security/
+2026-08-27 09:18:57,102 [INFO] collect:   132. [enea][✅匹配] 2023-11-28 | OpenRoaming——中立主机 Wi-Fi 卸载的银弹 | 5G安全, 4G安全, 3G安全 | https://www.enea.com/insights/openroaming-the-silver-bullet-for-neutral-host-wi-fi-offload/
+2026-08-27 09:18:57,102 [INFO] collect:   133. [enea][✅匹配] 2023-11-13 | 驾驭未来：移动网络运营商自适应安全的必要性 | 信令攻击, 5G安全, 4G安全, 3G安全, 2G安全 | https://www.enea.com/insights/navigating-the-future-the-imperative-of-adaptive-security-for-mobile-network-operators/
+2026-08-27 09:18:57,103 [INFO] collect:   134. [enea][✅匹配] 2023-10-25 | 移动网络：信令安全成为最薄弱环节的新战场 | 信令攻击 | https://www.enea.com/insights/mobile-networks-the-new-battleground-where-signaling-security-is-the-weakest-link/
+2026-08-27 09:18:57,103 [INFO] collect:   135. [enea][⏭️不匹配] 2023-10-13 | 父母希望为孩子们提供在线网络保护 | 移动网络流量管理与家长控制（涉及基于AI的流量分类技术） | https://www.enea.com/insights/parents-want-network-safeguards-for-their-kids-online/
+2026-08-27 09:18:57,103 [INFO] collect:   136. [enea][⏭️不匹配] 2023-10-06 | 与AT&T、微软和Enea一起实现5G超大规模扩展 | 5G网络基础设施与云原生架构（主要讨论5G超大规模扩展、数据层管理、开放API及多供应商互操作性） | https://www.enea.com/insights/5g-hyperscaling-with-att-microsoft-enea/
+2026-08-27 09:18:57,103 [INFO] collect:   137. [enea][⏭️不匹配] 2023-10-05 | 创造历史与纪念周年 | 企业宣传与历史纪念 | https://www.enea.com/insights/making-history-and-marking-anniversary/
+2026-08-27 09:18:57,103 [INFO] collect:   138. [enea][✅匹配] 2023-10-25 | 手册：为什么信令安全将决定移动网络的弹性 | 信令攻击, 2G安全, 3G安全, 4G安全, 5G安全 | https://www.enea.com/insights/handbook-why-signaling-security-will-make-or-break-mobile-network-resilience/
+2026-08-27 09:18:57,103 [INFO] collect:   139. [enea][✅匹配] 2023-10-05 | 网络安全中的人工智能（AI） | AI攻击 | https://www.enea.com/insights/ai-in-cybersecurity/
+2026-08-27 09:18:57,103 [INFO] collect:   140. [citizenlab][⏭️不匹配] 2023-10-09 | 独立确认Amnesty安全实验室关于Predator间谍软件在Twitter/X上针对美国 | 移动端间谍软件分析/终端安全/威胁情报 | https://citizenlab.ca/research/predator-spyware-targets-us-eu-lawmakers-journalists/
+2026-08-27 09:18:57,103 [INFO] collect:   141. [citizenlab][⏭️不匹配] 2023-11-28 | 针对塞尔维亚民间社会的间谍软件攻击 | 移动终端安全/针对性监控/间谍软件分析 | https://citizenlab.ca/research/serbia-civil-society-spyware/
+2026-08-27 09:18:57,103 [INFO] collect:   142. [citizenlab][✅匹配] 2023-11-28 | 向公共安全与国家安全常务委员会提交的意见书：关于C-26法案中网络安全与电信改革的宪章分析 | 信令攻击, 5G安全, 4G安全, 3G安全 | https://citizenlab.ca/bill-c26-analysis-and-recommendations/
+2026-08-27 09:18:57,103 [INFO] collect:   143. [citizenlab][✅匹配] 2023-10-26 | 寻找你 | 信令攻击, 5G安全, 4G安全, 3G安全, 核心网网元 | https://citizenlab.ca/research/finding-you-teleco-vulnerabilities-for-location-disclosure/
+2026-08-27 09:18:57,103 [INFO] collect:   144. [citizenlab][⏭️不匹配] 2023-11-21 | Chinese Censorship Following the Death of Li  | 未分类 | https://citizenlab.ca/research/chinese-censorship-following-the-death-of-li-keqiang/
+2026-08-27 09:18:57,103 [INFO] collect: ======================================================================
+2026-08-27 09:18:57,103 [INFO] collect: ✅ 完成！已保存 286 篇匹配文章（共分析 788 篇），网页已生成到: D:\work\知识分享\new\output
+2026-08-27 09:18:57,103 [INFO] collect:    用浏览器打开: D:\work\知识分享\new\output\index.html
+2026-08-27 09:18:57,105 [INFO] monitor: ✅ 定时采集任务完成，耗时 1137 秒
+2026-08-27 09:18:57,105 [INFO] apscheduler.executors.default: Job "monitor_job (trigger: cron[hour='9', minute='0'], next run at: 2026-08-28 09:00:00 CST)" executed successfully
+2026-08-28 09:00:00,003 [INFO] apscheduler.executors.default: Running job "monitor_job (trigger: cron[hour='9', minute='0'], next run at: 2026-08-29 09:00:00 CST)" (scheduled at 2026-08-28 09:00:00+08:00)
+2026-08-28 09:00:00,006 [INFO] monitor: 🔄 定时采集任务开始 @ 2026-08-28 09:00:00
+2026-08-28 09:00:00,042 [INFO] storage: 已加载 286 篇匹配文章
+2026-08-28 09:00:00,043 [INFO] storage: 已记录 788 个已分析 URL
+2026-08-28 09:00:00,044 [INFO] collect: ============================================================
+2026-08-28 09:00:00,044 [INFO] collect: 开始采集站点: enea (https://www.enea.com/insights/)
+2026-08-28 09:02:15,507 [INFO] collectors.enea: [enea] 获取到 308 篇文章 (2025+)
+2026-08-28 09:02:15,508 [INFO] collect: 站点 enea 列表获取完成，共 308 篇
+2026-08-28 09:02:15,509 [INFO] collect: 站点 enea 无新文章待分析
+2026-08-28 09:02:15,509 [INFO] collect: ============================================================
+2026-08-28 09:02:15,509 [INFO] collect: 开始采集站点: p1sec (https://www.p1sec.com/blog)
+2026-08-28 09:02:16,099 [INFO] collectors.p1sec: [p1sec] 第 1 页找到 82 篇
+2026-08-28 09:02:17,063 [INFO] collectors.p1sec: [p1sec] 第 2 页找到 13 篇
+2026-08-28 09:02:18,014 [INFO] collectors.p1sec: [p1sec] 第 3 页找到 16 篇
+2026-08-28 09:02:18,957 [INFO] collectors.p1sec: [p1sec] 第 4 页找到 4 篇
+2026-08-28 09:02:19,882 [INFO] collectors.p1sec: [p1sec] 第 5 页找到 1 篇
+2026-08-28 09:02:20,816 [INFO] collectors.p1sec: [p1sec] 第 6 页找到 15 篇
+2026-08-28 09:02:21,780 [INFO] collectors.p1sec: [p1sec] 第 7 页找到 15 篇
+2026-08-28 09:02:22,710 [INFO] collectors.p1sec: [p1sec] 第 8 页找到 16 篇
+2026-08-28 09:02:23,650 [INFO] collectors.p1sec: [p1sec] 第 9 页找到 13 篇
+2026-08-28 09:02:24,611 [INFO] collectors.p1sec: [p1sec] 第 10 页找到 7 篇
+2026-08-28 09:02:25,547 [INFO] collectors.p1sec: [p1sec] 第 11 页找到 6 篇
+2026-08-28 09:02:26,465 [INFO] collectors.p1sec: [p1sec] 第 12 页找到 6 篇
+2026-08-28 09:02:27,373 [INFO] collectors.p1sec: [p1sec] 第 13 页找到 14 篇
+2026-08-28 09:02:28,323 [INFO] collectors.p1sec: [p1sec] 第 14 页找到 2 篇
+2026-08-28 09:02:28,331 [INFO] collectors.p1sec: [p1sec] 获取到 126 篇文章 (2025+)
+2026-08-28 09:02:28,332 [INFO] collect: 站点 p1sec 列表获取完成，共 126 篇
+2026-08-28 09:02:28,333 [INFO] collect: 站点 p1sec 无新文章待分析
+2026-08-28 09:02:28,333 [INFO] collect: ============================================================
+2026-08-28 09:02:28,333 [INFO] collect: 开始采集站点: citizenlab (https://citizenlab.ca/reports/)
+2026-08-28 09:02:29,604 [INFO] collectors.citizenlab: [citizenlab] RSS 第 1 页: 10 条
+2026-08-28 09:02:30,923 [INFO] collectors.citizenlab: [citizenlab] RSS 第 2 页: 10 条
+2026-08-28 09:02:32,217 [INFO] collectors.citizenlab: [citizenlab] RSS 第 3 页: 10 条
+2026-08-28 09:02:33,922 [INFO] collectors.citizenlab: [citizenlab] RSS 第 4 页: 10 条
+2026-08-28 09:02:35,260 [INFO] collectors.citizenlab: [citizenlab] RSS 第 5 页: 10 条
+2026-08-28 09:02:36,940 [INFO] collectors.citizenlab: [citizenlab] RSS 第 6 页: 10 条
+2026-08-28 09:02:38,304 [INFO] collectors.citizenlab: [citizenlab] RSS 第 7 页: 10 条
+2026-08-28 09:02:39,597 [INFO] collectors.citizenlab: [citizenlab] RSS 第 8 页: 10 条
+2026-08-28 09:02:40,901 [INFO] collectors.citizenlab: [citizenlab] RSS 第 9 页: 10 条
+2026-08-28 09:02:42,187 [INFO] collectors.citizenlab: [citizenlab] RSS 第 10 页: 10 条
+2026-08-28 09:02:43,516 [INFO] collectors.citizenlab: [citizenlab] RSS 第 11 页: 10 条
+2026-08-28 09:02:45,701 [INFO] collectors.citizenlab: [citizenlab] RSS 第 12 页: 10 条
+2026-08-28 09:02:47,303 [INFO] collectors.citizenlab: [citizenlab] RSS 第 13 页: 10 条
+2026-08-28 09:02:49,331 [INFO] collectors.citizenlab: [citizenlab] Sitemap: 370 个 research URL，逐篇提取日期
+2026-08-28 09:03:31,018 [INFO] collectors.citizenlab: [citizenlab] ✅ (88/370) 2024-10-15 | 【我們繼續聊天？】常見問題
+2026-08-28 09:03:31,365 [INFO] collectors.citizenlab: [citizenlab] ✅ (89/370) 2023-11-28 | Spyware Targeting Against Serbian Civil
+2026-08-28 09:03:31,685 [INFO] collectors.citizenlab: [citizenlab] ✅ (90/370) 2024-01-12 | Mobile security vulnerabilities threaten
+2026-08-28 09:03:40,441 [INFO] collectors.citizenlab: [citizenlab] ✅ (108/370) 2025-09-25 | Keyword Censorship in Chinese Mobile Gam
+2026-08-28 09:03:47,171 [INFO] collectors.citizenlab: [citizenlab] ✅ (123/370) 2024-12-11 | Turkey
+2026-08-28 09:03:47,789 [INFO] collectors.citizenlab: [citizenlab] ✅ (124/370) 2025-04-28 | Weaponized Words
+2026-08-28 09:03:48,105 [INFO] collectors.citizenlab: [citizenlab] ✅ (125/370) 2025-03-19 | Virtue or Vice? A First Look at Paragon’
+2026-08-28 09:03:48,430 [INFO] collectors.citizenlab: [citizenlab] ✅ (126/370) 2025-02-24 | Canada-U.S. Cross-Border Surveillance Ne
+2026-08-28 09:03:49,238 [INFO] collectors.citizenlab: [citizenlab] ✅ (127/370) 2025-02-12 | Network Security Issues in RedNote
+2026-08-28 09:03:49,644 [INFO] collectors.citizenlab: [citizenlab] ✅ (128/370) 2024-12-05 | Something to Remember Us By
+2026-08-28 09:03:50,013 [INFO] collectors.citizenlab: [citizenlab] ✅ (129/370) 2024-12-02 | No Escape
+2026-08-28 09:03:50,411 [INFO] collectors.citizenlab: [citizenlab] ✅ (130/370) 2024-11-25 | Banned Books
+2026-08-28 09:03:52,088 [INFO] collectors.citizenlab: [citizenlab] ✅ (135/370) 2025-12-10 | Tracking GhostNet
+2026-08-28 09:03:57,206 [INFO] collectors.citizenlab: [citizenlab] ✅ (146/370) 2023-10-09 | Independently Confirming Amnesty Securit
+2026-08-28 09:03:58,282 [INFO] collectors.citizenlab: [citizenlab] ✅ (148/370) 2026-02-02 | Avoiding the Kitchen Sink
+2026-08-28 09:03:58,660 [INFO] collectors.citizenlab: [citizenlab] ✅ (149/370) 2026-02-02 | An Analysis of Chinese Censorship Bias i
+2026-08-28 09:03:59,110 [INFO] collectors.citizenlab: [citizenlab] ✅ (150/370) 2026-02-04 | Gender-Based Digital Transnational Repre
+2026-08-28 09:03:59,743 [INFO] collectors.citizenlab: [citizenlab] ✅ (151/370) 2026-02-04 | Gender-based digital transnational repre
+2026-08-28 09:04:00,422 [INFO] collectors.citizenlab: [citizenlab] ✅ (153/370) 2026-02-17 | Not Safe for Politics
+2026-08-28 09:04:01,774 [INFO] collectors.citizenlab: [citizenlab] ✅ (156/370) 2026-03-12 | Hidden Links
+2026-08-28 09:04:02,223 [INFO] collectors.citizenlab: [citizenlab] ✅ (157/370) 2026-03-12 | What WeChat Knows
+2026-08-28 09:04:02,672 [INFO] collectors.citizenlab: [citizenlab] ✅ (158/370) 2026-03-12 | Targeted Across Borders
+2026-08-28 09:04:02,971 [INFO] collectors.citizenlab: [citizenlab] ✅ (159/370) 2026-03-12 | Towards a cyber security strategy for gl
+2026-08-28 09:04:04,857 [INFO] collectors.citizenlab: [citizenlab] ✅ (162/370) 2025-06-16 | Unspoken Implications
+2026-08-28 09:04:05,233 [INFO] collectors.citizenlab: [citizenlab] ✅ (163/370) 2025-06-18 | Same Sea, New Phish
+2026-08-28 09:04:05,619 [INFO] collectors.citizenlab: [citizenlab] ✅ (164/370) 2026-04-13 | Civil Society and Access to Justice
+2026-08-28 09:04:05,947 [INFO] collectors.citizenlab: [citizenlab] ✅ (165/370) 2024-12-11 | Russia
+2026-08-28 09:04:06,397 [INFO] collectors.citizenlab: [citizenlab] ✅ (166/370) 2024-12-12 | Meron Estefanos
+2026-08-28 09:04:06,726 [INFO] collectors.citizenlab: [citizenlab] ✅ (167/370) 2024-12-11 | Iran
+2026-08-28 09:04:07,353 [INFO] collectors.citizenlab: [citizenlab] ✅ (168/370) 2024-12-11 | Azerbaijan
+2026-08-28 09:04:07,683 [INFO] collectors.citizenlab: [citizenlab] ✅ (169/370) 2024-12-11 | Eritrea
+2026-08-28 09:04:07,997 [INFO] collectors.citizenlab: [citizenlab] ✅ (170/370) 2024-12-11 | Xinjiang, China
+2026-08-28 09:04:08,464 [INFO] collectors.citizenlab: [citizenlab] ✅ (171/370) 2024-12-12 | Mariam AlKhawaja
+2026-08-28 09:04:08,894 [INFO] collectors.citizenlab: [citizenlab] ✅ (172/370) 2024-12-12 | Arwa
+2026-08-28 09:04:09,215 [INFO] collectors.citizenlab: [citizenlab] ✅ (173/370) 2024-12-12 | Fatima
+2026-08-28 09:04:09,641 [INFO] collectors.citizenlab: [citizenlab] ✅ (174/370) 2024-12-12 | Dounia Filali
+2026-08-28 09:04:10,066 [INFO] collectors.citizenlab: [citizenlab] ✅ (175/370) 2024-12-11 | Meryem
+2026-08-28 09:04:10,690 [INFO] collectors.citizenlab: [citizenlab] ✅ (176/370) 2026-04-27 | Tall Tales
+2026-08-28 09:04:11,537 [INFO] collectors.citizenlab: [citizenlab] ✅ (177/370) 2026-04-09 | Uncovering Webloc
+2026-08-28 09:04:11,982 [INFO] collectors.citizenlab: [citizenlab] ✅ (178/370) 2026-04-23 | Bad Connection
+2026-08-28 09:04:12,349 [INFO] collectors.citizenlab: [citizenlab] ✅ (179/370) 2025-04-16 | JUICYJAM
+2026-08-28 09:04:13,490 [INFO] collectors.citizenlab: [citizenlab] ✅ (181/370) 2026-01-22 | From Protest to Peril
+2026-08-28 09:04:13,880 [INFO] collectors.citizenlab: [citizenlab] ✅ (182/370) 2026-06-02 | (Un)forced Errors
+2026-08-28 09:04:14,186 [INFO] collectors.citizenlab: [citizenlab] ✅ (183/370) 2025-06-12 | Graphite Caught
+2026-08-28 09:04:14,537 [INFO] collectors.citizenlab: [citizenlab] ✅ (184/370) 2026-06-25 | Russia Breaks Into Human Rights Activist
+2026-08-28 09:04:14,957 [INFO] collectors.citizenlab: [citizenlab] ✅ (185/370) 2026-07-02 | How to Combat Transnational Repression
+2026-08-28 09:04:15,501 [INFO] collectors.citizenlab: [citizenlab] ✅ (186/370) 2024-10-15 | Should We Chat, Too? Security Analysis o
+2026-08-28 09:04:15,870 [INFO] collectors.citizenlab: [citizenlab] ✅ (187/370) 2024-08-14 | Rivers of Phish
+2026-08-28 09:04:16,179 [INFO] collectors.citizenlab: [citizenlab] ✅ (188/370) 2024-05-30 | By Whose Authority? Pegasus Targeting of
+2026-08-28 09:04:16,623 [INFO] collectors.citizenlab: [citizenlab] ✅ (189/370) 2024-04-23 | The Not-So-Silent Type
+2026-08-28 09:04:16,964 [INFO] collectors.citizenlab: [citizenlab] ✅ (190/370) 2024-02-07 | PAPERWALL
+2026-08-28 09:04:17,483 [INFO] collectors.citizenlab: [citizenlab] ✅ (191/370) 2023-11-21 | Chinese Censorship Following the Death o
+2026-08-28 09:04:17,830 [INFO] collectors.citizenlab: [citizenlab] ✅ (192/370) 2023-10-26 | Finding You
+2026-08-28 09:05:34,663 [INFO] collectors.citizenlab: [citizenlab] ✅ (369/370) 2026-07-03 | Espionage Against the European Parliamen
+2026-08-28 09:05:35,123 [INFO] collectors.citizenlab: [citizenlab] ✅ (370/370) 2025-10-14 | We Say You Want a Revolution
+2026-08-28 09:05:35,123 [INFO] collectors.citizenlab: [citizenlab] Sitemap: 检查 370 篇，通过 55 篇，跳过 315 篇
+2026-08-28 09:05:35,124 [INFO] collectors.citizenlab: [citizenlab] 获取到 175 篇文章 (>=2023-09-30)
+2026-08-28 09:05:35,125 [INFO] collect: 站点 citizenlab 列表获取完成，共 175 篇
+2026-08-28 09:05:35,125 [INFO] collect: 站点 citizenlab 无新文章待分析
+2026-08-28 09:05:35,125 [INFO] collect: ============================================================
+2026-08-28 09:05:35,125 [INFO] collect: 开始采集站点: crowdstrike (https://www.crowdstrike.com/en-us/blog/)
+2026-08-28 09:06:00,310 [INFO] collectors.crowdstrike: [crowdstrike] 获取到 52 篇文章 (日期限制:2023-9-30)
+2026-08-28 09:06:00,312 [INFO] collect: 站点 crowdstrike 列表获取完成，共 52 篇
+2026-08-28 09:06:00,313 [INFO] collect: 站点 crowdstrike 无新文章待分析
+2026-08-28 09:06:00,313 [INFO] collect: ============================================================
+2026-08-28 09:06:00,314 [INFO] collect: 生成可视化网页...
+2026-08-28 09:06:00,530 [INFO] generator: 已生成列表页 (286 篇匹配文章)
+2026-08-28 09:06:00,848 [INFO] generator: 已生成 286 个文章详情页
+2026-08-28 09:06:00,849 [INFO] collect:
+2026-08-28 09:06:00,849 [INFO] collect: ======================================================================
+2026-08-28 09:06:00,851 [INFO] collect: 📊 本次采集汇总报告
+2026-08-28 09:06:00,851 [INFO] collect: ======================================================================
+2026-08-28 09:06:00,854 [INFO] collect:
+2026-08-28 09:06:00,855 [INFO] collect: 各站点更新统计:
+2026-08-28 09:06:00,855 [INFO] collect:   enea         无更新
+2026-08-28 09:06:00,855 [INFO] collect:   p1sec        无更新
+2026-08-28 09:06:00,855 [INFO] collect:   citizenlab   无更新
+2026-08-28 09:06:00,855 [INFO] collect:   crowdstrike  无更新
+2026-08-28 09:06:00,855 [INFO] collect:   ----------------------------------------
+2026-08-28 09:06:00,856 [INFO] collect:   合计           新增 0 篇（匹配 0，不匹配 0）
+2026-08-28 09:06:00,856 [INFO] collect:
+2026-08-28 09:06:00,856 [INFO] collect: 本次无新收集文章。
+2026-08-28 09:06:00,856 [INFO] collect: ======================================================================
+2026-08-28 09:06:00,857 [INFO] collect: ✅ 完成！已保存 286 篇匹配文章（共分析 788 篇），网页已生成到: D:\work\知识分享\new\output
+2026-08-28 09:06:00,857 [INFO] collect:    用浏览器打开: D:\work\知识分享\new\output\index.html
+2026-08-28 09:06:00,860 [INFO] monitor: ✅ 定时采集任务完成，耗时 361 秒
+2026-08-28 09:06:00,861 [INFO] apscheduler.executors.default: Job "monitor_job (trigger: cron[hour='9', minute='0'], next run at: 2026-08-29 09:00:00 CST)" executed successfully
+2026-08-29 09:00:01,930 [INFO] apscheduler.executors.default: Running job "monitor_job (trigger: cron[hour='9', minute='0'], next run at: 2026-08-30 09:00:00 CST)" (scheduled at 2026-08-29 09:00:00+08:00)
+2026-08-29 09:00:01,932 [INFO] monitor: 🔄 定时采集任务开始 @ 2026-08-29 09:00:01
+2026-08-29 09:00:01,955 [INFO] storage: 已加载 286 篇匹配文章
+2026-08-29 09:00:01,956 [INFO] storage: 已记录 788 个已分析 URL
+2026-08-29 09:00:01,956 [INFO] collect: ============================================================
+2026-08-29 09:00:01,956 [INFO] collect: 开始采集站点: enea (https://www.enea.com/insights/)
+2026-08-29 09:02:28,942 [INFO] collectors.enea: [enea] 获取到 308 篇文章 (2025+)
+2026-08-29 09:02:28,942 [INFO] collect: 站点 enea 列表获取完成，共 308 篇
+2026-08-29 09:02:28,942 [INFO] collect: 站点 enea 无新文章待分析
+2026-08-29 09:02:28,943 [INFO] collect: ============================================================
+2026-08-29 09:02:28,943 [INFO] collect: 开始采集站点: p1sec (https://www.p1sec.com/blog)
+2026-08-29 09:02:29,373 [INFO] collectors.p1sec: [p1sec] 第 1 页找到 82 篇
+2026-08-29 09:02:30,280 [INFO] collectors.p1sec: [p1sec] 第 2 页找到 13 篇
+2026-08-29 09:02:31,186 [INFO] collectors.p1sec: [p1sec] 第 3 页找到 16 篇
+2026-08-29 09:02:32,092 [INFO] collectors.p1sec: [p1sec] 第 4 页找到 4 篇
+2026-08-29 09:02:32,985 [INFO] collectors.p1sec: [p1sec] 第 5 页找到 1 篇
+2026-08-29 09:02:33,887 [INFO] collectors.p1sec: [p1sec] 第 6 页找到 15 篇
+2026-08-29 09:02:34,785 [INFO] collectors.p1sec: [p1sec] 第 7 页找到 15 篇
+2026-08-29 09:02:35,689 [INFO] collectors.p1sec: [p1sec] 第 8 页找到 16 篇
+2026-08-29 09:02:36,588 [INFO] collectors.p1sec: [p1sec] 第 9 页找到 13 篇
+2026-08-29 09:02:37,490 [INFO] collectors.p1sec: [p1sec] 第 10 页找到 7 篇
+2026-08-29 09:02:38,409 [INFO] collectors.p1sec: [p1sec] 第 11 页找到 6 篇
+2026-08-29 09:02:39,302 [INFO] collectors.p1sec: [p1sec] 第 12 页找到 6 篇
+2026-08-29 09:02:40,198 [INFO] collectors.p1sec: [p1sec] 第 13 页找到 14 篇
+2026-08-29 09:02:41,100 [INFO] collectors.p1sec: [p1sec] 第 14 页找到 2 篇
+2026-08-29 09:02:41,103 [INFO] collectors.p1sec: [p1sec] 获取到 126 篇文章 (2025+)
+2026-08-29 09:02:41,103 [INFO] collect: 站点 p1sec 列表获取完成，共 126 篇
+2026-08-29 09:02:41,104 [INFO] collect: 站点 p1sec 无新文章待分析
+2026-08-29 09:02:41,104 [INFO] collect: ============================================================
+2026-08-29 09:02:41,104 [INFO] collect: 开始采集站点: citizenlab (https://citizenlab.ca/reports/)
+2026-08-29 09:02:42,361 [INFO] collectors.citizenlab: [citizenlab] RSS 第 1 页: 10 条
+2026-08-29 09:02:44,011 [INFO] collectors.citizenlab: [citizenlab] RSS 第 2 页: 10 条
+2026-08-29 09:02:45,665 [INFO] collectors.citizenlab: [citizenlab] RSS 第 3 页: 10 条
+2026-08-29 09:02:46,923 [INFO] collectors.citizenlab: [citizenlab] RSS 第 4 页: 10 条
+2026-08-29 09:02:48,593 [INFO] collectors.citizenlab: [citizenlab] RSS 第 5 页: 10 条
+2026-08-29 09:02:49,862 [INFO] collectors.citizenlab: [citizenlab] RSS 第 6 页: 10 条
+2026-08-29 09:02:51,113 [INFO] collectors.citizenlab: [citizenlab] RSS 第 7 页: 10 条
+2026-08-29 09:02:52,374 [INFO] collectors.citizenlab: [citizenlab] RSS 第 8 页: 10 条
+2026-08-29 09:02:53,637 [INFO] collectors.citizenlab: [citizenlab] RSS 第 9 页: 10 条
+2026-08-29 09:02:54,879 [INFO] collectors.citizenlab: [citizenlab] RSS 第 10 页: 10 条
+2026-08-29 09:02:56,121 [INFO] collectors.citizenlab: [citizenlab] RSS 第 11 页: 10 条
+2026-08-29 09:02:57,832 [INFO] collectors.citizenlab: [citizenlab] RSS 第 12 页: 10 条
+2026-08-29 09:02:59,365 [INFO] collectors.citizenlab: [citizenlab] RSS 第 13 页: 10 条
+2026-08-29 09:03:00,989 [INFO] collectors.citizenlab: [citizenlab] Sitemap: 370 个 research URL，逐篇提取日期
+2026-08-29 09:03:33,945 [INFO] collectors.citizenlab: [citizenlab] ✅ (88/370) 2024-10-15 | 【我們繼續聊天？】常見問題
+2026-08-29 09:03:34,212 [INFO] collectors.citizenlab: [citizenlab] ✅ (89/370) 2023-11-28 | Spyware Targeting Against Serbian Civil
+2026-08-29 09:03:34,864 [INFO] collectors.citizenlab: [citizenlab] ✅ (90/370) 2024-01-12 | Mobile security vulnerabilities threaten
+2026-08-29 09:03:42,670 [INFO] collectors.citizenlab: [citizenlab] ✅ (108/370) 2025-09-25 | Keyword Censorship in Chinese Mobile Gam
+2026-08-29 09:03:49,359 [INFO] collectors.citizenlab: [citizenlab] ✅ (123/370) 2024-12-11 | Turkey
+2026-08-29 09:03:50,012 [INFO] collectors.citizenlab: [citizenlab] ✅ (124/370) 2025-04-28 | Weaponized Words
+2026-08-29 09:03:50,299 [INFO] collectors.citizenlab: [citizenlab] ✅ (125/370) 2025-03-19 | Virtue or Vice? A First Look at Paragon’
+2026-08-29 09:03:50,569 [INFO] collectors.citizenlab: [citizenlab] ✅ (126/370) 2025-02-24 | Canada-U.S. Cross-Border Surveillance Ne
+2026-08-29 09:03:50,849 [INFO] collectors.citizenlab: [citizenlab] ✅ (127/370) 2025-02-12 | Network Security Issues in RedNote
+2026-08-29 09:03:51,144 [INFO] collectors.citizenlab: [citizenlab] ✅ (128/370) 2024-12-05 | Something to Remember Us By
+2026-08-29 09:03:51,411 [INFO] collectors.citizenlab: [citizenlab] ✅ (129/370) 2024-12-02 | No Escape
+2026-08-29 09:03:51,707 [INFO] collectors.citizenlab: [citizenlab] ✅ (130/370) 2024-11-25 | Banned Books
+2026-08-29 09:03:53,599 [INFO] collectors.citizenlab: [citizenlab] ✅ (135/370) 2025-12-10 | Tracking GhostNet
+2026-08-29 09:03:58,151 [INFO] collectors.citizenlab: [citizenlab] ✅ (146/370) 2023-10-09 | Independently Confirming Amnesty Securit
+2026-08-29 09:03:58,843 [INFO] collectors.citizenlab: [citizenlab] ✅ (148/370) 2026-02-02 | Avoiding the Kitchen Sink
+2026-08-29 09:03:59,294 [INFO] collectors.citizenlab: [citizenlab] ✅ (149/370) 2026-02-02 | An Analysis of Chinese Censorship Bias i
+2026-08-29 09:03:59,746 [INFO] collectors.citizenlab: [citizenlab] ✅ (150/370) 2026-02-04 | Gender-Based Digital Transnational Repre
+2026-08-29 09:04:00,390 [INFO] collectors.citizenlab: [citizenlab] ✅ (151/370) 2026-02-04 | Gender-based digital transnational repre
+2026-08-29 09:04:01,318 [INFO] collectors.citizenlab: [citizenlab] ✅ (153/370) 2026-02-17 | Not Safe for Politics
+2026-08-29 09:04:02,113 [INFO] collectors.citizenlab: [citizenlab] ✅ (156/370) 2026-03-12 | Hidden Links
+2026-08-29 09:04:02,377 [INFO] collectors.citizenlab: [citizenlab] ✅ (157/370) 2026-03-12 | What WeChat Knows
+2026-08-29 09:04:02,642 [INFO] collectors.citizenlab: [citizenlab] ✅ (158/370) 2026-03-12 | Targeted Across Borders
+2026-08-29 09:04:03,101 [INFO] collectors.citizenlab: [citizenlab] ✅ (159/370) 2026-03-12 | Towards a cyber security strategy for gl
+2026-08-29 09:04:04,267 [INFO] collectors.citizenlab: [citizenlab] ✅ (162/370) 2025-06-16 | Unspoken Implications
+2026-08-29 09:04:04,932 [INFO] collectors.citizenlab: [citizenlab] ✅ (163/370) 2025-06-18 | Same Sea, New Phish
+2026-08-29 09:04:05,195 [INFO] collectors.citizenlab: [citizenlab] ✅ (164/370) 2026-04-13 | Civil Society and Access to Justice
+2026-08-29 09:04:05,638 [INFO] collectors.citizenlab: [citizenlab] ✅ (165/370) 2024-12-11 | Russia
+2026-08-29 09:04:06,108 [INFO] collectors.citizenlab: [citizenlab] ✅ (166/370) 2024-12-12 | Meron Estefanos
+2026-08-29 09:04:06,381 [INFO] collectors.citizenlab: [citizenlab] ✅ (167/370) 2024-12-11 | Iran
+2026-08-29 09:04:06,646 [INFO] collectors.citizenlab: [citizenlab] ✅ (168/370) 2024-12-11 | Azerbaijan
+2026-08-29 09:04:06,913 [INFO] collectors.citizenlab: [citizenlab] ✅ (169/370) 2024-12-11 | Eritrea
+2026-08-29 09:04:07,180 [INFO] collectors.citizenlab: [citizenlab] ✅ (170/370) 2024-12-11 | Xinjiang, China
+2026-08-29 09:04:07,645 [INFO] collectors.citizenlab: [citizenlab] ✅ (171/370) 2024-12-12 | Mariam AlKhawaja
+2026-08-29 09:04:08,082 [INFO] collectors.citizenlab: [citizenlab] ✅ (172/370) 2024-12-12 | Arwa
+2026-08-29 09:04:08,563 [INFO] collectors.citizenlab: [citizenlab] ✅ (173/370) 2024-12-12 | Fatima
+2026-08-29 09:04:08,826 [INFO] collectors.citizenlab: [citizenlab] ✅ (174/370) 2024-12-12 | Dounia Filali
+2026-08-29 09:04:09,092 [INFO] collectors.citizenlab: [citizenlab] ✅ (175/370) 2024-12-11 | Meryem
+2026-08-29 09:04:09,578 [INFO] collectors.citizenlab: [citizenlab] ✅ (176/370) 2026-04-27 | Tall Tales
+2026-08-29 09:04:09,895 [INFO] collectors.citizenlab: [citizenlab] ✅ (177/370) 2026-04-09 | Uncovering Webloc
+2026-08-29 09:04:10,190 [INFO] collectors.citizenlab: [citizenlab] ✅ (178/370) 2026-04-23 | Bad Connection
+2026-08-29 09:04:10,476 [INFO] collectors.citizenlab: [citizenlab] ✅ (179/370) 2025-04-16 | JUICYJAM
+2026-08-29 09:04:11,019 [INFO] collectors.citizenlab: [citizenlab] ✅ (181/370) 2026-01-22 | From Protest to Peril
+2026-08-29 09:04:11,334 [INFO] collectors.citizenlab: [citizenlab] ✅ (182/370) 2026-06-02 | (Un)forced Errors
+2026-08-29 09:04:11,603 [INFO] collectors.citizenlab: [citizenlab] ✅ (183/370) 2025-06-12 | Graphite Caught
+2026-08-29 09:04:11,874 [INFO] collectors.citizenlab: [citizenlab] ✅ (184/370) 2026-06-25 | Russia Breaks Into Human Rights Activist
+2026-08-29 09:04:12,198 [INFO] collectors.citizenlab: [citizenlab] ✅ (185/370) 2026-07-02 | How to Combat Transnational Repression
+2026-08-29 09:04:12,479 [INFO] collectors.citizenlab: [citizenlab] ✅ (186/370) 2024-10-15 | Should We Chat, Too? Security Analysis o
+2026-08-29 09:04:12,764 [INFO] collectors.citizenlab: [citizenlab] ✅ (187/370) 2024-08-14 | Rivers of Phish
+2026-08-29 09:04:13,038 [INFO] collectors.citizenlab: [citizenlab] ✅ (188/370) 2024-05-30 | By Whose Authority? Pegasus Targeting of
+2026-08-29 09:04:13,351 [INFO] collectors.citizenlab: [citizenlab] ✅ (189/370) 2024-04-23 | The Not-So-Silent Type
+2026-08-29 09:04:13,636 [INFO] collectors.citizenlab: [citizenlab] ✅ (190/370) 2024-02-07 | PAPERWALL
+2026-08-29 09:04:14,117 [INFO] collectors.citizenlab: [citizenlab] ✅ (191/370) 2023-11-21 | Chinese Censorship Following the Death o
+2026-08-29 09:04:14,399 [INFO] collectors.citizenlab: [citizenlab] ✅ (192/370) 2023-10-26 | Finding You
+2026-08-29 09:05:21,044 [INFO] collectors.citizenlab: [citizenlab] ✅ (369/370) 2026-07-03 | Espionage Against the European Parliamen
+2026-08-29 09:05:21,329 [INFO] collectors.citizenlab: [citizenlab] ✅ (370/370) 2025-10-14 | We Say You Want a Revolution
+2026-08-29 09:05:21,330 [INFO] collectors.citizenlab: [citizenlab] Sitemap: 检查 370 篇，通过 55 篇，跳过 315 篇
+2026-08-29 09:05:21,331 [INFO] collectors.citizenlab: [citizenlab] 获取到 175 篇文章 (>=2023-09-30)
+2026-08-29 09:05:21,331 [INFO] collect: 站点 citizenlab 列表获取完成，共 175 篇
+2026-08-29 09:05:21,331 [INFO] collect: 站点 citizenlab 无新文章待分析
+2026-08-29 09:05:21,331 [INFO] collect: ============================================================
+2026-08-29 09:05:21,331 [INFO] collect: 开始采集站点: crowdstrike (https://www.crowdstrike.com/en-us/blog/)
+2026-08-29 09:05:43,195 [INFO] collectors.crowdstrike: [crowdstrike] 获取到 52 篇文章 (日期限制:2023-9-30)
+2026-08-29 09:05:43,197 [INFO] collect: 站点 crowdstrike 列表获取完成，共 52 篇
+2026-08-29 09:05:43,198 [INFO] collect: 站点 crowdstrike 无新文章待分析
+2026-08-29 09:05:43,198 [INFO] collect: ============================================================
+2026-08-29 09:05:43,198 [INFO] collect: 生成可视化网页...
+2026-08-29 09:05:43,282 [INFO] generator: 已生成列表页 (286 篇匹配文章)
+2026-08-29 09:05:43,418 [INFO] generator: 已生成 286 个文章详情页
+2026-08-29 09:05:43,419 [INFO] collect:
+2026-08-29 09:05:43,419 [INFO] collect: ======================================================================
+2026-08-29 09:05:43,419 [INFO] collect: 📊 本次采集汇总报告
+2026-08-29 09:05:43,419 [INFO] collect: ======================================================================
+2026-08-29 09:05:43,419 [INFO] collect:
+2026-08-29 09:05:43,419 [INFO] collect: 各站点更新统计:
+2026-08-29 09:05:43,420 [INFO] collect:   enea         无更新
+2026-08-29 09:05:43,420 [INFO] collect:   p1sec        无更新
+2026-08-29 09:05:43,420 [INFO] collect:   citizenlab   无更新
+2026-08-29 09:05:43,420 [INFO] collect:   crowdstrike  无更新
+2026-08-29 09:05:43,420 [INFO] collect:   ----------------------------------------
+2026-08-29 09:05:43,420 [INFO] collect:   合计           新增 0 篇（匹配 0，不匹配 0）
+2026-08-29 09:05:43,420 [INFO] collect:
+2026-08-29 09:05:43,420 [INFO] collect: 本次无新收集文章。
+2026-08-29 09:05:43,420 [INFO] collect: ======================================================================
+2026-08-29 09:05:43,420 [INFO] collect: ✅ 完成！已保存 286 篇匹配文章（共分析 788 篇），网页已生成到: D:\work\知识分享\new\output
+2026-08-29 09:05:43,420 [INFO] collect:    用浏览器打开: D:\work\知识分享\new\output\index.html
+2026-08-29 09:05:43,422 [INFO] monitor: ✅ 定时采集任务完成，耗时 341 秒
+2026-08-29 09:05:43,422 [INFO] apscheduler.executors.default: Job "monitor_job (trigger: cron[hour='9', minute='0'], next run at: 2026-08-30 09:00:00 CST)" executed successfully

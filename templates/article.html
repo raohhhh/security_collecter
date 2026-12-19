@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block title %}{{ article.title_cn or article.title }} - 安全知识库{% endblock %}
+{% block content %}
+<div class="detail">
+    <a class="back-link" href="../index.html">← 返回列表</a>
+    <h1>{{ article.title_cn or article.title }}</h1>
+    {% if article.title_cn and article.title != article.title_cn %}
+    <p style="color:#999;font-size:.9em;font-style:italic;margin-bottom:16px;">原标题：{{ article.title }}</p>
+    {% endif %}
+    <div class="meta">
+        <span class="site-badge" style="display:inline-block;padding:2px 8px;border-radius:10px;background:#e3f2fd;color:#1565c0;font-weight:600;">{{ article.site }}</span>
+        发布日期：{{ article.published_date or "未知" }}
+        {% if article.author %} · 作者：{{ article.author }}{% endif %}
+        {% if article.url %} · <a href="{{ article.url }}" target="_blank" rel="noopener" style="color:#2196f3;">查看原文 ↗</a>{% endif %}
+    </div>
+
+    {% if article.original_tags %}
+    <div style="margin-bottom:16px;">
+        <strong>原始标签：</strong>
+        {% for t in article.original_tags %}
+        <span style="padding:2px 8px;background:#f5f5f5;border-radius:8px;font-size:.8em;margin:2px;">{{ t }}</span>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+    {% if article.matched_tags %}
+    <div style="margin-bottom:20px;">
+        <strong>AI 匹配标签：</strong>
+        {% for category, subtags in article.tag_groups.items() %}
+        <div class="tag-group" style="margin-top:8px;">
+            <span class="card-tag" style="display:inline-block;padding:4px 12px;border-radius:12px;font-size:.9em;background:#e3f2fd;color:#1565c0;">{{ category }}</span>{% if subtags and subtags != [category] %}：{{ subtags | join('、') }}{% endif %}
+        </div>
+        {% endfor %}
+        {% for tag in article.matched_tags if tag not in article.tag_groups and tag not in known_subtags %}
+        <span class="card-tag">{{ tag }}</span>
+        {% endfor %}
+    </div>
+    {% elif article.article_type %}
+    <div style="margin-bottom:20px;padding:12px;background:#fff3e0;border-radius:8px;">
+        <strong>未匹配标签库</strong> · 文章类型：<em>{{ article.article_type }}</em>
+    </div>
+    {% endif %}
+
+    {% if article.ai_analysis %}
+    <h2 class="section-title">📋 AI 分析报告</h2>
+    <div class="analysis">{{ article.ai_analysis }}</div>
+    {% if article.analyzed_at %}
+    <p style="margin-top:10px;color:#999;font-size:.8em;">分析时间：{{ article.analyzed_at }}</p>
+    {% endif %}
+    {% endif %}
+
+    {% if article.content %}
+    <h2 class="section-title">📄 文章正文</h2>
+    {% if article.title_cn and article.title != article.title_cn %}
+    <p style="margin-bottom:10px;color:#666;font-size:.9em;"><strong>英文原标题：</strong>{{ article.title }}</p>
+    {% endif %}
+    <div class="analysis" style="white-space:pre-wrap;">{{ article.content[:3000] }}{% if article.content|length > 3000 %}
+
+...(正文已截断，完整内容请查看原文){% endif %}</div>
+    {% endif %}
+</div>
+{% endblock %}
