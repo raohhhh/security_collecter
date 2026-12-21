@@ -7,6 +7,8 @@ import config
 from collectors.checkpoint import CheckPointCollector
 from collectors.cellusys import CellusysCollector
 from collectors.ptsecurity import PTSecurityCollector
+from collectors.xz import XZCollector
+from collectors.anquanke import AnquankeCollector
 
 
 def html(text):
@@ -17,6 +19,30 @@ def html(text):
 @patch.object(config, 'SINCE_DATE', '2025-9-30')
 @patch.object(config, 'FETCH_DELAY', 0)
 class CollectorTests(unittest.TestCase):
+    def test_xz_beijing_date_and_duplicates(self):
+        c = XZCollector({'url': 'https://xz.aliyun.com/'})
+        row = {'id': 123, 'title': 'Title', 'pub_at': '2025-09-29T16:00:00Z'}
+        c.fetch_json = Mock(side_effect=[{'items': [row]}, {'items': [row, {
+            'id': 124, 'pub_at': '2025-09-29T15:59:59Z',
+        }]}])
+        articles = c.get_article_list()
+        self.assertEqual([a.report_path for a in articles], ['xz/xz__123__2025-09-30.html'])
+        self.assertEqual(c.fetch_json.call_args.kwargs['params']['page'], 2)
+        c.get_soup = lambda url: html('<article class="article-body">Body</article><p>Related</p>')
+        self.assertEqual(c.extract_article(articles[0]).content, 'Body')
+
+    def test_anquanke_cursor_and_cutoff(self):
+        c = AnquankeCollector({'url': 'https://www.anquanke.com/'})
+        row = {'url': '/post/id/123', 'title': 'Title', 'time': '2025-09-30 01:02:03'}
+        c.fetch_json = Mock(side_effect=[{'data': [row]}, {'data': [row, {
+            'url': '/post/id/122', 'time': '2025-09-29 23:59:59',
+        }]}])
+        articles = c.get_article_list()
+        self.assertEqual([a.report_path for a in articles], ['anquanke/anquanke__123__2025-09-30.html'])
+        self.assertEqual(c.fetch_json.call_args.kwargs['params']['postDate'], row['time'])
+        c.get_soup = lambda url: html('<div id="js-article">Body</div><p>Related</p>')
+        self.assertEqual(c.extract_article(articles[0]).content, 'Body')
+
     def test_checkpoint_local(self):
         c = CheckPointCollector({'url': 'https://blog.checkpoint.com/security/'})
         page = Mock()

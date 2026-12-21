@@ -34,7 +34,7 @@ API_MAX_RETRIES = 3
 
 # ---------- 采集配置 ----------
 # 仅采集此日期之后发布的文章（2025 年至今）
-SINCE_DATE = "2023-9-30"
+SINCE_DATE = "2026-01-01"
 # HTTP 请求通用设置
 REQUEST_TIMEOUT = 30
 REQUEST_HEADERS = {
@@ -71,6 +71,8 @@ SITES = [
     },
     {"name": "checkpoint", "module": "checkpoint", "url": "https://blog.checkpoint.com/security/"},
     {"name": "cellusys", "module": "cellusys", "url": "https://cellusys.com/telecoms-conversation"},
+    {"name": "xz", "module": "xz", "url": "https://xz.aliyun.com/"},
+    {"name": "anquanke", "module": "anquanke", "url": "https://www.anquanke.com/"},
 ]
 
 # ---------- 模式二调度配置 ----------
